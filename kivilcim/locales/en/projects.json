@@ -1,0 +1,413 @@
+{
+ "projects": [
+  {
+   "id": "firstLed",
+   "level": "zero",
+   "title": "Your first LED",
+   "summary": "Build your first real circuit with a battery, a resistor and an LED.",
+   "minutes": 15,
+   "parts": [
+    "1 × 9 V battery",
+    "1 × 9 V battery clip",
+    "1 × breadboard",
+    "1 × red LED (5 mm)",
+    "1 × 470 Ω resistor (yellow, violet, brown)",
+    "2 × jumper wires"
+   ],
+   "steps": [
+    "Plug the red wire of the battery clip into the plus line of the breadboard and the black wire into the minus line. Do not connect the battery yet.",
+    "Put one leg of the resistor in the plus line and the other in column 10.",
+    "Put the long leg of the LED in column 10 and the short leg in column 11.",
+    "Run a wire from column 11 to the minus line.",
+    "Check the connections once more.",
+    "Snap the battery onto the clip. The LED should light."
+   ],
+   "tips": [
+    "If it does not light, turn the LED around first.",
+    "Try a 1 kΩ resistor and the LED gets dimmer. That is Ohm's law.",
+    "The current through the LED: (9 − 2) ÷ 470 ≈ 15 mA."
+   ],
+   "safety": "Do not connect the LED without a resistor, it can burn out and burst. Do not let the two ends of the battery touch.",
+   "sim": "led",
+   "lesson": "breadboard"
+  },
+  {
+   "id": "morse",
+   "level": "beginner",
+   "title": "Morse telegraph",
+   "summary": "Press a button to send secret messages with light and sound.",
+   "minutes": 20,
+   "parts": [
+    "1 × 9 V battery and clip",
+    "1 × breadboard",
+    "1 × push button (4 legs)",
+    "1 × LED",
+    "1 × 470 Ω resistor",
+    "1 × active buzzer (3 to 24 V, the kind that beeps by itself)",
+    "5 × jumper wires"
+   ],
+   "steps": [
+    "Seat the button across the middle groove of the breadboard.",
+    "Connect one side of the button to the plus line.",
+    "From the leg on the opposite corner, run a wire to column 20. This column becomes plus when you press.",
+    "From column 20 go through the 470 Ω resistor to the long leg of the LED, and connect the short leg to the minus line.",
+    "Connect the plus pin of the buzzer to column 20 and its minus pin to the minus line. It is now in parallel with the LED.",
+    "Connect the battery and press the button. You should get light and sound.",
+    "A short press is a dot, a long press is a dash. SOS: three short, three long, three short."
+   ],
+   "tips": [
+    "On a four-legged button, use two legs on a diagonal and the connection is always right.",
+    "If the buzzer never stops, you have used two legs on the same side of the button.",
+    "Put the button in another room with a long cable and you have a real telegraph."
+   ],
+   "safety": "Do not hold the buzzer close to your ear. Take the battery out when you finish.",
+   "sim": "ilk",
+   "lesson": "anahtar"
+  },
+  {
+   "id": "dimmer",
+   "level": "beginner",
+   "title": "A dimmer knob",
+   "summary": "Set the brightness of an LED by hand with a potentiometer.",
+   "minutes": 20,
+   "parts": [
+    "1 × 9 V battery and clip",
+    "1 × breadboard",
+    "1 × 1 kΩ linear potentiometer (B1K)",
+    "1 × LED",
+    "1 × 470 Ω resistor",
+    "4 × jumper wires",
+    "1 × multimeter (if you have one)"
+   ],
+   "steps": [
+    "Push the potentiometer into the breadboard so its three legs are in separate columns.",
+    "Connect one outer leg to the plus line and the other to the minus line.",
+    "From the middle leg go through the 470 Ω resistor to the long leg of the LED.",
+    "Connect the short leg of the LED to the minus line.",
+    "Connect the battery and turn the knob slowly.",
+    "If you have a multimeter, measure the voltage between the middle leg and minus. It moves between 0 and 9 V."
+   ],
+   "tips": [
+    "Below about 2 V the LED does not light at all. That is its threshold.",
+    "If the knob works the wrong way round, swap the two outer legs.",
+    "The potentiometer always draws current (about 9 mA), so remove the battery when you are done."
+   ],
+   "safety": "Do not leave out the 470 Ω resistor. At the end of its travel the knob would put 9 V directly on the LED and burn it out.",
+   "sim": "pot",
+   "lesson": "bolucu"
+  },
+  {
+   "id": "electromagnet",
+   "level": "beginner",
+   "title": "Electromagnet crane",
+   "summary": "Turn an iron nail into a magnet you can switch on and off, and carry paper clips.",
+   "minutes": 30,
+   "parts": [
+    "1 × iron nail or bolt (8 to 10 cm)",
+    "8 m enameled copper wire (0.3 mm)",
+    "1 × AA battery and holder",
+    "1 × push button",
+    "1 piece of sandpaper",
+    "A handful of paper clips",
+    "Some tape"
+   ],
+   "steps": [
+    "Leave 15 cm of wire free, then wind tightly around the nail, always in the same direction.",
+    "At the end of a layer, wind back over it, still turning the same way. More than 200 turns is enough.",
+    "Leave 15 cm at the end too and tape the winding.",
+    "Sand the varnish off both ends of the wire until the copper shines.",
+    "Connect the battery, the button and the wire in series.",
+    "Press the button and bring the nail close to the paper clips. How many does it lift?",
+    "Let go of the button. Most of the clips fall."
+   ],
+   "tips": [
+    "If it does not work, the varnish is usually not fully sanded off.",
+    "Try again with half the turns and count the difference.",
+    "The wire is about 2 Ω, so the current is about 0.75 A. That is why the battery runs down quickly."
+   ],
+   "safety": "Press for at most 5 seconds at a time. The wire and the battery get hot. Do not use a lithium battery, a 9 V battery or a car battery. Keep it away from people with pacemakers and from bank cards.",
+   "lesson": "miknatis"
+  },
+  {
+   "id": "nightLight",
+   "level": "beginner",
+   "title": "Automatic night light",
+   "summary": "A lamp that switches itself on in the dark. No software.",
+   "minutes": 40,
+   "parts": [
+    "1 × 9 V battery and clip",
+    "1 × breadboard",
+    "1 × BC547 transistor",
+    "1 × LDR (GL5528)",
+    "1 × 100 kΩ resistor",
+    "1 × 1 kΩ resistor",
+    "1 × 470 Ω resistor",
+    "1 × white LED",
+    "6 × jumper wires"
+   ],
+   "steps": [
+    "Hold the transistor with its flat face toward you. From left to right the legs are collector, base, emitter. Put them in three separate columns.",
+    "Connect the emitter to the minus line.",
+    "Put the 100 kΩ resistor from the plus line to an empty column. Let us call this the \"middle point\".",
+    "Put the LDR between the middle point and the minus line.",
+    "Put the 1 kΩ resistor between the middle point and the base.",
+    "From the plus line go through the 470 Ω resistor to the long leg of the LED, and connect the short leg to the collector.",
+    "Connect the battery. Cover the LDR with your hand and the LED lights. Take your hand away and it goes out."
+   ],
+   "tips": [
+    "If the LED comes on too early, use 220 kΩ instead of 100 kΩ. If it comes on too late, try 47 kΩ.",
+    "If the light of the LED falls on the LDR it flickers. Put a small piece of card between them.",
+    "In bright light the LDR's resistance falls, it pulls the base toward minus and the transistor switches off."
+   ],
+   "safety": "This circuit runs on a battery only. Do not use it to switch a mains lamp.",
+   "sim": "gece",
+   "lesson": "sensor"
+  },
+  {
+   "id": "rainAlarm",
+   "level": "beginner",
+   "title": "Rain and water alarm",
+   "summary": "An alarm that beeps when a drop of water touches it. Good for laundry and for overflowing buckets.",
+   "minutes": 40,
+   "parts": [
+    "1 × 9 V battery and clip",
+    "1 × breadboard",
+    "2 × BC547 transistors",
+    "1 × 10 kΩ resistor",
+    "1 × 100 kΩ resistor",
+    "1 × active buzzer (3 to 24 V, 30 mA at most)",
+    "2 pieces of bare copper wire (5 cm each)",
+    "7 × jumper wires"
+   ],
+   "steps": [
+    "Put in both transistors. With the flat face toward you, from left to right: collector, base, emitter.",
+    "Connect the emitter of the first transistor to the base of the second. This pair is called a Darlington, their gains multiply.",
+    "Join the two collectors.",
+    "Connect the emitter of the second transistor to the minus line.",
+    "Connect the plus pin of the buzzer to the plus line and its minus pin to the joined collectors.",
+    "Put the 100 kΩ resistor between the first base and the minus line. It keeps the circuit off while dry.",
+    "From the plus line go through the 10 kΩ resistor to the first copper wire. Connect the second copper wire to the first base.",
+    "Tape the two wires side by side on a piece of paper, 5 mm apart. Connect the battery and drip water between them."
+   ],
+   "tips": [
+    "Pure water conducts poorly, but tap water and rain are enough for this circuit.",
+    "If it never beeps, touch the two wires together. If it beeps then, the circuit is fine and the wires should be closer.",
+    "The wires turn green over time. Wipe them clean."
+   ],
+   "safety": "Use it with a 9 V battery only. Never power anything that will touch water from an adapter or a wall socket.",
+   "sim": "npn",
+   "lesson": "bjt"
+  },
+  {
+   "id": "blinker555",
+   "level": "intermediate",
+   "title": "555 blinker",
+   "summary": "Use the legendary 555 chip to make a light that keeps its own rhythm.",
+   "minutes": 45,
+   "parts": [
+    "1 × 9 V battery and clip",
+    "1 × breadboard",
+    "1 × NE555 (DIP-8)",
+    "1 × 10 kΩ resistor (R1)",
+    "1 × 47 kΩ resistor (R2)",
+    "1 × 470 Ω resistor",
+    "1 × 10 µF electrolytic capacitor (16 V or more)",
+    "1 × 10 nF ceramic capacitor",
+    "1 × 100 nF ceramic capacitor",
+    "1 × LED",
+    "8 × jumper wires"
+   ],
+   "steps": [
+    "Seat the chip across the middle groove with the notch on the left. Pin 1 is at the bottom left, and the numbers go counterclockwise.",
+    "Connect pin 1 to minus and pins 8 and 4 to plus.",
+    "Put the 10 kΩ between the plus line and pin 7.",
+    "Put the 47 kΩ between pin 7 and pin 6.",
+    "Join pins 2 and 6.",
+    "Connect the plus leg of the 10 µF to pin 2 and its striped minus leg to the minus line.",
+    "Put the 10 nF between pin 5 and minus, and the 100 nF between plus and minus right next to the chip.",
+    "From pin 3 go through the 470 Ω resistor to the long leg of the LED, and connect the short leg to minus.",
+    "Connect the battery. The LED blinks about 1.4 times a second."
+   ],
+   "tips": [
+    "To slow it down, use 47 µF instead of 10 µF.",
+    "Replace the 47 kΩ with a 100 kΩ potentiometer plus 1 kΩ in series and you have a speed knob.",
+    "If nothing happens, check that pin 4 is connected to plus."
+   ],
+   "safety": "Mind the direction of the electrolytic capacitor. Connected backwards it heats up and may burst.",
+   "sim": "z555",
+   "lesson": "ne555"
+  },
+  {
+   "id": "trafficLight",
+   "level": "intermediate",
+   "title": "Arduino traffic light",
+   "summary": "A realistic traffic light with three LEDs and a few lines of code.",
+   "minutes": 40,
+   "parts": [
+    "1 × Arduino Uno and USB cable",
+    "1 × breadboard",
+    "1 × red, 1 × yellow, 1 × green LED",
+    "3 × 220 Ω resistors",
+    "4 × jumper wires"
+   ],
+   "steps": [
+    "Connect the GND pin of the Arduino to the minus line of the breadboard. Leave the USB cable unplugged for now.",
+    "Put the three LEDs in separate columns and connect their short legs to the minus line.",
+    "Add a 220 Ω resistor to the long leg of each LED.",
+    "Connect the other ends of the resistors: red to pin 10, yellow to pin 9, green to pin 8.",
+    "In setup write: pinMode(10, OUTPUT); pinMode(9, OUTPUT); pinMode(8, OUTPUT);",
+    "In loop write the sequence: red 5 seconds, red and yellow 1 second, green 5 seconds, yellow 2 seconds. In each step switch LEDs with digitalWrite and wait with delay.",
+    "Plug in the USB cable, choose your board and port, press Upload."
+   ],
+   "tips": [
+    "When you move to a new step, do not forget to set the previous LED to LOW.",
+    "Try adding a button on pin 2 to make a pedestrian crossing.",
+    "Write the same job with millis instead of delay and no button press is ever missed."
+   ],
+   "safety": "Change the wiring only with the USB cable unplugged. Give each LED its own resistor.",
+   "lesson": "ilkkod"
+  },
+  {
+   "id": "runningLights",
+   "level": "intermediate",
+   "title": "Running lights",
+   "summary": "Drive 8 LEDs from only 3 pins with a 74HC595.",
+   "minutes": 60,
+   "parts": [
+    "1 × Arduino Uno and USB cable",
+    "1 × breadboard",
+    "1 × 74HC595 (DIP-16)",
+    "8 × red LEDs",
+    "8 × 390 Ω resistors",
+    "1 × 100 nF ceramic capacitor",
+    "15 × jumper wires"
+   ],
+   "steps": [
+    "Seat the chip across the groove with the notch on the left. Pin 1 is at the bottom left.",
+    "Connect pins 16 and 10 to 5 V, pins 8 and 13 to GND. Put the 100 nF between 16 and 8.",
+    "Connect Arduino 11 to pin 14 (DATA), 12 to pin 11 (CLOCK) and 8 to pin 12 (LATCH).",
+    "The 8 outputs are pins 15, 1, 2, 3, 4, 5, 6 and 7. From each one go through a 390 Ω resistor to the long leg of an LED.",
+    "Connect the short legs of the LEDs to GND.",
+    "In setup make pins 8, 11 and 12 an OUTPUT.",
+    "In loop count i from 0 to 7. Each time: set LATCH LOW, write shiftOut(11, 12, MSBFIRST, 1 << i), set LATCH HIGH, wait with delay(80).",
+    "Upload it and watch the light run."
+   ],
+   "tips": [
+    "Let it run back from 7 to 0 as well and you get a scanner light.",
+    "If the LEDs light at random, check that pin 13 (OE) is at GND and pin 10 at 5 V.",
+    "Chain a second 74HC595 from pin 9 for 16 LEDs."
+   ],
+   "safety": "Keep the total current of the chip below 70 mA. Do not use a resistor smaller than 390 Ω.",
+   "lesson": "shift"
+  },
+  {
+   "id": "parkingSensor",
+   "level": "intermediate",
+   "title": "Parking sensor",
+   "summary": "Measure distance with an ultrasonic sensor and beep faster as something gets closer.",
+   "minutes": 60,
+   "parts": [
+    "1 × Arduino Uno and USB cable",
+    "1 × breadboard",
+    "1 × HC-SR04 ultrasonic sensor",
+    "1 × active buzzer (5 V, 20 mA at most)",
+    "1 × red LED",
+    "1 × 220 Ω resistor",
+    "8 × jumper wires"
+   ],
+   "steps": [
+    "Put in the HC-SR04. Connect VCC to 5 V and GND to GND.",
+    "Connect TRIG to pin 9 and ECHO to pin 10.",
+    "Connect the plus pin of the buzzer to pin 6 and its minus pin to GND.",
+    "Put the LED with the 220 Ω resistor between pin 7 and GND.",
+    "In setup make 9, 6 and 7 an OUTPUT and 10 an INPUT, and write Serial.begin(9600).",
+    "To measure, set TRIG HIGH for 10 microseconds, then LOW. Read the time: long us = pulseIn(10, HIGH, 30000);",
+    "Find the distance: cm = us / 58. If the result is 0 there was no echo, so skip that measurement.",
+    "Closer than 50 cm, make the buzzer beep. Set the pause to cm × 10 ms so it speeds up. Closer than 10 cm, beep continuously and light the LED.",
+    "Watch the values on the serial monitor and compare them with a ruler."
+   ],
+   "tips": [
+    "The number 58 comes from the speed of sound: it takes about 58 µs to go 1 cm and come back.",
+    "Soft fabric and slanted surfaces do not send the sound back.",
+    "With an ESP32 remember that ECHO gives 5 V. Add a divider of 1 kΩ and 2 kΩ."
+   ],
+   "safety": "This is a toy. Do not rely on it in a real car or anywhere that people's safety depends on it.",
+   "lesson": "sensor"
+  },
+  {
+   "id": "autoFan",
+   "level": "advanced",
+   "title": "Temperature-controlled fan",
+   "summary": "Measure the temperature and speed up a fan with PWM as it gets warmer.",
+   "minutes": 75,
+   "parts": [
+    "1 × Arduino Uno and USB cable",
+    "1 × breadboard",
+    "1 × LM35 temperature sensor",
+    "1 × IRLZ44N MOSFET",
+    "1 × 12 V DC fan (2 wires, 0.3 A at most)",
+    "1 × ready-made 12 V 1 A adapter and DC jack (screw terminals)",
+    "1 × 1N4007 diode",
+    "1 × 220 Ω resistor",
+    "1 × 10 kΩ resistor",
+    "1 × 100 nF ceramic capacitor",
+    "10 × jumper wires"
+   ],
+   "steps": [
+    "Hold the LM35 with its flat face toward you: left leg 5 V, middle leg A0, right leg GND. Put the 100 nF between 5 V and GND.",
+    "Hold the MOSFET with its printed face toward you: from left to right gate, drain, source.",
+    "Connect the source to GND. Put 10 kΩ between gate and GND.",
+    "From Arduino pin 9 go through 220 Ω to the gate.",
+    "Connect the red wire of the fan to the 12 V terminal of the adapter and the black wire to the drain.",
+    "Put the diode across the fan in reverse: the striped end goes to the 12 V side.",
+    "Join the minus of the adapter and the GND of the Arduino. Never let 12 V touch any pin of the Arduino.",
+    "In the code read the temperature: float c = analogRead(A0) * 500.0 / 1024.0;",
+    "Below 25 °C write analogWrite(9, 0), above 35 °C write 255. In between: analogWrite(9, map(c * 10, 250, 350, 90, 255));",
+    "Upload it without the adapter first and check the temperature on the serial monitor. If it is right, plug in the adapter."
+   ],
+   "tips": [
+    "If the fan hums but does not turn at low PWM, raise the lower value of 90.",
+    "If the fan keeps switching on and off, add hysteresis: on at 26, off at 24.",
+    "An IRF540 is not suitable here, it does not open fully with 5 V."
+   ],
+   "safety": "Use only a ready-made, enclosed 12 V adapter and do not open it. Keep your fingers out of the turning fan. If the diode is the wrong way round you short-circuit the adapter, so look twice before you connect it.",
+   "sim": "mosfet",
+   "lesson": "mosfet"
+  },
+  {
+   "id": "weatherStation",
+   "level": "advanced",
+   "title": "ESP32 weather station",
+   "summary": "Show temperature, humidity and pressure on a display and on your phone.",
+   "minutes": 120,
+   "parts": [
+    "1 × ESP32 DevKit board and USB cable",
+    "1 × BME280 module (3.3 V, I²C)",
+    "1 × SSD1306 OLED display (0.96 inch, 128×64, I²C)",
+    "1 × breadboard",
+    "8 × jumper wires",
+    "1 × 5 V USB adapter or power bank"
+   ],
+   "steps": [
+    "With USB unplugged, connect VCC of both modules to 3V3 and GND to GND.",
+    "Connect SDA of both modules to GPIO 21 and SCL to GPIO 22. They share the same lines because their addresses are different.",
+    "In the Arduino IDE install the \"esp32\" package from the boards manager.",
+    "From the library manager install \"Adafruit BME280\" and \"Adafruit SSD1306\".",
+    "First upload the BME280 example from the library. If you get an address error, try 0x77 instead of 0x76.",
+    "Then try the display example (the address is usually 0x3C). When both work, combine the code.",
+    "Join your network with WiFi.begin(name, password) and show the IP address on the display.",
+    "With the WebServer library, return a short text with the three values on the page \"/\".",
+    "Type this IP address into the browser of a phone on the same WiFi.",
+    "Measure every 10 seconds and refresh the display and the page."
+   ],
+   "tips": [
+    "Place the BME280 a few centimeters away from the ESP32. The board gets warm and makes the reading too high.",
+    "Some cheap modules are really BMP280 and do not measure humidity. Ask before you buy.",
+    "To run it on a battery, use deep sleep and switch the display off.",
+    "For outdoors choose a box that keeps rain out but lets air in, and keep it out of the sun."
+   ],
+   "safety": "Give the modules 3.3 V, not 5 V. Do not share code that contains your WiFi password, and do not open the page to the internet. If you use a lithium battery, choose a protected cell and a ready-made charging module.",
+   "lesson": "iot"
+  }
+ ]
+}

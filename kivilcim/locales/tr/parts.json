@@ -1,0 +1,251 @@
+{
+ "group": {
+  "source": "Kaynak",
+  "basic": "Temel",
+  "output": "Çıkış",
+  "sensor": "Algılayıcı",
+  "semi": "Yarı iletken",
+  "logic": "Mantık",
+  "meter": "Ölçü"
+ },
+ "color": {
+  "red": "kırmızı",
+  "yellow": "sarı",
+  "green": "yeşil",
+  "blue": "mavi",
+  "white": "beyaz"
+ },
+ "bat": {
+  "name": "Pil",
+  "help": "Devrenin su pompası. Uzun çizgi artı (+), kısa çizgi eksi (−) uçtur.",
+  "prop": {
+   "V": "Gerilim"
+  },
+  "pins": [
+   "+",
+   "−"
+  ]
+ },
+ "ac": {
+  "name": "AC kaynak",
+  "help": "Yönü sürekli değişen gerilim üretir. Prizdeki elektrik böyledir.",
+  "prop": {
+   "V": "Tepe gerilimi",
+   "f": "Frekans"
+  }
+ },
+ "sq": {
+  "name": "Kare dalga",
+  "help": "Bir açık bir kapalı gerilim üretir (PWM).",
+  "prop": {
+   "V": "Üst gerilim",
+   "f": "Frekans",
+   "d": "Görev oranı"
+  }
+ },
+ "gnd": {
+  "name": "Toprak (GND)",
+  "help": "Sıfır noktası. Gerilimler buraya göre ölçülür."
+ },
+ "res": {
+  "name": "Direnç",
+  "help": "Akımı kısar. Dar boru gibidir.",
+  "prop": {
+   "R": "Direnç"
+  }
+ },
+ "pot": {
+  "name": "Potansiyometre",
+  "help": "Düğmeyle ayarlanan direnç. Ses düğmesi gibi.",
+  "prop": {
+   "R": "Toplam direnç",
+   "k": "Düğme konumu"
+  }
+ },
+ "cap": {
+  "name": "Kondansatör",
+  "help": "Elektrik kovası: dolar, boşalır.",
+  "prop": {
+   "C": "Kapasite"
+  }
+ },
+ "ind": {
+  "name": "Bobin",
+  "help": "Akımın ani değişmesine karşı koyar.",
+  "prop": {
+   "L": "Endüktans"
+  }
+ },
+ "trafo": {
+  "name": "Trafo",
+  "help": "AC gerilimi büyütür veya küçültür.",
+  "prop": {
+   "n": "Sarım oranı (çıkış/giriş)"
+  }
+ },
+ "sw": {
+  "name": "Anahtar",
+  "help": "Tıkla, açılsın ya da kapansın. Kapalı anahtar akımı geçirir."
+ },
+ "btn": {
+  "name": "Buton",
+  "help": "Basılı tuttuğun sürece iletir."
+ },
+ "spdt": {
+  "name": "İki yollu anahtar",
+  "help": "Akımı iki yoldan birine gönderir."
+ },
+ "fuse": {
+  "name": "Sigorta",
+  "help": "Akım fazla olursa kendini feda eder, devreyi korur.",
+  "prop": {
+   "A": "Dayanım"
+  }
+ },
+ "rly": {
+  "name": "Röle",
+  "help": "Küçük akımla çalışan büyük anahtar. Üst sol: normalde kapalı, üst sağ: normalde açık, alt: ortak.",
+  "prop": {
+   "V": "Bobin gerilimi"
+  }
+ },
+ "lamp": {
+  "name": "Ampul",
+  "help": "Üzerinden akım geçince ısınıp parlar. Anma gerilimi, tam parladığı gerilimdir.",
+  "prop": {
+   "V": "Anma gerilimi",
+   "W": "Güç"
+  }
+ },
+ "led": {
+  "name": "LED",
+  "help": "Tek yönlü ışık. Direnç koymazsan bozulur!",
+  "prop": {
+   "c": "Renk"
+  }
+ },
+ "motor": {
+  "name": "DC motor",
+  "help": "Elektriği dönmeye çevirir. Uçları ters çevir, ters döner. Anma gerilimi, tam hızla döndüğü gerilimdir.",
+  "prop": {
+   "V": "Anma gerilimi",
+   "R": "Sargı direnci"
+  }
+ },
+ "buz": {
+  "name": "Buzzer",
+  "help": "Gerilim gelince bip der. Anma gerilimi, çalışmak için istediği gerilimdir.",
+  "prop": {
+   "V": "Anma gerilimi"
+  }
+ },
+ "ldr": {
+  "name": "LDR (ışık)",
+  "help": "Işık arttıkça direnci düşer.",
+  "prop": {
+   "x": "Işık"
+  }
+ },
+ "ntc": {
+  "name": "NTC (sıcaklık)",
+  "help": "Isındıkça direnci düşer.",
+  "prop": {
+   "T": "Sıcaklık"
+  }
+ },
+ "dio": {
+  "name": "Diyot",
+  "help": "Tek yönlü sokak: akım yalnızca ok yönünde geçer."
+ },
+ "zen": {
+  "name": "Zener diyot",
+  "help": "Ters yönde belirli gerilimde iletir, gerilimi sabit tutar.",
+  "prop": {
+   "Vz": "Zener gerilimi"
+  }
+ },
+ "npn": {
+  "name": "NPN transistör",
+  "help": "Küçük beyz akımı büyük kolektör akımını yönetir.",
+  "prop": {
+   "b": "Kazanç (β)"
+  }
+ },
+ "pnp": {
+  "name": "PNP transistör",
+  "help": "NPN'in tersi: beyz aşağı çekilince iletir. Alttaki uç emiter.",
+  "prop": {
+   "b": "Kazanç (β)"
+  }
+ },
+ "nmos": {
+  "name": "N-MOSFET",
+  "help": "Gerilimle açılan musluk. Kapıya akım gitmez.",
+  "prop": {
+   "Vt": "Eşik gerilimi"
+  }
+ },
+ "opa": {
+  "name": "Op-amp",
+  "help": "Üst giriş (−), alt giriş (+). İki giriş arasındaki farkı çok büyütür.",
+  "prop": {
+   "hi": "Üst besleme",
+   "lo": "Alt besleme"
+  }
+ },
+ "t555": {
+  "name": "555 zamanlayıcı",
+  "help": "Sol taraf yukarıdan aşağıya: DIS, THR, TRG. Üst: VCC, alt: GND, sağ: OUT."
+ },
+ "lin": {
+  "name": "Mantık girişi",
+  "help": "Tıkla: 0 veya 1 (0 V veya 5 V)."
+ },
+ "lout": {
+  "name": "Mantık çıkışı",
+  "help": "1 gelirse ışığı yanar."
+ },
+ "not": {
+  "name": "NOT",
+  "help": "Tersini söyler."
+ },
+ "and": {
+  "name": "AND",
+  "help": "İkisi de 1 ise 1."
+ },
+ "or": {
+  "name": "OR",
+  "help": "En az biri 1 ise 1."
+ },
+ "nand": {
+  "name": "NAND",
+  "help": "AND'in tersi."
+ },
+ "nor": {
+  "name": "NOR",
+  "help": "OR'un tersi."
+ },
+ "xor": {
+  "name": "XOR",
+  "help": "Farklıysa 1."
+ },
+ "vm": {
+  "name": "Voltmetre",
+  "help": "Gerilim ölçer, PARALEL bağlanır."
+ },
+ "am": {
+  "name": "Ampermetre",
+  "help": "Akım ölçer, SERİ bağlanır."
+ },
+ "txt": {
+  "name": "Not",
+  "help": "Devreye not ekle.",
+  "prop": {
+   "s": "Yazı"
+  }
+ },
+ "wire": {
+  "name": "Kablo",
+  "help": "Parçaları birbirine bağlar. Direnci neredeyse sıfırdır."
+ }
+}

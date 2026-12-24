@@ -1,0 +1,1040 @@
+{
+ "terms": [
+  {
+   "id": "ac",
+   "term": "Alternating current (AC)",
+   "def": "Current that keeps changing direction. The electricity in a wall socket is AC, 50 cycles per second in Türkiye.",
+   "see": [
+    "acnedir",
+    "sinus"
+   ]
+  },
+  {
+   "id": "adc",
+   "term": "ADC",
+   "def": "A circuit that turns a voltage into a number. More bits mean a finer measurement.",
+   "see": [
+    "adc",
+    "analogoku"
+   ]
+  },
+  {
+   "id": "amper",
+   "term": "Ampere (A)",
+   "def": "The unit of current. 1 ampere means 1 coulomb of charge passing per second.",
+   "see": [
+    "akim"
+   ]
+  },
+  {
+   "id": "akim",
+   "term": "Current",
+   "def": "The amount of electricity passing through a wire each second. Its unit is the ampere.",
+   "see": [
+    "akim",
+    "ohm"
+   ]
+  },
+  {
+   "id": "aktifguc",
+   "term": "Active power",
+   "def": "The power that really does work. Its unit is the watt.",
+   "see": [
+    "pf"
+   ]
+  },
+  {
+   "id": "anahtar",
+   "term": "Switch",
+   "def": "A part that opens and closes the path of a circuit. A closed switch lets current through.",
+   "see": [
+    "anahtar",
+    "devre"
+   ]
+  },
+  {
+   "id": "analog",
+   "term": "Analog",
+   "def": "A signal that can take any value in between. Sound and temperature are like this.",
+   "see": [
+    "adc",
+    "analogoku"
+   ]
+  },
+  {
+   "id": "anot",
+   "term": "Anode",
+   "def": "The plus side of a diode. On an LED it is the long leg.",
+   "see": [
+    "diyot",
+    "led"
+   ]
+  },
+  {
+   "id": "arduino",
+   "term": "Arduino",
+   "def": "A microcontroller board that is easy to program, made with beginners in mind.",
+   "see": [
+    "mcu",
+    "ilkkod"
+   ]
+  },
+  {
+   "id": "bant",
+   "term": "Bandwidth",
+   "def": "The range of frequencies in which a circuit or instrument works well.",
+   "see": [
+    "osiloskop",
+    "filtre"
+   ]
+  },
+  {
+   "id": "baud",
+   "term": "Baud",
+   "def": "The speed of serial communication. It must be the same on both sides, for example 9600.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "beyz",
+   "term": "Base",
+   "def": "The control leg of a transistor. A small current into it controls a large one.",
+   "see": [
+    "bjt"
+   ]
+  },
+  {
+   "id": "bit",
+   "term": "Bit",
+   "def": "The smallest piece of information: 0 or 1. Eight of them make a byte.",
+   "see": [
+    "ikilik"
+   ]
+  },
+  {
+   "id": "bms",
+   "term": "BMS",
+   "def": "A circuit that protects a lithium battery from overcharge, deep discharge and short circuits.",
+   "see": [
+    "gunes",
+    "pilbakim"
+   ]
+  },
+  {
+   "id": "bobin",
+   "term": "Inductor (coil)",
+   "def": "A wound wire. It resists sudden changes in current and keeps energy in a magnetic field.",
+   "see": [
+    "bobin",
+    "rezonans"
+   ]
+  },
+  {
+   "id": "boost",
+   "term": "Boost converter",
+   "def": "A switching circuit that raises a DC voltage. There is one in every power bank.",
+   "see": [
+    "smps"
+   ]
+  },
+  {
+   "id": "breadboard",
+   "term": "Breadboard",
+   "def": "A board with holes for building circuits without solder.",
+   "see": [
+    "breadboard"
+   ]
+  },
+  {
+   "id": "buck",
+   "term": "Buck converter",
+   "def": "A switching circuit that lowers a DC voltage with little loss.",
+   "see": [
+    "smps",
+    "regul"
+   ]
+  },
+  {
+   "id": "coulomb",
+   "term": "Coulomb (C)",
+   "def": "The unit of electric charge. It is the charge of about 6 billion billion electrons.",
+   "see": [
+    "akim",
+    "kond"
+   ]
+  },
+  {
+   "id": "dac",
+   "term": "DAC",
+   "def": "A circuit that turns a number into a voltage. It is used when playing music.",
+   "see": [
+    "adc"
+   ]
+  },
+  {
+   "id": "datasheet",
+   "term": "Datasheet",
+   "def": "The manufacturer's document describing a part's pins, limits and use.",
+   "see": [
+    "datasheet"
+   ]
+  },
+  {
+   "id": "dc",
+   "term": "Direct current (DC)",
+   "def": "Current that always flows the same way. Batteries and USB give DC.",
+   "see": [
+    "acnedir"
+   ]
+  },
+  {
+   "id": "desibel",
+   "term": "Decibel (dB)",
+   "def": "A way to write large ratios with small numbers. Halving a voltage is about −6 dB.",
+   "see": [
+    "filtre"
+   ]
+  },
+  {
+   "id": "devre",
+   "term": "Circuit",
+   "def": "A closed path that lets current return to where it started.",
+   "see": [
+    "devre"
+   ]
+  },
+  {
+   "id": "dijital",
+   "term": "Digital",
+   "def": "A signal that has only fixed steps. Usually these are 0 and 1.",
+   "see": [
+    "ikilik"
+   ]
+  },
+  {
+   "id": "direnc",
+   "term": "Resistance (resistor)",
+   "def": "How hard it is for current to pass. The part that does this is called a resistor. The unit is the ohm.",
+   "see": [
+    "direnc",
+    "renk"
+   ]
+  },
+  {
+   "id": "diyot",
+   "term": "Diode",
+   "def": "A part that lets current through in one direction only.",
+   "see": [
+    "diyot",
+    "pn"
+   ]
+  },
+  {
+   "id": "dogrultucu",
+   "term": "Rectifier",
+   "def": "A circuit that makes AC flow one way. The version with four diodes is called a bridge.",
+   "see": [
+    "dogrult"
+   ]
+  },
+  {
+   "id": "duty",
+   "term": "Duty cycle",
+   "def": "In PWM, the percentage of time the signal is on.",
+   "see": [
+    "pwm",
+    "smps"
+   ]
+  },
+  {
+   "id": "elektron",
+   "term": "Electron",
+   "def": "A tiny particle with a minus charge inside atoms. In metals it carries the current.",
+   "see": [
+    "nedir"
+   ]
+  },
+  {
+   "id": "empedans",
+   "term": "Impedance",
+   "def": "The total difficulty that resistance and reactance give together in AC. Its unit is the ohm.",
+   "see": [
+    "empedans",
+    "fazor"
+   ]
+  },
+  {
+   "id": "enerji",
+   "term": "Energy",
+   "def": "Power times time. Your electricity bill counts it in kWh.",
+   "see": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "esd",
+   "term": "ESD (electrostatic discharge)",
+   "def": "The sudden release of static electricity. It can damage a chip even if you feel nothing.",
+   "see": [
+    "labguv"
+   ]
+  },
+  {
+   "id": "esp32",
+   "term": "ESP32",
+   "def": "A microcontroller with WiFi and Bluetooth that works at 3.3 V.",
+   "see": [
+    "mcu",
+    "iot"
+   ]
+  },
+  {
+   "id": "farad",
+   "term": "Farad (F)",
+   "def": "The unit of capacitance. It is huge, so µF, nF and pF are used in practice.",
+   "see": [
+    "kond"
+   ]
+  },
+  {
+   "id": "faz",
+   "term": "Phase",
+   "def": "The live wire of the mains. In AC it also means the timing of a wave.",
+   "see": [
+    "ev",
+    "fazor"
+   ]
+  },
+  {
+   "id": "fazor",
+   "term": "Phasor",
+   "def": "An arrow that shows the size and timing of a wave.",
+   "see": [
+    "fazor"
+   ]
+  },
+  {
+   "id": "filtre",
+   "term": "Filter",
+   "def": "A circuit that lets some frequencies through and holds others back.",
+   "see": [
+    "filtre"
+   ]
+  },
+  {
+   "id": "flipflop",
+   "term": "Flip-flop",
+   "def": "A one-bit memory that copies its input at the clock edge and holds it.",
+   "see": [
+    "hafiza",
+    "sayac"
+   ]
+  },
+  {
+   "id": "fourier",
+   "term": "Fourier transform",
+   "def": "A method that finds which sines a signal is made of.",
+   "see": [
+    "fourier"
+   ]
+  },
+  {
+   "id": "fpga",
+   "term": "FPGA",
+   "def": "A chip whose inner connections are set by code. Everything in it runs at the same time.",
+   "see": [
+    "fpga"
+   ]
+  },
+  {
+   "id": "frekans",
+   "term": "Frequency",
+   "def": "How many times something repeats per second. Its unit is the hertz.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "gerilim",
+   "term": "Voltage",
+   "def": "The electrical pressure that pushes electrons. It is always measured between two points, in volts.",
+   "see": [
+    "gerilim"
+   ]
+  },
+  {
+   "id": "gerilimbolucu",
+   "term": "Voltage divider",
+   "def": "Two resistors in series that make a smaller voltage from a larger one.",
+   "see": [
+    "bolucu"
+   ]
+  },
+  {
+   "id": "gerilimdusumu",
+   "term": "Voltage drop",
+   "def": "The voltage lost along a cable because of its resistance.",
+   "see": [
+    "kablo"
+   ]
+  },
+  {
+   "id": "geribesleme",
+   "term": "Feedback",
+   "def": "Sending part of the output back to the input. In an op-amp it sets the gain.",
+   "see": [
+    "opamp",
+    "pid"
+   ]
+  },
+  {
+   "id": "gnd",
+   "term": "Ground (GND)",
+   "def": "The common point that counts as 0 V in a circuit. All voltages are measured against it.",
+   "see": [
+    "gerilim",
+    "sema"
+   ]
+  },
+  {
+   "id": "guc",
+   "term": "Power",
+   "def": "How fast work gets done. It is voltage times current, measured in watts.",
+   "see": [
+    "guc"
+   ]
+  },
+  {
+   "id": "gucfaktoru",
+   "term": "Power factor (cos φ)",
+   "def": "The share of the drawn power that does useful work. Close to 1 is good.",
+   "see": [
+    "pf"
+   ]
+  },
+  {
+   "id": "gurultu",
+   "term": "Noise",
+   "def": "Unwanted electricity that mixes with a signal.",
+   "see": [
+    "gurultu"
+   ]
+  },
+  {
+   "id": "harmonik",
+   "term": "Harmonic",
+   "def": "A wave at a multiple of the base frequency, such as 2, 3 or 5 times.",
+   "see": [
+    "fourier"
+   ]
+  },
+  {
+   "id": "henry",
+   "term": "Henry (H)",
+   "def": "The unit of inductance of a coil. mH and µH are the common sizes.",
+   "see": [
+    "bobin"
+   ]
+  },
+  {
+   "id": "hertz",
+   "term": "Hertz (Hz)",
+   "def": "The unit of frequency. 50 Hz means 50 repeats per second.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "histerezis",
+   "term": "Hysteresis",
+   "def": "Having different levels for switching on and off. It stops chatter at the limit.",
+   "see": [
+    "karsi"
+   ]
+  },
+  {
+   "id": "hkopru",
+   "term": "H-bridge",
+   "def": "A circuit of four switches that changes the direction of a motor.",
+   "see": [
+    "motor",
+    "shift"
+   ]
+  },
+  {
+   "id": "i2c",
+   "term": "I²C",
+   "def": "Communication over two wires where many chips each have an address.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "inverter",
+   "term": "Inverter",
+   "def": "A device that turns DC into AC. It is found in solar systems and motor drives.",
+   "see": [
+    "gunes",
+    "motor"
+   ]
+  },
+  {
+   "id": "iletken",
+   "term": "Conductor",
+   "def": "A material that lets current pass easily, such as copper.",
+   "see": [
+    "iletken"
+   ]
+  },
+  {
+   "id": "kacakakim",
+   "term": "Residual current device (RCD)",
+   "def": "Protection that cuts the power when outgoing and returning currents differ. For people it is 30 mA.",
+   "see": [
+    "topraklama",
+    "sebeke"
+   ]
+  },
+  {
+   "id": "kapasite",
+   "term": "Capacity (capacitance)",
+   "def": "How much charge a capacitor can hold (farads), or how long a battery can supply current (mAh).",
+   "see": [
+    "kond",
+    "enerji"
+   ]
+  },
+  {
+   "id": "katot",
+   "term": "Cathode",
+   "def": "The minus side of a diode. It is marked with a stripe.",
+   "see": [
+    "diyot"
+   ]
+  },
+  {
+   "id": "kazanc",
+   "term": "Gain",
+   "def": "How many times larger the output is than the input.",
+   "see": [
+    "yukselt",
+    "opamp"
+   ]
+  },
+  {
+   "id": "kesim",
+   "term": "Cutoff frequency",
+   "def": "The frequency at which a filter's output has dropped to 71%. Also called the −3 dB point.",
+   "see": [
+    "filtre"
+   ]
+  },
+  {
+   "id": "kilitleetiketle",
+   "term": "Lockout-tagout",
+   "def": "Switching off, locking and tagging the supply before work begins.",
+   "see": [
+    "ilkyardim"
+   ]
+  },
+  {
+   "id": "kirchhoff",
+   "term": "Kirchhoff's rules",
+   "def": "Current into a point equals current out. Voltages around a loop add up to zero.",
+   "see": [
+    "kirchhoff",
+    "dugum"
+   ]
+  },
+  {
+   "id": "kisadevre",
+   "term": "Short circuit",
+   "def": "Current returning by a shortcut without going through the load. It causes great heat and danger of fire.",
+   "see": [
+    "kisa",
+    "devre"
+   ]
+  },
+  {
+   "id": "kolektor",
+   "term": "Collector / commutator",
+   "def": "In a transistor, the leg where the load current enters. In a DC motor, the part that touches the brushes is the commutator.",
+   "see": [
+    "bjt",
+    "jenerator"
+   ]
+  },
+  {
+   "id": "kompanzasyon",
+   "term": "Power factor correction",
+   "def": "Improving the power factor by adding capacitors.",
+   "see": [
+    "pf"
+   ]
+  },
+  {
+   "id": "kondansator",
+   "term": "Capacitor",
+   "def": "A part that stores charge. It fills and empties quickly.",
+   "see": [
+    "kond",
+    "rc"
+   ]
+  },
+  {
+   "id": "kontaktor",
+   "term": "Contactor",
+   "def": "A heavy-duty relay that switches large loads such as motors.",
+   "see": [
+    "kontaktor"
+   ]
+  },
+  {
+   "id": "kristal",
+   "term": "Quartz crystal",
+   "def": "A part that vibrates very steadily and makes the clock signal.",
+   "see": [
+    "sayac"
+   ]
+  },
+  {
+   "id": "kwh",
+   "term": "Kilowatt-hour (kWh)",
+   "def": "A unit of energy. It is what a 1000 watt device uses in 1 hour.",
+   "see": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "ldr",
+   "term": "LDR",
+   "def": "A sensor whose resistance falls as light increases.",
+   "see": [
+    "sensor"
+   ]
+  },
+  {
+   "id": "led",
+   "term": "LED",
+   "def": "A diode that gives light when current flows. It is always used with a resistor.",
+   "see": [
+    "led"
+   ]
+  },
+  {
+   "id": "lehim",
+   "term": "Solder",
+   "def": "An easily melted metal that joins parts together.",
+   "see": [
+    "lehim"
+   ]
+  },
+  {
+   "id": "logickapi",
+   "term": "Logic gate",
+   "def": "A circuit that looks at 0 and 1 inputs and gives a single 0 or 1.",
+   "see": [
+    "kapilar",
+    "boole"
+   ]
+  },
+  {
+   "id": "mah",
+   "term": "Milliamp-hour (mAh)",
+   "def": "A unit of battery capacity. 1000 mAh gives 1000 mA for about 1 hour.",
+   "see": [
+    "enerji",
+    "pilbakim"
+   ]
+  },
+  {
+   "id": "mikrodenetleyici",
+   "term": "Microcontroller",
+   "def": "A small computer with processor, memory and pins in one chip.",
+   "see": [
+    "mcu"
+   ]
+  },
+  {
+   "id": "modulasyon",
+   "term": "Modulation",
+   "def": "Loading information onto the height, frequency or phase of a carrier wave.",
+   "see": [
+    "modul"
+   ]
+  },
+  {
+   "id": "mosfet",
+   "term": "MOSFET",
+   "def": "A transistor switched by the voltage on its gate. Good for driving motors and LEDs.",
+   "see": [
+    "mosfet"
+   ]
+  },
+  {
+   "id": "mppt",
+   "term": "MPPT",
+   "def": "A charging method that keeps looking for the point where a solar panel gives the most power.",
+   "see": [
+    "gunes"
+   ]
+  },
+  {
+   "id": "multimetre",
+   "term": "Multimeter",
+   "def": "An instrument that measures voltage, current and resistance.",
+   "see": [
+    "multimetre"
+   ]
+  },
+  {
+   "id": "notr",
+   "term": "Neutral",
+   "def": "The return wire of the mains. Its IEC color is blue, but it should still be treated as live.",
+   "see": [
+    "ev"
+   ]
+  },
+  {
+   "id": "ntc",
+   "term": "NTC",
+   "def": "A temperature sensor whose resistance falls as it gets hotter.",
+   "see": [
+    "sensor"
+   ]
+  },
+  {
+   "id": "nyquist",
+   "term": "Nyquist rule",
+   "def": "To capture a wave correctly you must sample faster than twice its highest frequency.",
+   "see": [
+    "adc"
+   ]
+  },
+  {
+   "id": "ohm",
+   "term": "Ohm (Ω)",
+   "def": "The unit of resistance. A resistance that passes 1 ampere at 1 volt is 1 ohm.",
+   "see": [
+    "direnc",
+    "ohm"
+   ]
+  },
+  {
+   "id": "ohmkanunu",
+   "term": "Ohm's law",
+   "def": "Voltage equals current times resistance: V = I × R.",
+   "see": [
+    "ohm"
+   ]
+  },
+  {
+   "id": "opamp",
+   "term": "Op-amp",
+   "def": "A chip that greatly amplifies the difference of its two inputs. Resistors set its gain.",
+   "see": [
+    "opamp"
+   ]
+  },
+  {
+   "id": "optokuplor",
+   "term": "Optocoupler",
+   "def": "A part that passes a signal by light and keeps two circuits electrically separate.",
+   "see": [
+    "anahtarsec"
+   ]
+  },
+  {
+   "id": "osiloskop",
+   "term": "Oscilloscope",
+   "def": "An instrument that draws how a voltage changes over time.",
+   "see": [
+    "osiloskop"
+   ]
+  },
+  {
+   "id": "paralel",
+   "term": "Parallel connection",
+   "def": "Parts side by side between the same two points. The voltage is the same and the current splits.",
+   "see": [
+    "paralel"
+   ]
+  },
+  {
+   "id": "pcb",
+   "term": "Printed circuit board (PCB)",
+   "def": "A board with copper tracks onto which parts are soldered.",
+   "see": [
+    "pcb"
+   ]
+  },
+  {
+   "id": "periyot",
+   "term": "Period",
+   "def": "The time of one cycle of a wave. It is one divided by the frequency.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "pid",
+   "term": "PID",
+   "def": "A control method that reaches a target by looking at the present error, the built-up error and the trend.",
+   "see": [
+    "pid"
+   ]
+  },
+  {
+   "id": "plc",
+   "term": "PLC",
+   "def": "A rugged programmable device that runs machines in factories.",
+   "see": [
+    "plc"
+   ]
+  },
+  {
+   "id": "potansiyometre",
+   "term": "Potentiometer",
+   "def": "A resistor with three legs that you adjust by turning a knob.",
+   "see": [
+    "anahtar",
+    "bolucu"
+   ]
+  },
+  {
+   "id": "pullup",
+   "term": "Pull-up resistor",
+   "def": "A resistor that ties an idle input to plus so it is never undefined.",
+   "see": [
+    "giris",
+    "karsi"
+   ]
+  },
+  {
+   "id": "pwm",
+   "term": "PWM",
+   "def": "A way to set average power by switching on and off quickly.",
+   "see": [
+    "pwm"
+   ]
+  },
+  {
+   "id": "reaktans",
+   "term": "Reactance",
+   "def": "The difficulty that coils and capacitors give to AC without making heat.",
+   "see": [
+    "empedans"
+   ]
+  },
+  {
+   "id": "regulator",
+   "term": "Regulator",
+   "def": "A circuit that keeps the output voltage steady even when the input changes.",
+   "see": [
+    "regul"
+   ]
+  },
+  {
+   "id": "rezonans",
+   "term": "Resonance",
+   "def": "The state at one frequency where coil and capacitor cancel and the signal grows.",
+   "see": [
+    "rezonans"
+   ]
+  },
+  {
+   "id": "rms",
+   "term": "RMS (effective value)",
+   "def": "The DC value that gives the same heat as an AC wave. The 230 V of a European socket is an RMS value.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "role",
+   "term": "Relay",
+   "def": "A mechanical switch in which a small current controls a separate, larger circuit.",
+   "see": [
+    "role",
+    "anahtarsec"
+   ]
+  },
+  {
+   "id": "seri",
+   "term": "Series connection",
+   "def": "Parts one after another on a single path. The current is the same and the voltage is shared.",
+   "see": [
+    "seri"
+   ]
+  },
+  {
+   "id": "sigorta",
+   "term": "Fuse (circuit breaker)",
+   "def": "Protection that cuts the path when the current is too large. It protects the cable first.",
+   "see": [
+    "kisa",
+    "ev"
+   ]
+  },
+  {
+   "id": "silisyum",
+   "term": "Silicon",
+   "def": "The semiconductor element that chips are made of.",
+   "see": [
+    "iletken",
+    "pn"
+   ]
+  },
+  {
+   "id": "spi",
+   "term": "SPI",
+   "def": "Very fast communication over four wires.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "ssr",
+   "term": "SSR (solid state relay)",
+   "def": "A silent relay with no moving parts. It gets warm when it is on.",
+   "see": [
+    "anahtarsec"
+   ]
+  },
+  {
+   "id": "statik",
+   "term": "Static electricity",
+   "def": "Electric charge that has built up and stays in one place.",
+   "see": [
+    "nedir",
+    "labguv"
+   ]
+  },
+  {
+   "id": "tetikleme",
+   "term": "Trigger",
+   "def": "The setting that decides at which point an oscilloscope starts drawing.",
+   "see": [
+    "osiloskop"
+   ]
+  },
+  {
+   "id": "thevenin",
+   "term": "Thevenin equivalent",
+   "def": "A linear circuit seen from two terminals, written as one source and one resistor.",
+   "see": [
+    "thevenin"
+   ]
+  },
+  {
+   "id": "tolerans",
+   "term": "Tolerance",
+   "def": "How far a part may be from the value printed on it.",
+   "see": [
+    "renk"
+   ]
+  },
+  {
+   "id": "topraklama",
+   "term": "Earthing (grounding)",
+   "def": "Connecting metal cases to earth so that a fault current has a safe path.",
+   "see": [
+    "topraklama",
+    "sebeke"
+   ]
+  },
+  {
+   "id": "trafo",
+   "term": "Transformer",
+   "def": "A part that raises or lowers AC voltage with two coils.",
+   "see": [
+    "trafo"
+   ]
+  },
+  {
+   "id": "transistor",
+   "term": "Transistor",
+   "def": "A semiconductor part in which a small signal controls a large current.",
+   "see": [
+    "bjt",
+    "mosfet"
+   ]
+  },
+  {
+   "id": "uart",
+   "term": "UART",
+   "def": "Simple communication between two devices over TX and RX wires.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "ucfaz",
+   "term": "Three-phase",
+   "def": "Three AC waves 120 degrees apart. It is used in industry.",
+   "see": [
+    "ucfaz"
+   ]
+  },
+  {
+   "id": "volt",
+   "term": "Volt (V)",
+   "def": "The unit of voltage. An AA battery is 1.5 V and a wall socket in Türkiye and most of Europe is 230 V.",
+   "see": [
+    "gerilim"
+   ]
+  },
+  {
+   "id": "watt",
+   "term": "Watt (W)",
+   "def": "The unit of power. It is 1 volt times 1 ampere.",
+   "see": [
+    "guc"
+   ]
+  },
+  {
+   "id": "yalitkan",
+   "term": "Insulator",
+   "def": "A material that lets almost no current through, such as plastic.",
+   "see": [
+    "iletken"
+   ]
+  },
+  {
+   "id": "yariiletken",
+   "term": "Semiconductor",
+   "def": "A material that conducts only under conditions we can control.",
+   "see": [
+    "iletken",
+    "pn"
+   ]
+  },
+  {
+   "id": "yuk",
+   "term": "Load / electric charge",
+   "def": "The part that turns electricity into work, such as a lamp, is the load. Plus and minus are kinds of charge.",
+   "see": [
+    "devre",
+    "nedir"
+   ]
+  },
+  {
+   "id": "zamansabiti",
+   "term": "Time constant (τ)",
+   "def": "The time in which an RC circuit fills to 63%. It is R times C.",
+   "see": [
+    "rc",
+    "bobin"
+   ]
+  },
+  {
+   "id": "zener",
+   "term": "Zener diode",
+   "def": "A diode that holds a fixed voltage in reverse.",
+   "see": [
+    "regul"
+   ]
+  }
+ ]
+}

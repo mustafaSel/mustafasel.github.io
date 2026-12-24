@@ -1,0 +1,251 @@
+{
+ "group": {
+  "source": "Sources",
+  "basic": "Basics",
+  "output": "Outputs",
+  "sensor": "Sensors",
+  "semi": "Semiconductors",
+  "logic": "Logic",
+  "meter": "Meters"
+ },
+ "color": {
+  "red": "red",
+  "yellow": "yellow",
+  "green": "green",
+  "blue": "blue",
+  "white": "white"
+ },
+ "bat": {
+  "name": "Battery",
+  "help": "The water pump of the circuit. The long line is plus (+), the short line is minus (−).",
+  "prop": {
+   "V": "Voltage"
+  },
+  "pins": [
+   "+",
+   "−"
+  ]
+ },
+ "ac": {
+  "name": "AC source",
+  "help": "Makes a voltage that keeps changing direction, like the one in a wall socket.",
+  "prop": {
+   "V": "Peak voltage",
+   "f": "Frequency"
+  }
+ },
+ "sq": {
+  "name": "Square wave",
+  "help": "Switches its voltage on and off again and again (PWM).",
+  "prop": {
+   "V": "High voltage",
+   "f": "Frequency",
+   "d": "Duty cycle"
+  }
+ },
+ "gnd": {
+  "name": "Ground (GND)",
+  "help": "The zero point. Voltages are measured from here."
+ },
+ "res": {
+  "name": "Resistor",
+  "help": "Limits current, like a narrow pipe.",
+  "prop": {
+   "R": "Resistance"
+  }
+ },
+ "pot": {
+  "name": "Potentiometer",
+  "help": "A resistor you adjust with a knob, like a volume control.",
+  "prop": {
+   "R": "Total resistance",
+   "k": "Knob position"
+  }
+ },
+ "cap": {
+  "name": "Capacitor",
+  "help": "A bucket for electricity: it fills and empties.",
+  "prop": {
+   "C": "Capacitance"
+  }
+ },
+ "ind": {
+  "name": "Inductor",
+  "help": "Resists sudden changes in current.",
+  "prop": {
+   "L": "Inductance"
+  }
+ },
+ "trafo": {
+  "name": "Transformer",
+  "help": "Raises or lowers an AC voltage.",
+  "prop": {
+   "n": "Turns ratio (output/input)"
+  }
+ },
+ "sw": {
+  "name": "Switch",
+  "help": "Click to open or close it. A closed switch lets current through."
+ },
+ "btn": {
+  "name": "Push button",
+  "help": "Conducts for as long as you hold it down."
+ },
+ "spdt": {
+  "name": "Two-way switch",
+  "help": "Sends current down one of two paths."
+ },
+ "fuse": {
+  "name": "Fuse",
+  "help": "Sacrifices itself when the current is too high and saves the circuit.",
+  "prop": {
+   "A": "Rating"
+  }
+ },
+ "rly": {
+  "name": "Relay",
+  "help": "A big switch worked by a small current. Top left: normally closed, top right: normally open, bottom: common.",
+  "prop": {
+   "V": "Coil voltage"
+  }
+ },
+ "lamp": {
+  "name": "Lamp",
+  "help": "Current makes it hot, and it glows. At its rated voltage it is at full brightness.",
+  "prop": {
+   "V": "Rated voltage",
+   "W": "Power"
+  }
+ },
+ "led": {
+  "name": "LED",
+  "help": "A one-way light. Without a resistor it burns out!",
+  "prop": {
+   "c": "Color"
+  }
+ },
+ "motor": {
+  "name": "DC motor",
+  "help": "Turns electricity into rotation. Swap its two leads and it spins the other way. At its rated voltage it turns at full speed.",
+  "prop": {
+   "V": "Rated voltage",
+   "R": "Winding resistance"
+  }
+ },
+ "buz": {
+  "name": "Buzzer",
+  "help": "Beeps when it gets voltage. The rated voltage is what it needs to work.",
+  "prop": {
+   "V": "Rated voltage"
+  }
+ },
+ "ldr": {
+  "name": "LDR (light)",
+  "help": "Its resistance drops as light increases.",
+  "prop": {
+   "x": "Light"
+  }
+ },
+ "ntc": {
+  "name": "NTC (temperature)",
+  "help": "Its resistance drops as it warms up.",
+  "prop": {
+   "T": "Temperature"
+  }
+ },
+ "dio": {
+  "name": "Diode",
+  "help": "A one-way street: current passes only in the direction of the arrow."
+ },
+ "zen": {
+  "name": "Zener diode",
+  "help": "Conducts backwards at a set voltage and holds that voltage steady.",
+  "prop": {
+   "Vz": "Zener voltage"
+  }
+ },
+ "npn": {
+  "name": "NPN transistor",
+  "help": "A small base current controls a large collector current.",
+  "prop": {
+   "b": "Gain (β)"
+  }
+ },
+ "pnp": {
+  "name": "PNP transistor",
+  "help": "The opposite of NPN: it conducts when the base is pulled low. The bottom pin is the emitter.",
+  "prop": {
+   "b": "Gain (β)"
+  }
+ },
+ "nmos": {
+  "name": "N-MOSFET",
+  "help": "A tap opened by voltage. No current flows into the gate.",
+  "prop": {
+   "Vt": "Threshold voltage"
+  }
+ },
+ "opa": {
+  "name": "Op-amp",
+  "help": "Top input is (−), bottom input is (+). It amplifies the difference between them enormously.",
+  "prop": {
+   "hi": "Upper supply",
+   "lo": "Lower supply"
+  }
+ },
+ "t555": {
+  "name": "555 timer",
+  "help": "Left side, top to bottom: DIS, THR, TRG. Top: VCC, bottom: GND, right: OUT."
+ },
+ "lin": {
+  "name": "Logic input",
+  "help": "Click for 0 or 1 (0 V or 5 V)."
+ },
+ "lout": {
+  "name": "Logic output",
+  "help": "Lights up when it gets a 1."
+ },
+ "not": {
+  "name": "NOT",
+  "help": "Says the opposite."
+ },
+ "and": {
+  "name": "AND",
+  "help": "1 only if both are 1."
+ },
+ "or": {
+  "name": "OR",
+  "help": "1 if at least one is 1."
+ },
+ "nand": {
+  "name": "NAND",
+  "help": "The opposite of AND."
+ },
+ "nor": {
+  "name": "NOR",
+  "help": "The opposite of OR."
+ },
+ "xor": {
+  "name": "XOR",
+  "help": "1 if the two are different."
+ },
+ "vm": {
+  "name": "Voltmeter",
+  "help": "Measures voltage. Connect it in PARALLEL."
+ },
+ "am": {
+  "name": "Ammeter",
+  "help": "Measures current. Connect it in SERIES."
+ },
+ "txt": {
+  "name": "Note",
+  "help": "Add a note to your circuit.",
+  "prop": {
+   "s": "Text"
+  }
+ },
+ "wire": {
+  "name": "Wire",
+  "help": "Connects parts together. Its resistance is almost zero."
+ }
+}

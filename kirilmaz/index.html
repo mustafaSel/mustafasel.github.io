@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Kırılmaz Disiplin</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="web.css">
+</head>
+<body>
+<div id="app">
+  <aside id="nav">
+    <div class="brand"><img src="icon.png" alt=""><div><b>Kırılmaz</b><span>Disiplin</span></div></div>
+    <nav id="navItems"></nav>
+    <div class="nav-foot" id="navFoot"></div>
+  </aside>
+  <main id="view"></main>
+</div>
+<div id="toast"></div>
+<div id="printSheet"></div>
+<script src="../ortak.js"></script>
+<script src="kopru.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="app.js"></script>
+<script src="../ev.js" data-yer="#nav"></script>
+</body>
+</html>

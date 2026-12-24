@@ -1,0 +1,17 @@
+/* Yalnız masaüstünde anlamlı ayarlar */
+.sw:has(#sAcilis),.sw:has(#sTepsi),#sKlasor,.card.lara,#lbF{display:none!important}
+@media (max-width:760px){
+  .shell{display:flex;flex-direction:column;height:100dvh}
+  .side{padding:8px 10px}
+  .side .brand,.side-foot,.nav-sep{display:none}
+  #nav{flex-direction:row;overflow-x:auto}
+  .nav-item{width:auto;flex:none;white-space:nowrap}
+  main{flex:1;height:auto;min-height:0}
+  .top{flex-wrap:wrap;padding:12px 14px;gap:10px}
+  .top-title{flex:1 0 100%}
+  .search{flex:1;width:auto}
+  .view{padding:16px 14px 40px}
+  .frow{grid-template-columns:1fr}
+  .row{flex-wrap:wrap}.row .tx{flex:1 1 60%}
+  .cal-h{flex-wrap:wrap}.cal .ev{font-size:0;height:6px;padding:0}
+}

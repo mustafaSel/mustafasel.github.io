@@ -1,0 +1,6 @@
+{
+  "languages": [
+    { "code": "tr", "name": "Türkçe", "dir": "ltr" },
+    { "code": "en", "name": "English", "dir": "ltr" }
+  ]
+}

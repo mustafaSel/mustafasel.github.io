@@ -1,0 +1,211 @@
+{
+ "group": {
+  "start": "Başlangıç",
+  "reactive": "Kondansatör, bobin, AC",
+  "semi": "Yarı iletken",
+  "chips": "Çipler ve mantık"
+ },
+ "list": {
+  "ilk": {
+   "name": "İlk devre: ampul ve anahtar",
+   "desc": "Anahtara tıkla. Yol tamamlanınca ampul yanar."
+  },
+  "led": {
+   "name": "Dirençli LED devresi",
+   "desc": "Direnç, LED'i fazla akımdan korur. Direnci seçip değerini değiştir, parlaklığı izle."
+  },
+  "ohm": {
+   "name": "Ohm kanunu deneyi",
+   "desc": "Pilin gerilimini ve direnci değiştir. Akım her zaman V ÷ R çıkar."
+  },
+  "seri": {
+   "name": "Seri bağlı ampuller",
+   "desc": "İki ampul gerilimi paylaşır, ikisi de sönük yanar. Anahtarı açarsan ikisi birden söner."
+  },
+  "paralel": {
+   "name": "Paralel bağlı ampuller",
+   "desc": "Her ampul pilin tamamını görür ve ayrı kapatılabilir. Evin böyle bağlıdır."
+  },
+  "bolucu": {
+   "name": "Gerilim bölücü",
+   "desc": "İki direnç gerilimi oranlarına göre paylaşır."
+  },
+  "pot": {
+   "name": "Potansiyometre ile ışık ayarı",
+   "desc": "Potansiyometreyi seç, düğmesini çevir."
+  },
+  "sigorta": {
+   "name": "Kısa devre ve sigorta",
+   "desc": "Sağdaki anahtarı kapat: kısa devre olur. Sigorta atar, devreyi kurtarır. Atan sigortaya tıklayınca yenilenir."
+  },
+  "merdiven": {
+   "name": "Merdiven anahtarı (vaviyen)",
+   "desc": "Lambayı iki ayrı yerden aç kapat. Merdivenin altı ve üstü gibi."
+  },
+  "hkopru": {
+   "name": "Motorun yönünü değiştirme",
+   "desc": "İki anahtarı birlikte çevir, motor ters döner. İkisi aynı yöne bakarsa motor durur."
+  },
+  "rc": {
+   "name": "Kondansatör dolması ve boşalması",
+   "desc": "Anahtarı çevir: dolar. Tekrar çevir: boşalır. R × C = 1 saniye."
+  },
+  "rl": {
+   "name": "Bobinin nazlanması",
+   "desc": "Anahtarı kapat: akım birden değil, yavaş yavaş yükselir."
+  },
+  "ac": {
+   "name": "Alternatif akım",
+   "desc": "Noktalar ileri geri gider: AC budur. Zaman 50 kat yavaşlatıldı."
+  },
+  "trafo": {
+   "name": "Trafo",
+   "desc": "Çıkış sarımı girişin yarısı, bu yüzden gerilim de yarısı. Oranı değiştir."
+  },
+  "filtre": {
+   "name": "Alçak geçiren filtre",
+   "desc": "Kaynağın frekansını artır: çıkış küçülür. Sınır yaklaşık 159 Hz."
+  },
+  "lc": {
+   "name": "LC salınımı",
+   "desc": "Kondansatörü doldur, sonra bobine bağla. Enerji ikisi arasında salıncak gibi gider gelir."
+  },
+  "diyot": {
+   "name": "Diyot: tek yönlü yol",
+   "desc": "Soldaki diyot doğru yönde, ampul yanar. Sağdaki ters, ampul yanmaz."
+  },
+  "yarim": {
+   "name": "Yarım dalga doğrultucu",
+   "desc": "Diyot, dalganın eksi yarısını keser. Anahtarla kondansatörü ekle: çıkış düzleşir."
+  },
+  "kopru": {
+   "name": "Köprü doğrultucu",
+   "desc": "Dört diyot iki yarıyı da işe yarar hale getirir. Adaptörlerin kalbi."
+  },
+  "zener": {
+   "name": "Zener ile sabit gerilim",
+   "desc": "Pilin gerilimini 7 V ile 20 V arasında değiştir. Çıkış yaklaşık 5 V'ta kalır."
+  },
+  "npn": {
+   "name": "Transistör anahtar",
+   "desc": "Butona basılı tut. Beyzdeki minik akım, LED'in büyük akımını açar."
+  },
+  "gece": {
+   "name": "Otomatik gece lambası",
+   "desc": "LDR'yi seç, ışığı azalt. Karanlık olunca LED kendiliğinden yanar."
+  },
+  "mosfet": {
+   "name": "MOSFET ile motor sürme",
+   "desc": "Mantık girişine tıkla. 5 V'luk işaret, motorun akımını açar. Sağdaki diyot bobin tepmesini söndürür."
+  },
+  "pwm": {
+   "name": "PWM ile parlaklık",
+   "desc": "Kare dalga kaynağının görev oranını değiştir. LED çok hızlı yanıp söner, göz ortalamayı görür."
+  },
+  "role": {
+   "name": "Röle",
+   "desc": "Soldaki 5 V'luk küçük devre, sağdaki 12 V'luk ayrı devreyi açar. İki devre birbirine değmez."
+  },
+  "yukselt": {
+   "name": "Transistörlü yükselteç",
+   "desc": "Girişteki minik dalga, kolektörde yaklaşık 4 kat büyük ve ters çıkar."
+  },
+  "flip": {
+   "name": "İki transistörlü flaşör",
+   "desc": "Çipsiz yanıp sönen devre. Transistörler sırayla birbirini kapatır."
+  },
+  "opamp": {
+   "name": "Op-amp ile 5 kat büyütme",
+   "desc": "1 V girer, 5 V çıkar. Kazanç = 1 + 4k/1k."
+  },
+  "termostat": {
+   "name": "Sıcaklık alarmı",
+   "desc": "NTC'yi seç, ısıt. Potansiyometreyle ayarlanan sınırı geçince LED yanar."
+  },
+  "z555": {
+   "name": "555 ile yanıp sönen LED",
+   "desc": "Kondansatör dolar, boşalır, dolar... LED bu ritimle yanar söner."
+  },
+  "kapilar": {
+   "name": "Temel kapılar",
+   "desc": "Girişlere tıkla, üç kapının cevabını karşılaştır."
+  },
+  "toplayici": {
+   "name": "Yarım toplayıcı",
+   "desc": "Bilgisayarın toplama yapan en küçük parçası. 1 + 1 = 10 (ikilik)."
+  },
+  "sr": {
+   "name": "Hafıza: SR mandal",
+   "desc": "Üst girişi 0 yapıp tekrar 1 yap: üst çıkış 1'de kalır. Devre bunu hatırlar!"
+  }
+ },
+ "task": {
+  "lamp": {
+   "title": "Ampulü yak",
+   "desc": "Pil ile ampul arasındaki yol kopuk. Uçlardan kablo çekerek halkayı tamamla.",
+   "hint": "Yuvarlak uçtan tut, öbür uca sürükle. Akımın pilden çıkıp pile dönmesi gerekir."
+  },
+  "safeLed": {
+   "title": "LED'i bozmadan yak",
+   "desc": "LED'den 8 ile 20 mA arası akım geçir. Doğru direnci sen koy.",
+   "hint": "R = (9 V − 1,9 V) ÷ 0,015 A ≈ 470 Ω. Direnci palete tıklayıp yerleştir."
+  },
+  "reversed": {
+   "title": "Ters giden parça",
+   "desc": "Her şey bağlı ama LED yanmıyor. Hatayı bul ve düzelt.",
+   "hint": "LED tek yönlüdür. Seç, R tuşuna iki kez bas."
+  },
+  "bothBright": {
+   "title": "İki ampul de tam parlasın",
+   "desc": "Şu an seri bağlılar ve sönükler. Pili 9 V bırak, bağlantıyı değiştirerek ikisini de tam parlat.",
+   "hint": "Paralel bağla: iki ampulün de uçları doğrudan pilin iki ucuna gitsin."
+  },
+  "tenMilliamp": {
+   "title": "Tam 10 mA",
+   "desc": "Ampermetre 10 mA göstersin. Pilin gerilimine dokunmadan yap.",
+   "hint": "R = V ÷ I = 5 ÷ 0,010 = 500 Ω."
+  },
+  "threeVolts": {
+   "title": "9 volttan 3 volt çıkar",
+   "desc": "Voltmetre 3 V göstersin. Pil 9 V kalacak.",
+   "hint": "Alt direnç toplamın üçte biri olmalı: üst 2 kΩ, alt 1 kΩ."
+  },
+  "findShort": {
+   "title": "Kısa devreyi bul",
+   "desc": "Ampul yanmıyor, pil aşırı akım veriyor. Suçlu kabloyu sil.",
+   "hint": "Akım kolay yolu sever. Ampulün iki ucunu doğrudan birleştiren kabloya bak, seç ve Delete'e bas."
+  },
+  "twoSeconds": {
+   "title": "2 saniyelik gecikme",
+   "desc": "Kondansatör, dolunca ulaşacağı gerilimin %63'üne 2 saniyede varsın. Yani zaman sabiti (R × C) 2 saniye olsun.",
+   "hint": "C = 100 µF ise R = 2 ÷ 0,0001 = 20 kΩ."
+  },
+  "transistor": {
+   "title": "Transistörü çalıştır",
+   "desc": "Beyze akım gitmiyor. 1 kΩ ile 100 kΩ arası bir dirençle beyzi artıya bağla, LED yansın.",
+   "hint": "Boştaki uç ile üst kablo arasına 10 kΩ koy."
+  },
+  "gainThree": {
+   "title": "3 kat büyüt",
+   "desc": "Girişte 2 V var. Op-amp çıkışında 6 V elde et.",
+   "hint": "Kazanç = 1 + Rüst/Rsol. 1 + 2k/1k = 3."
+  },
+  "nandOr": {
+   "title": "Yalnız NAND ile OR yap",
+   "desc": "Sadece NAND kapıları kullanarak OR kur. Girişlerden biri 1 ise lamba yansın.",
+   "hint": "Bir NAND'in iki girişini birleştirirsen NOT olur. A ve B'yi ayrı ayrı tersle, sonra üçüncü NAND'e ver."
+  },
+  "smooth": {
+   "title": "Dalgayı düzleştir",
+   "desc": "Köprü doğrultucunun çıkışındaki dalgalanma 1 V'un altına insin.",
+   "hint": "Anahtarı kapat, kondansatörü büyüt. 500 Ω yük için 150 µF yetmez, 220 µF ve üstü rahat yeter."
+  }
+ },
+ "note": {
+  "and": "AND (ve)",
+  "or": "OR (veya)",
+  "xor": "XOR (farklıysa)",
+  "sum": "Toplam",
+  "carry": "Elde"
+ }
+}

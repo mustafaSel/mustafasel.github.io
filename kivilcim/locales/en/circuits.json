@@ -1,0 +1,211 @@
+{
+ "group": {
+  "start": "First steps",
+  "reactive": "Capacitors, inductors, AC",
+  "semi": "Semiconductors",
+  "chips": "Chips and logic"
+ },
+ "list": {
+  "ilk": {
+   "name": "First circuit: lamp and switch",
+   "desc": "Click the switch. When the path is complete, the lamp lights up."
+  },
+  "led": {
+   "name": "Lighting an LED",
+   "desc": "The resistor protects the LED from too much current. Select the resistor, change its value and watch the brightness."
+  },
+  "ohm": {
+   "name": "Ohm's law experiment",
+   "desc": "Change the battery voltage and the resistance. The current always comes out as V ÷ R."
+  },
+  "seri": {
+   "name": "Lamps in series",
+   "desc": "Two lamps share the voltage, so both are dim. Open the switch and both go out."
+  },
+  "paralel": {
+   "name": "Lamps in parallel",
+   "desc": "Each lamp gets the full battery voltage and has its own switch. Your home is wired this way."
+  },
+  "bolucu": {
+   "name": "Voltage divider",
+   "desc": "Two resistors share the voltage in proportion to their values."
+  },
+  "pot": {
+   "name": "Dimming with a potentiometer",
+   "desc": "Select the potentiometer and turn its knob."
+  },
+  "sigorta": {
+   "name": "Short circuit and fuse",
+   "desc": "Close the switch on the right to make a short circuit. The fuse blows and saves the circuit. Click the blown fuse to replace it."
+  },
+  "merdiven": {
+   "name": "Staircase switch (two-way)",
+   "desc": "Turn the lamp on and off from two places, like the bottom and top of a staircase."
+  },
+  "hkopru": {
+   "name": "Reversing a motor",
+   "desc": "Flip both switches together and the motor runs backwards. If both point the same way, it stops."
+  },
+  "rc": {
+   "name": "Charging and discharging a capacitor",
+   "desc": "Flip the switch and it charges. Flip it back and it discharges. R × C = 1 second."
+  },
+  "rl": {
+   "name": "The reluctant inductor",
+   "desc": "Close the switch: the current rises gradually, not all at once."
+  },
+  "ac": {
+   "name": "Alternating current",
+   "desc": "The dots move back and forth. That is AC. Time is slowed down 50 times."
+  },
+  "trafo": {
+   "name": "Transformer",
+   "desc": "The output has half as many turns as the input, so it gives half the voltage. Try changing the ratio."
+  },
+  "filtre": {
+   "name": "Low-pass filter",
+   "desc": "Raise the source frequency and the output shrinks. The cutoff is about 159 Hz."
+  },
+  "lc": {
+   "name": "LC oscillation",
+   "desc": "Charge the capacitor, then connect it to the inductor. Energy swings back and forth between them."
+  },
+  "diyot": {
+   "name": "Diode: a one-way path",
+   "desc": "The left diode faces the right way, so its lamp lights. The right one is reversed, so its lamp stays dark."
+  },
+  "yarim": {
+   "name": "Half-wave rectifier",
+   "desc": "The diode cuts off the negative half of the wave. Use the switch to add the capacitor and smooth the output."
+  },
+  "kopru": {
+   "name": "Bridge rectifier",
+   "desc": "Four diodes put both halves of the wave to use. This is the heart of a power adapter."
+  },
+  "zener": {
+   "name": "Steady voltage with a Zener",
+   "desc": "Change the battery between 7 V and 20 V. The output stays near 5 V."
+  },
+  "npn": {
+   "name": "Transistor as a switch",
+   "desc": "Hold the button down. A tiny base current switches on the LED's much larger current."
+  },
+  "gece": {
+   "name": "Automatic night light",
+   "desc": "Select the LDR and reduce the light. When it gets dark, the LED turns on by itself."
+  },
+  "mosfet": {
+   "name": "Driving a motor with a MOSFET",
+   "desc": "Click the logic input. A 5 V signal turns on the motor's current. The diode on the right absorbs the kick from the winding."
+  },
+  "pwm": {
+   "name": "Brightness with PWM",
+   "desc": "Change the duty cycle of the square wave. The LED blinks so fast that your eye sees only the average."
+  },
+  "role": {
+   "name": "Relay",
+   "desc": "The small 5 V circuit on the left switches a separate 12 V circuit on the right. The two never touch."
+  },
+  "yukselt": {
+   "name": "Transistor amplifier",
+   "desc": "The tiny wave at the input comes out at the collector about 4 times larger, and upside down."
+  },
+  "flip": {
+   "name": "Two-transistor flasher",
+   "desc": "A blinking circuit without a chip. The transistors take turns switching each other off."
+  },
+  "opamp": {
+   "name": "Amplify 5 times with an op-amp",
+   "desc": "1 V goes in, 5 V comes out. Gain = 1 + 4k/1k."
+  },
+  "termostat": {
+   "name": "Temperature alarm",
+   "desc": "Select the NTC and warm it up. When it passes the limit set by the potentiometer, the LED turns on."
+  },
+  "z555": {
+   "name": "Blinking LED with a 555",
+   "desc": "The capacitor fills, empties, fills again... The LED blinks to that rhythm."
+  },
+  "kapilar": {
+   "name": "Basic gates",
+   "desc": "Click the inputs and compare the answers of the three gates."
+  },
+  "toplayici": {
+   "name": "Half adder",
+   "desc": "The smallest adding part of a computer. 1 + 1 = 10 (in binary)."
+  },
+  "sr": {
+   "name": "Memory: SR latch",
+   "desc": "Set the top input to 0, then back to 1: the top output stays at 1. The circuit remembers!"
+  }
+ },
+ "task": {
+  "lamp": {
+   "title": "Light the lamp",
+   "desc": "The path between the battery and the lamp is broken. Drag wires from the pins to complete the loop.",
+   "hint": "Grab a round pin and drag to the other pin. Current must leave the battery and return to it."
+  },
+  "safeLed": {
+   "title": "Light the LED safely",
+   "desc": "Send between 8 and 20 mA through the LED. You add the right resistor.",
+   "hint": "R = (9 V − 1.9 V) ÷ 0.015 A ≈ 470 Ω. Pick the resistor from the palette and place it."
+  },
+  "reversed": {
+   "title": "The backwards part",
+   "desc": "Everything is connected but the LED stays dark. Find the mistake and fix it.",
+   "hint": "An LED works in one direction only. Select it and press R twice."
+  },
+  "bothBright": {
+   "title": "Both lamps at full brightness",
+   "desc": "Right now they are in series and dim. Leave the battery at 9 V and change the wiring so both shine fully.",
+   "hint": "Connect them in parallel: the two pins of each lamp go straight to the two ends of the battery."
+  },
+  "tenMilliamp": {
+   "title": "Exactly 10 mA",
+   "desc": "Make the ammeter read 10 mA. Do it without touching the battery voltage.",
+   "hint": "R = V ÷ I = 5 ÷ 0.010 = 500 Ω."
+  },
+  "threeVolts": {
+   "title": "Get 3 volts from 9",
+   "desc": "Make the voltmeter read 3 V. The battery stays at 9 V.",
+   "hint": "The lower resistor must be one third of the total: 2 kΩ on top, 1 kΩ below."
+  },
+  "findShort": {
+   "title": "Find the short circuit",
+   "desc": "The lamp is dark and the battery is giving far too much current. Delete the wire that causes it.",
+   "hint": "Current loves the easy path. Look for the wire that joins the two pins of the lamp directly, select it and press Delete."
+  },
+  "twoSeconds": {
+   "title": "A 2 second delay",
+   "desc": "Let the capacitor reach 63% of its final voltage in 2 seconds. In other words, make the time constant (R × C) 2 seconds.",
+   "hint": "If C = 100 µF, then R = 2 ÷ 0.0001 = 20 kΩ."
+  },
+  "transistor": {
+   "title": "Get the transistor working",
+   "desc": "No current reaches the base. Connect the base to plus through a resistor between 1 kΩ and 100 kΩ so the LED lights.",
+   "hint": "Put 10 kΩ between the unconnected pin and the top wire."
+  },
+  "gainThree": {
+   "title": "Amplify 3 times",
+   "desc": "There are 2 V at the input. Get 6 V at the op-amp output.",
+   "hint": "Gain = 1 + Rtop/Rleft. 1 + 2k/1k = 3."
+  },
+  "nandOr": {
+   "title": "Make OR from NAND only",
+   "desc": "Build an OR using only NAND gates. The lamp should light if either input is 1.",
+   "hint": "Join the two inputs of a NAND and it becomes a NOT. Invert A and B separately, then feed both into a third NAND."
+  },
+  "smooth": {
+   "title": "Smooth the wave",
+   "desc": "Get the ripple at the output of the bridge rectifier below 1 V.",
+   "hint": "Close the switch and make the capacitor bigger. For a 500 Ω load, 150 µF is not enough and 220 µF or more is plenty."
+  }
+ },
+ "note": {
+  "and": "AND",
+  "or": "OR",
+  "xor": "XOR (different)",
+  "sum": "Sum",
+  "carry": "Carry"
+ }
+}

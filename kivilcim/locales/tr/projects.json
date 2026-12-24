@@ -1,0 +1,413 @@
+{
+ "projects": [
+  {
+   "id": "firstLed",
+   "level": "zero",
+   "title": "İlk LED'in",
+   "summary": "Pil, direnç ve LED ile ilk gerçek devreni kur.",
+   "minutes": 15,
+   "parts": [
+    "1 adet 9 V pil",
+    "1 adet 9 V pil başlığı",
+    "1 adet breadboard",
+    "1 adet kırmızı LED (5 mm)",
+    "1 adet 470 Ω direnç (sarı, mor, kahverengi)",
+    "2 adet jumper kablo"
+   ],
+   "steps": [
+    "Pil başlığının kırmızı telini breadboard'un artı hattına, siyah telini eksi hattına tak. Pili henüz bağlama.",
+    "Direncin bir bacağını artı hattına, öbürünü 10. sütuna sok.",
+    "LED'in uzun bacağını 10. sütuna, kısa bacağını 11. sütuna sok.",
+    "11. sütundan eksi hattına bir kablo çek.",
+    "Bağlantıları bir kez daha kontrol et.",
+    "Pili başlığa tak. LED ışık vermeli."
+   ],
+   "tips": [
+    "Işık vermiyorsa önce LED'i ters çevir.",
+    "Direnci 1 kΩ yap, LED kısılır. Sebebi Ohm kanunudur.",
+    "LED'den geçen akım: (9 − 2) ÷ 470 ≈ 15 mA."
+   ],
+   "safety": "LED'i dirençsiz bağlama, aniden bozulup patlayabilir. Pilin iki ucunu birbirine değdirme.",
+   "sim": "led",
+   "lesson": "breadboard"
+  },
+  {
+   "id": "morse",
+   "level": "beginner",
+   "title": "Mors telgrafı",
+   "summary": "Butona basarak ışık ve sesle gizli mesaj yolla.",
+   "minutes": 20,
+   "parts": [
+    "1 adet 9 V pil ve başlığı",
+    "1 adet breadboard",
+    "1 adet buton (4 bacaklı)",
+    "1 adet LED",
+    "1 adet 470 Ω direnç",
+    "1 adet aktif buzzer (3 - 24 V, kendi kendine öten tür)",
+    "5 adet jumper kablo"
+   ],
+   "steps": [
+    "Butonu breadboard'un ortadaki yarığının üstüne oturt.",
+    "Butonun bir tarafını artı hattına bağla.",
+    "Butonun karşı köşesindeki bacaktan 20. sütuna bir kablo çek. Bu sütun, basınca artı olacak.",
+    "20. sütundan 470 Ω dirençle LED'in uzun bacağına git, kısa bacağı eksi hattına bağla.",
+    "Buzzer'ın artı ucunu 20. sütuna, eksi ucunu eksi hattına bağla. LED ile paralel oldu.",
+    "Pili tak ve butona bas. Hem ışık hem ses gelmeli.",
+    "Kısa bas nokta, uzun bas çizgi. SOS: üç kısa, üç uzun, üç kısa."
+   ],
+   "tips": [
+    "Dört bacaklı butonda çapraz iki bacağı kullanırsan her zaman doğru bağlarsın.",
+    "Buzzer hep ötüyorsa butonun aynı tarafındaki iki bacağı kullanmışsındır.",
+    "Uzun kabloyla butonu başka odaya koy, gerçek telgraf olur."
+   ],
+   "safety": "Buzzer'ı kulağına yaklaştırma. İş bitince pili çıkar.",
+   "sim": "ilk",
+   "lesson": "anahtar"
+  },
+  {
+   "id": "dimmer",
+   "level": "beginner",
+   "title": "Işık kısma düğmesi",
+   "summary": "Potansiyometreyle LED'in parlaklığını elinle ayarla.",
+   "minutes": 20,
+   "parts": [
+    "1 adet 9 V pil ve başlığı",
+    "1 adet breadboard",
+    "1 adet 1 kΩ doğrusal potansiyometre (B1K)",
+    "1 adet LED",
+    "1 adet 470 Ω direnç",
+    "4 adet jumper kablo",
+    "1 adet multimetre (varsa)"
+   ],
+   "steps": [
+    "Potansiyometreyi breadboard'a sok. Üç bacağı ayrı sütunlarda olsun.",
+    "Kenardaki bacaklardan birini artı, öbürünü eksi hattına bağla.",
+    "Ortadaki bacaktan 470 Ω dirençle LED'in uzun bacağına git.",
+    "LED'in kısa bacağını eksi hattına bağla.",
+    "Pili tak ve düğmeyi yavaşça çevir.",
+    "Multimetren varsa orta bacak ile eksi arasındaki gerilimi ölç. 0 ile 9 V arasında gezer."
+   ],
+   "tips": [
+    "LED yaklaşık 2 V'a kadar hiç ışık vermez. Bu onun eşiğidir.",
+    "Düğme ters yönde çalışıyorsa kenardaki iki bacağın yerini değiştir.",
+    "Potansiyometre hep akım çeker (yaklaşık 9 mA), işin bitince pili çıkar."
+   ],
+   "safety": "470 Ω direnci atlama. Düğme sona gelince LED'e doğrudan 9 V gider ve LED bozulur.",
+   "sim": "pot",
+   "lesson": "bolucu"
+  },
+  {
+   "id": "electromagnet",
+   "level": "beginner",
+   "title": "Elektromıknatıs vinci",
+   "summary": "Demir çividen, açılıp kapanan bir mıknatıs yap ve ataçları taşı.",
+   "minutes": 30,
+   "parts": [
+    "1 adet demir çivi veya cıvata (8 - 10 cm)",
+    "8 m emaye kaplı bakır tel (0,3 mm)",
+    "1 adet AA kalem pil ve pil yuvası",
+    "1 adet buton",
+    "1 parça zımpara",
+    "Bir avuç ataç",
+    "Biraz bant"
+   ],
+   "steps": [
+    "Telin başında 15 cm boş bırak, sonra çiviye sık sık ve hep aynı yönde sar.",
+    "Katman bitince üstüne aynı yönde dönerek geri sar. 200 sarımı geçmek yeter.",
+    "Sonda da 15 cm bırak ve sargıyı bantla.",
+    "Telin iki ucundaki verniği zımparayla iyice kazı, bakır parlasın.",
+    "Pil, buton ve teli seri bağla.",
+    "Butona bas, çiviyi ataçlara yaklaştır. Kaç tanesini kaldırıyor?",
+    "Butonu bırak. Ataçların çoğu düşer."
+   ],
+   "tips": [
+    "Çalışmıyorsa çoğunlukla vernik tam kazınmamıştır.",
+    "Sarım sayısını yarıya indirip yeniden dene, farkı say.",
+    "Tel yaklaşık 2 Ω'dur, akım yaklaşık 0,75 A olur. Pil bu yüzden çabuk biter."
+   ],
+   "safety": "Butona her seferinde en çok 5 saniye bas. Tel ve pil ısınır. Lityum pil, 9 V pil veya akü kullanma. Kalp pili taşıyan kişilerden ve banka kartlarından uzak tut.",
+   "lesson": "miknatis"
+  },
+  {
+   "id": "nightLight",
+   "level": "beginner",
+   "title": "Otomatik gece lambası",
+   "summary": "Karanlık olunca kendi kendine yanan lamba. Yazılım yok.",
+   "minutes": 40,
+   "parts": [
+    "1 adet 9 V pil ve başlığı",
+    "1 adet breadboard",
+    "1 adet BC547 transistör",
+    "1 adet LDR (GL5528)",
+    "1 adet 100 kΩ direnç",
+    "1 adet 1 kΩ direnç",
+    "1 adet 470 Ω direnç",
+    "1 adet beyaz LED",
+    "6 adet jumper kablo"
+   ],
+   "steps": [
+    "Transistörün düz yüzü sana baksın. Soldan sağa bacaklar: kolektör, beyz, emiter. Üçünü ayrı sütunlara sok.",
+    "Emiteri eksi hattına bağla.",
+    "100 kΩ direnci artı hattından boş bir sütuna koy. Buraya \"orta nokta\" diyelim.",
+    "LDR'yi orta nokta ile eksi hattı arasına koy.",
+    "1 kΩ direnci orta nokta ile beyz arasına koy.",
+    "Artı hattından 470 Ω dirençle LED'in uzun bacağına git, kısa bacağı kolektöre bağla.",
+    "Pili tak. LDR'yi elinle kapat, LED ışık versin. Elini çek, sönsün."
+   ],
+   "tips": [
+    "LED fazla erken ışık veriyorsa 100 kΩ yerine 220 kΩ koy. Fazla geç ışık veriyorsa 47 kΩ dene.",
+    "LED'in ışığı LDR'ye vurursa titrer. Aralarına küçük bir karton koy.",
+    "Aydınlıkta LDR'nin direnci düşer, beyzi eksiye çeker ve transistör kapanır."
+   ],
+   "safety": "Bu devre yalnız pille çalışır. Prizdeki lambayı açmak için kullanma.",
+   "sim": "gece",
+   "lesson": "sensor"
+  },
+  {
+   "id": "rainAlarm",
+   "level": "beginner",
+   "title": "Yağmur ve su alarmı",
+   "summary": "Bir damla su değince öten alarm. Çamaşır için de, taşan kova için de iş görür.",
+   "minutes": 40,
+   "parts": [
+    "1 adet 9 V pil ve başlığı",
+    "1 adet breadboard",
+    "2 adet BC547 transistör",
+    "1 adet 10 kΩ direnç",
+    "1 adet 100 kΩ direnç",
+    "1 adet aktif buzzer (3 - 24 V, en çok 30 mA)",
+    "2 parça çıplak bakır tel (5'er cm)",
+    "7 adet jumper kablo"
+   ],
+   "steps": [
+    "İki transistörü de tak. Düz yüz sana bakınca soldan sağa: kolektör, beyz, emiter.",
+    "Birinci transistörün emiterini ikincinin beyzine bağla. Bu ikiliye Darlington denir, kazançları çarpılır.",
+    "İki kolektörü birleştir.",
+    "İkinci transistörün emiterini eksi hattına bağla.",
+    "Buzzer'ın artısını artı hattına, eksisini birleşik kolektörlere bağla.",
+    "100 kΩ direnci birinci beyz ile eksi hattı arasına koy. Kuruyken kapalı kalmasını sağlar.",
+    "Artı hattından 10 kΩ dirençle birinci bakır tele git. İkinci bakır teli birinci beyze bağla.",
+    "İki teli bir kağıdın üstünde 5 mm arayla yan yana yapıştır. Pili tak, araya su damlat."
+   ],
+   "tips": [
+    "Saf su az iletir, musluk ve yağmur suyu bu devreye yeter.",
+    "Hiç ötmüyorsa iki teli birbirine değdir. O zaman ötüyorsa devre sağlamdır, telleri yaklaştır.",
+    "Teller zamanla yeşillenir. Silip temizle."
+   ],
+   "safety": "Yalnız 9 V pille kullan. Suya girecek hiçbir devreyi adaptör veya prizle besleme.",
+   "sim": "npn",
+   "lesson": "bjt"
+  },
+  {
+   "id": "blinker555",
+   "level": "intermediate",
+   "title": "555 ile flaşör",
+   "summary": "Efsane 555 çipiyle kendi ritmini tutan bir ışık yap.",
+   "minutes": 45,
+   "parts": [
+    "1 adet 9 V pil ve başlığı",
+    "1 adet breadboard",
+    "1 adet NE555 (DIP-8)",
+    "1 adet 10 kΩ direnç (R1)",
+    "1 adet 47 kΩ direnç (R2)",
+    "1 adet 470 Ω direnç",
+    "1 adet 10 µF elektrolitik kondansatör (16 V veya üstü)",
+    "1 adet 10 nF seramik kondansatör",
+    "1 adet 100 nF seramik kondansatör",
+    "1 adet LED",
+    "8 adet jumper kablo"
+   ],
+   "steps": [
+    "Çipi ortadaki yarığa oturt. Çentik solda olsun: 1. bacak sol alttadır, sayılar saat yönünün tersine gider.",
+    "1. bacağı eksi, 8. ve 4. bacakları artı hattına bağla.",
+    "10 kΩ'u artı hattı ile 7. bacak arasına koy.",
+    "47 kΩ'u 7. bacak ile 6. bacak arasına koy.",
+    "2. ve 6. bacakları birbirine bağla.",
+    "10 µF'ın artısını 2. bacağa, çizgili eksi bacağını eksi hattına bağla.",
+    "10 nF'ı 5. bacak ile eksi hattı arasına, 100 nF'ı artı ile eksi hattı arasına, çipin yanına koy.",
+    "3. bacaktan 470 Ω dirençle LED'in uzun bacağına git, kısa bacağı eksi hattına bağla.",
+    "Pili tak. LED saniyede yaklaşık 1,4 kez yanıp söner."
+   ],
+   "tips": [
+    "Yavaşlatmak için 10 µF yerine 47 µF koy.",
+    "47 kΩ yerine 100 kΩ potansiyometre ve seri 1 kΩ takarsan hız düğmesi olur.",
+    "Hiç çalışmıyorsa 4. bacağın artıya bağlı olduğuna bak."
+   ],
+   "safety": "Elektrolitik kondansatörün yönüne dikkat et. Ters bağlanırsa ısınır ve patlayabilir.",
+   "sim": "z555",
+   "lesson": "ne555"
+  },
+  {
+   "id": "trafficLight",
+   "level": "intermediate",
+   "title": "Arduino trafik lambası",
+   "summary": "Üç LED ve birkaç satır kodla gerçek gibi çalışan trafik ışığı.",
+   "minutes": 40,
+   "parts": [
+    "1 adet Arduino Uno ve USB kablosu",
+    "1 adet breadboard",
+    "1 adet kırmızı, 1 adet sarı, 1 adet yeşil LED",
+    "3 adet 220 Ω direnç",
+    "4 adet jumper kablo"
+   ],
+   "steps": [
+    "Arduino'nun GND bacağını breadboard'un eksi hattına bağla. USB henüz takılı olmasın.",
+    "Üç LED'i ayrı sütunlara tak, kısa bacakları eksi hattına bağla.",
+    "Her LED'in uzun bacağına bir 220 Ω direnç koy.",
+    "Dirençlerin öbür uçlarını bağla: kırmızı 10., sarı 9., yeşil 8. bacağa.",
+    "setup içine yaz: pinMode(10, OUTPUT); pinMode(9, OUTPUT); pinMode(8, OUTPUT);",
+    "loop içine sırayla yaz: kırmızı 5 saniye, kırmızı ve sarı 1 saniye, yeşil 5 saniye, sarı 2 saniye. Her adımda digitalWrite ile yak veya söndür, delay ile bekle.",
+    "USB'yi tak, kartını ve portunu seç, Yükle'ye bas."
+   ],
+   "tips": [
+    "Yeni adıma geçerken önceki LED'i LOW yapmayı unutma.",
+    "2. bacağa buton ekleyip yaya geçidi yapmayı dene.",
+    "Aynı işi delay yerine millis ile yazarsan buton hiç kaçmaz."
+   ],
+   "safety": "Kabloların yerini USB çekiliyken değiştir. Her LED'in kendi direnci olsun.",
+   "lesson": "ilkkod"
+  },
+  {
+   "id": "runningLights",
+   "level": "intermediate",
+   "title": "Yürüyen ışıklar",
+   "summary": "74HC595 ile yalnız 3 bacaktan 8 LED sür.",
+   "minutes": 60,
+   "parts": [
+    "1 adet Arduino Uno ve USB kablosu",
+    "1 adet breadboard",
+    "1 adet 74HC595 (DIP-16)",
+    "8 adet kırmızı LED",
+    "8 adet 390 Ω direnç",
+    "1 adet 100 nF seramik kondansatör",
+    "15 adet jumper kablo"
+   ],
+   "steps": [
+    "Çipi yarığa oturt, çentik solda. 1. bacak sol alttadır.",
+    "16. ve 10. bacakları 5 V'a, 8. ve 13. bacakları GND'ye bağla. 100 nF'ı 16 ile 8 arasına koy.",
+    "Arduino 11'i 14. bacağa (DATA), 12'yi 11. bacağa (CLOCK), 8'i 12. bacağa (LATCH) bağla.",
+    "8 çıkış 15, 1, 2, 3, 4, 5, 6 ve 7. bacaklardır. Her birinden 390 Ω dirençle bir LED'in uzun bacağına git.",
+    "LED'lerin kısa bacaklarını GND'ye bağla.",
+    "setup içinde 8, 11 ve 12. bacakları OUTPUT yap.",
+    "loop içinde i değerini 0'dan 7'ye saydır. Her seferinde: LATCH'i LOW yap, shiftOut(11, 12, MSBFIRST, 1 << i) yaz, LATCH'i HIGH yap, delay(80) ile bekle.",
+    "Yükle ve ışığın yürümesini izle."
+   ],
+   "tips": [
+    "Işık 7'den 0'a da dönerse ileri geri giden tarayıcı ışığı olur.",
+    "LED'ler rastgele ışık veriyorsa 13. bacağın (OE) GND'de, 10. bacağın 5 V'ta olduğuna bak.",
+    "İkinci 74HC595'i 9. bacaktan zincirleyip 16 LED yap."
+   ],
+   "safety": "Çipin toplam akımı 70 mA'i geçmesin. 390 Ω yerine daha küçük direnç kullanma.",
+   "lesson": "shift"
+  },
+  {
+   "id": "parkingSensor",
+   "level": "intermediate",
+   "title": "Park algılayıcısı",
+   "summary": "Ultrasonik algılayıcıyla mesafe ölç, yaklaştıkça daha hızlı ötsün.",
+   "minutes": 60,
+   "parts": [
+    "1 adet Arduino Uno ve USB kablosu",
+    "1 adet breadboard",
+    "1 adet HC-SR04 ultrasonik algılayıcı",
+    "1 adet aktif buzzer (5 V, en çok 20 mA)",
+    "1 adet kırmızı LED",
+    "1 adet 220 Ω direnç",
+    "8 adet jumper kablo"
+   ],
+   "steps": [
+    "HC-SR04'ü tak. VCC'yi 5 V'a, GND'yi GND'ye bağla.",
+    "TRIG'i 9., ECHO'yu 10. bacağa bağla.",
+    "Buzzer'ın artısını 6. bacağa, eksisini GND'ye bağla.",
+    "LED'i 220 Ω dirençle 7. bacak ile GND arasına koy.",
+    "setup içinde 9, 6 ve 7'yi OUTPUT, 10'u INPUT yap ve Serial.begin(9600) yaz.",
+    "Ölçüm için TRIG'i 10 mikrosaniye HIGH yap, sonra LOW yap. Süreyi oku: long us = pulseIn(10, HIGH, 30000);",
+    "Mesafeyi bul: cm = us / 58. Sonuç 0 ise yankı gelmemiştir, o ölçümü atla.",
+    "50 cm'den yakınsa buzzer'ı öttür. Bekleme süresini cm × 10 ms yap, yaklaştıkça hızlansın. 10 cm'den yakınsa sürekli ötsün ve LED ışık versin.",
+    "Seri ekranda değerleri izle ve bir cetvelle karşılaştır."
+   ],
+   "tips": [
+    "58 sayısı sesin hızından gelir: ses 1 cm gidip dönmek için yaklaşık 58 µs harcar.",
+    "Yumuşak kumaş ve eğik yüzey sesi geri yollamaz.",
+    "ESP32 kullanırsan ECHO 5 V verir. Araya 1 kΩ ve 2 kΩ bölücü koy."
+   ],
+   "safety": "Bu bir oyuncaktır. Gerçek arabada veya insan güvenliği gereken yerde ona güvenme.",
+   "lesson": "sensor"
+  },
+  {
+   "id": "autoFan",
+   "level": "advanced",
+   "title": "Sıcaklığa göre çalışan fan",
+   "summary": "Sıcaklığı ölç, ısındıkça fanı PWM ile hızlandır.",
+   "minutes": 75,
+   "parts": [
+    "1 adet Arduino Uno ve USB kablosu",
+    "1 adet breadboard",
+    "1 adet LM35 sıcaklık algılayıcı",
+    "1 adet IRLZ44N MOSFET",
+    "1 adet 12 V DC fan (2 telli, en çok 0,3 A)",
+    "1 adet 12 V 1 A hazır adaptör ve DC jak (vidalı uçlu)",
+    "1 adet 1N4007 diyot",
+    "1 adet 220 Ω direnç",
+    "1 adet 10 kΩ direnç",
+    "1 adet 100 nF seramik kondansatör",
+    "10 adet jumper kablo"
+   ],
+   "steps": [
+    "LM35'in düz yüzü sana baksın: sol bacak 5 V, orta bacak A0, sağ bacak GND. 100 nF'ı 5 V ile GND arasına koy.",
+    "MOSFET'in yazılı yüzü sana baksın: soldan sağa kapı, savak, kaynak.",
+    "Kaynağı GND'ye bağla. Kapı ile GND arasına 10 kΩ koy.",
+    "Arduino 9. bacaktan 220 Ω dirençle kapıya git.",
+    "Fanın kırmızı telini adaptörün 12 V ucuna, siyah telini savağa bağla.",
+    "Diyodu fanın iki ucuna ters koy: çizgili uç 12 V tarafında olsun.",
+    "Adaptörün eksisi ile Arduino'nun GND'sini birleştir. 12 V'u Arduino'nun hiçbir bacağına değdirme.",
+    "Kodda sıcaklığı oku: float c = analogRead(A0) * 500.0 / 1024.0;",
+    "25 °C altında analogWrite(9, 0), 35 °C üstünde 255 yaz. Arada: analogWrite(9, map(c * 10, 250, 350, 90, 255));",
+    "Önce adaptörsüz yükle ve sıcaklığı seri ekranda gör. Doğruysa adaptörü tak."
+   ],
+   "tips": [
+    "Fan düşük PWM'de vızıldayıp dönmüyorsa 90 olan alt değeri yükselt.",
+    "Fan açılıp kapanıp duruyorsa histerezis ekle: 26'da aç, 24'te kapat.",
+    "IRF540 bu iş için uygun değildir, 5 V ile tam açılmaz."
+   ],
+   "safety": "Yalnız hazır, kapalı kutulu 12 V adaptör kullan, içini açma. Dönen fana parmağını sokma. Diyodu ters takarsan adaptörü kısa devre edersin, bağlamadan önce iki kez bak.",
+   "sim": "mosfet",
+   "lesson": "mosfet"
+  },
+  {
+   "id": "weatherStation",
+   "level": "advanced",
+   "title": "ESP32 hava istasyonu",
+   "summary": "Sıcaklık, nem ve basıncı ekranda ve telefonunda göster.",
+   "minutes": 120,
+   "parts": [
+    "1 adet ESP32 DevKit kartı ve USB kablosu",
+    "1 adet BME280 modülü (3,3 V, I²C)",
+    "1 adet SSD1306 OLED ekran (0,96 inç, 128×64, I²C)",
+    "1 adet breadboard",
+    "8 adet jumper kablo",
+    "1 adet 5 V USB adaptör veya powerbank"
+   ],
+   "steps": [
+    "USB takılı değilken iki modülün VCC ucunu 3V3'e, GND ucunu GND'ye bağla.",
+    "İki modülün SDA uçlarını GPIO 21'e, SCL uçlarını GPIO 22'ye bağla. İkisi aynı hattı paylaşır, çünkü adresleri farklıdır.",
+    "Arduino IDE'de kart yöneticisinden \"esp32\" paketini kur.",
+    "Kütüphane yöneticisinden \"Adafruit BME280\" ve \"Adafruit SSD1306\" kütüphanelerini kur.",
+    "Önce kütüphanenin BME280 örneğini yükle. Adres hatası alırsan 0x76 yerine 0x77 dene.",
+    "Sonra ekran örneğini dene (adres çoğunlukla 0x3C). İkisi de çalışınca kodları birleştir.",
+    "WiFi.begin(ad, şifre) ile ağa bağlan ve verilen IP adresini ekrana yaz.",
+    "WebServer kütüphanesiyle \"/\" sayfasında üç değeri gösteren kısa bir yazı döndür.",
+    "Aynı WiFi'daki telefonunun tarayıcısına bu IP adresini yaz.",
+    "Her 10 saniyede bir ölçüp ekranı ve sayfayı yenile."
+   ],
+   "tips": [
+    "BME280'i ESP32'den birkaç santim uzağa koy. Kart ısınır ve sıcaklığı yüksek gösterir.",
+    "Ucuz modüllerin bir bölümü BMP280'dir, nem ölçmez. Satın alırken sor.",
+    "Pille çalıştıracaksan derin uyku kullan ve ekranı kapat.",
+    "Dışarıya koyacaksan yağmur almayan ama hava alan bir kutu seç, güneşten koru."
+   ],
+   "safety": "Modüllere 5 V değil 3,3 V ver. WiFi şifreni içeren kodu paylaşma, sayfayı internete açma. Lityum pil kullanırsan koruma devreli pil ve hazır şarj modülü seç.",
+   "lesson": "iot"
+  }
+ ]
+}

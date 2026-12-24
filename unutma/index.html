@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Unutma</title>
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="web.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><img src="img/icon.png" alt=""><div><b>Unutma</b><small>Hayatının son tarihleri</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <main>
+    <header class="top">
+      <div class="top-title" id="topTitle"></div>
+      <label class="search"><span>⌕</span><input id="q" type="search" placeholder="Her şeyde ara… (Ctrl+K)" autocomplete="off"></label>
+      <button class="btn primary" id="addBtn">＋ Yeni ekle</button>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+<div id="modal" class="modal" hidden></div>
+<div id="lightbox" class="lightbox" hidden></div>
+<div id="toast" class="toast"></div>
+<script src="../ortak.js"></script>
+<script src="kopru.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script src="../ev.js" data-yer=".side"></script>
+</body>
+</html>

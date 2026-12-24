@@ -1,0 +1,48 @@
+{
+  "units": {
+    "tanis": {
+      "title": "Elektrikle tanışma",
+      "desc": "Hiçbir şey bilmeden başla. Formül yok, sadece fikir."
+    },
+    "kanun": {
+      "title": "Temel kanunlar",
+      "desc": "Elektroniğin dört işlemi. Bunları bilen gerisini çözer."
+    },
+    "parca": {
+      "title": "Parçalar ve aletler",
+      "desc": "Eline al, tanı, bağla, ölç."
+    },
+    "depo": {
+      "title": "Kondansatör, bobin, mıknatıs",
+      "desc": "Elektriği depolayan ve hareket ettiren parçalar."
+    },
+    "ac": {
+      "title": "Alternatif akım",
+      "desc": "Prizdeki elektriğin dünyası."
+    },
+    "yari": {
+      "title": "Yarı iletkenler",
+      "desc": "Diyottan transistöre: elektroniğin asıl sihri."
+    },
+    "analog": {
+      "title": "Analog çipler",
+      "desc": "Op-amp, 555 ve algılayıcılar."
+    },
+    "dijital": {
+      "title": "Dijital elektronik",
+      "desc": "Sıfır ve birle düşünmek."
+    },
+    "mcu": {
+      "title": "Mikrodenetleyiciler",
+      "desc": "Devrene beyin tak: Arduino ile programlama."
+    },
+    "guc": {
+      "title": "Ev, sanayi ve enerji",
+      "desc": "Sigorta kutusundan santrale."
+    },
+    "zirve": {
+      "title": "Zirve: mühendislik",
+      "desc": "Mühendislerin kullandığı düşünme araçları."
+    }
+  }
+}

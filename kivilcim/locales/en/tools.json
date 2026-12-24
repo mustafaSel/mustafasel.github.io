@@ -1,0 +1,524 @@
+{
+ "group": {
+  "basic": "Basics",
+  "energy": "Energy and wiring",
+  "electronics": "Electronics",
+  "digital": "Digital"
+ },
+ "unit": {
+  "hour": "{x} h",
+  "day": {
+   "one": "{x} day",
+   "other": "{x} days"
+  },
+  "money": "${x}",
+  "hourShort": "hours",
+  "dayShort": "days",
+  "moneyPerKwh": "$ / kWh"
+ },
+ "price": "0.2",
+ "error": {
+  "required": "This box is empty. Type a number.",
+  "number": "I could not read that as a number. Example: 4.7 or 4k7",
+  "positive": "It must be greater than zero.",
+  "negative": "It cannot be negative.",
+  "range": "That number is too extreme to calculate.",
+  "integer": "It must be a whole number, such as 1, 2 or 3.",
+  "min": "It must be at least {limit}.",
+  "max": "It can be at most {limit}.",
+  "option": "Pick one from the list.",
+  "two": "Fill in two boxes and I will find the other two.",
+  "onlyTwo": "Only two boxes can be filled. Clear one of them.",
+  "tooMany": "You can add up to 50 parts.",
+  "ledVoltage": "The supply must be higher than the total LED voltage, or the LED will not light.",
+  "baseVoltage": "The driving voltage must be higher than the base voltage, or the transistor will not turn on.",
+  "dropAll": "All of the voltage would be lost along this cable. Use a thicker or shorter one.",
+  "digits": "One of these characters does not exist in this base. Binary uses only 0 and 1."
+ },
+ "warn": {
+  "dangerVoltage": "Above 50 V can kill. Only a licensed electrician should work at this voltage.",
+  "quarterWatt": "An ordinary ¼ W resistor cannot handle this power. Choose one with a higher rating.",
+  "hugeCurrent": "This is a huge current. Wires and batteries would overheat, and a fire could start.",
+  "oneValue": "Add at least two values to compare.",
+  "loadLow": "Your load has a low resistance and pulls the output down. Make it at least 10 times R2.",
+  "firstBlack": "The first band is never black. You may be holding the resistor backwards.",
+  "rounded": "This value cannot be written exactly with this many bands. The closest one is shown.",
+  "socketLimit": "A single European socket supplies at most 16 A, about 3680 W.",
+  "highDrain": "This is a lot of current for the size of the battery. It will heat up and run out sooner than calculated.",
+  "selfDischarge": "Over such a long time the battery also drains by itself. The real time will be shorter.",
+  "lowPf": "cos φ is below 0.90. The wires carry extra current for nothing, and businesses pay for reactive power.",
+  "drop5": "With a hot cable the drop is over 5%. Use a thicker cable.",
+  "drop3": "With a hot cable the drop is over 3%. That is too much for lighting.",
+  "overheat": "This current could overheat a cable this thin. It is a fire hazard, so use a thicker one.",
+  "ledHigh": "More than 20 mA is too much for an ordinary 5 mm LED. It will wear out early or burn out.",
+  "ledMargin": "Less than 1 V is left for the resistor. A tiny change in supply will change the current a lot. Use fewer LEDs or a higher supply.",
+  "capEnergy": "This capacitor can be dangerous. It stays charged even when the power is off, so it must be discharged through a resistor before anyone touches it.",
+  "overdamped": "The resistance is so high that the circuit settles without oscillating.",
+  "pinLimit": "20 mA is the limit for most microcontroller pins. Consider a MOSFET or a second transistor.",
+  "lowDrive": "The margin is small. The transistor may not turn on fully and could overheat. Between 3 and 10 is good.",
+  "clip": "The output cannot go beyond the supply, so the peaks are cut off. A real op-amp stops slightly earlier still.",
+  "raLow": "Keep RA above 1 kΩ. Otherwise the transistor inside the 555 is strained.",
+  "bigPower": "This is far too much power for an ordinary resistor. You need a power resistor with a heat sink, and it will still get very hot."
+ },
+ "note": {
+  "notDesign": "This result is for learning. It is not a design approval. A licensed electrician or engineer must choose the cable, breaker and residual current device."
+ },
+ "prefix": {
+  "1": "no prefix",
+  "p": "pico (p)",
+  "n": "nano (n)",
+  "u": "micro (µ)",
+  "m": "milli (m)",
+  "k": "kilo (k)",
+  "M": "mega (M)",
+  "G": "giga (G)"
+ },
+ "color": {
+  "black": "black",
+  "brown": "brown",
+  "red": "red",
+  "orange": "orange",
+  "yellow": "yellow",
+  "green": "green",
+  "blue": "blue",
+  "violet": "violet",
+  "grey": "gray",
+  "white": "white",
+  "gold": "gold",
+  "silver": "silver"
+ },
+ "ohm": {
+  "name": "Ohm's law and power",
+  "desc": "Fill in any two of the four boxes and the other two appear.",
+  "formula": "V = I × R\nP = V × I",
+  "in": {
+   "V": "Voltage",
+   "I": "Current",
+   "R": "Resistance",
+   "P": "Power"
+  },
+  "out": {
+   "V": "Voltage",
+   "I": "Current",
+   "R": "Resistance",
+   "P": "Power"
+  }
+ },
+ "birim": {
+  "name": "Unit converter",
+  "desc": "Turn milli into kilo, or micro into nano.",
+  "formula": "1 k = 1000\n1 m = 1 ÷ 1000",
+  "in": {
+   "x": "Number",
+   "from": "From",
+   "to": "To",
+   "unit": "Unit"
+  },
+  "out": {
+   "y": "Result",
+   "factor": "Multiplier"
+  }
+ },
+ "renkkod": {
+  "name": "Resistor color code",
+  "desc": "Pick the colors to see the value, or type a value to see the colors.",
+  "formula": "Digits × multiplier ± tolerance",
+  "in": {
+   "mode": "What do you want to do?",
+   "n": "Number of bands",
+   "b1": "Band 1",
+   "b2": "Band 2",
+   "b3": "Band 3",
+   "mult": "Multiplier",
+   "R": "Resistance",
+   "tol": "Tolerance",
+   "tcr": "Temperature coefficient"
+  },
+  "opt": {
+   "mode": {
+    "read": "Find the value from colors",
+    "find": "Find the colors from a value"
+   },
+   "n": {
+    "4": "4 bands",
+    "5": "5 bands",
+    "6": "6 bands"
+   }
+  },
+  "out": {
+   "R": "Resistance",
+   "tol": "Tolerance",
+   "min": "Lowest",
+   "max": "Highest",
+   "tcr": "Temperature coefficient"
+  },
+  "bands": "Bands: {list}"
+ },
+ "ledr": {
+  "name": "LED resistor",
+  "desc": "Find the resistor that keeps your LED safe.",
+  "formula": "R = (Vsupply − n × Vled) ÷ I",
+  "in": {
+   "Vs": "Supply voltage",
+   "Vf": "LED voltage",
+   "I": "Current you want",
+   "n": "LEDs in series"
+  },
+  "hint": {
+   "Vf": "About 1.9 V for red, 2.2 V for green, 3 V for blue and white."
+  },
+  "out": {
+   "R": "Calculated resistor",
+   "E": "Standard resistor to use",
+   "Ireal": "Current with that resistor",
+   "P": "Power in the resistor",
+   "rate": "Resistor rating, at least"
+  }
+ },
+ "sp": {
+  "name": "Series and parallel",
+  "desc": "Combine resistors, capacitors or inductors.",
+  "formula": "Series: R1 + R2 + ...\nParallel: 1 ÷ (1/R1 + 1/R2 + ...)",
+  "formulaC": "Parallel: C1 + C2 + ...\nSeries: 1 ÷ (1/C1 + 1/C2 + ...)",
+  "in": {
+   "kind": "Part",
+   "list": "Values"
+  },
+  "opt": {
+   "kind": {
+    "R": "Resistor",
+    "C": "Capacitor",
+    "L": "Inductor"
+   }
+  },
+  "out": {
+   "series": "In series",
+   "parallel": "In parallel"
+  },
+  "add": "Add a value",
+  "remove": "Remove value {n}",
+  "nth": "Value {n}"
+ },
+ "bolucu": {
+  "name": "Voltage divider",
+  "desc": "Make a voltage smaller with two resistors.",
+  "formula": "Vout = Vin × R2 ÷ (R1 + R2)",
+  "in": {
+   "Vin": "Input voltage",
+   "R1": "R1 (top)",
+   "R2": "R2 (bottom)",
+   "RL": "Load resistance"
+  },
+  "out": {
+   "Vout": "Output voltage",
+   "Vopen": "Output with no load",
+   "I": "Current from the supply",
+   "P1": "Power in R1",
+   "P2": "Power in R2"
+  }
+ },
+ "fatura": {
+  "name": "Electricity bill",
+  "desc": "How much electricity does an appliance use?",
+  "formula": "kWh = W × hours ÷ 1000",
+  "in": {
+   "W": "Appliance power",
+   "n": "How many",
+   "h": "Hours per day",
+   "d": "Number of days",
+   "price": "Price of 1 kWh"
+  },
+  "hint": {
+   "price": "Use the unit price on your own bill. The number here is only an example.",
+   "W": "It is printed on the label of the appliance."
+  },
+  "out": {
+   "kwh": "Energy used",
+   "cost": "Cost",
+   "year": "Cost over a full year"
+  }
+ },
+ "pil": {
+  "name": "Battery life",
+  "desc": "How long will a battery run your device?",
+  "formula": "Time = capacity × usable part ÷ current",
+  "in": {
+   "C": "Battery capacity",
+   "I": "Current drawn",
+   "eff": "Usable part"
+  },
+  "hint": {
+   "eff": "You cannot use all of a battery. 80% is a good guess."
+  },
+  "out": {
+   "h": "Run time",
+   "d": "In days",
+   "c": "Discharge rate"
+  }
+ },
+ "kablo": {
+  "name": "Voltage drop in a cable",
+  "desc": "How much voltage is lost along a long cable?",
+  "formula": "ΔV = 2 × L × I × cos φ × ρ ÷ A\nFor three-phase, use √3 instead of 2.",
+  "in": {
+   "mat": "Conductor",
+   "ph": "Supply type",
+   "V": "Voltage",
+   "I": "Current",
+   "L": "One-way length",
+   "A": "Cross-section",
+   "pf": "cos φ"
+  },
+  "opt": {
+   "mat": {
+    "cu": "Copper",
+    "al": "Aluminum"
+   },
+   "ph": {
+    "1": "Single-phase",
+    "3": "Three-phase",
+    "dc": "DC (battery, LED strip)"
+   }
+  },
+  "out": {
+   "dv": "Drop, cold cable (20 °C)",
+   "pc": "As a percentage",
+   "dvHot": "Drop, hot cable (standard design value)",
+   "pcHot": "As a percentage",
+   "Vend": "Voltage at the end of the hot cable",
+   "loss": "Power lost as heat in the cable",
+   "need": "Smallest size for a 3% drop"
+  },
+  "more": "even {x} is not enough"
+ },
+ "ucfaz": {
+  "name": "AC power: one and three phase",
+  "desc": "Find active, reactive and apparent power.",
+  "formula": "P = √3 × V × I × cos φ\nFor single-phase, leave out √3.",
+  "in": {
+   "ph": "Supply type",
+   "V": "Voltage",
+   "I": "Current",
+   "pf": "cos φ"
+  },
+  "opt": {
+   "ph": {
+    "1": "Single-phase",
+    "3": "Three-phase"
+   }
+  },
+  "hint": {
+   "V": "For three-phase, enter the voltage between phases: 400 V. For single-phase, 230 V."
+  },
+  "out": {
+   "P": "Active power (does the work)",
+   "Q": "Reactive power (goes back and forth)",
+   "S": "Apparent power",
+   "phi": "Phase angle φ",
+   "Vf": "Phase to neutral voltage"
+  }
+ },
+ "trafo": {
+  "name": "Transformer",
+  "desc": "Find the voltage from the number of turns.",
+  "formula": "V2 = V1 × N2 ÷ N1\nI1 = I2 × N2 ÷ N1",
+  "in": {
+   "V1": "Input voltage",
+   "N1": "Input turns",
+   "N2": "Output turns",
+   "I2": "Output current"
+  },
+  "out": {
+   "V2": "Output voltage",
+   "n": "Turns ratio (N1 ÷ N2)",
+   "I1": "Input current",
+   "S": "Power carried"
+  }
+ },
+ "rc": {
+  "name": "RC timing",
+  "desc": "How long does a capacitor take to charge?",
+  "formula": "τ = R × C\nV(t) = V × (1 − e^(−t ÷ τ))",
+  "in": {
+   "R": "Resistance",
+   "C": "Capacitance",
+   "V": "Supply voltage",
+   "t": "Time passed"
+  },
+  "out": {
+   "tau": "Time constant τ (63% charged)",
+   "full": "Counts as full (5τ)",
+   "up": "Voltage at that time, charging",
+   "down": "Voltage at that time, discharging",
+   "E": "Energy when full"
+  }
+ },
+ "filtre": {
+  "name": "Filter frequency",
+  "desc": "Which frequencies pass and which are blocked?",
+  "formula": "RC: fc = 1 ÷ (2π × R × C)\nRL: fc = R ÷ (2π × L)",
+  "in": {
+   "type": "Circuit",
+   "pass": "Type",
+   "R": "Resistance",
+   "C": "Capacitance",
+   "L": "Inductance",
+   "f": "Frequency to try"
+  },
+  "opt": {
+   "type": {
+    "rc": "Resistor + capacitor",
+    "rl": "Resistor + inductor"
+   },
+   "pass": {
+    "low": "Low-pass",
+    "high": "High-pass"
+   }
+  },
+  "out": {
+   "fc": "Cutoff frequency",
+   "g": "Reaches the output",
+   "db": "In decibels",
+   "ph": "Phase shift"
+  }
+ },
+ "lc": {
+  "name": "LC resonance",
+  "desc": "At what frequency do a coil and a capacitor oscillate?",
+  "formula": "f = 1 ÷ (2π × √(L × C))",
+  "in": {
+   "L": "Inductance",
+   "C": "Capacitance",
+   "R": "Series resistance"
+  },
+  "out": {
+   "f": "Resonant frequency",
+   "X": "Reactance of the coil there",
+   "Q": "Quality factor Q",
+   "bw": "Bandwidth"
+  }
+ },
+ "bjt": {
+  "name": "Transistor base resistor",
+  "desc": "What goes on the base when an NPN is used as a switch?",
+  "formula": "RB = (Vin − VBE) ÷ (k × IC ÷ β)",
+  "in": {
+   "Vin": "Driving voltage",
+   "Vbe": "Base voltage VBE",
+   "Ic": "Load current IC",
+   "b": "Gain β",
+   "k": "Safety margin k"
+  },
+  "hint": {
+   "k": "How many times more base current than strictly needed? 3 to 10 is good."
+  },
+  "out": {
+   "Ibmin": "Minimum base current",
+   "Ib": "Base current with margin",
+   "R": "Calculated resistor",
+   "E": "Standard resistor to use",
+   "P": "Heat in the transistor (roughly)"
+  }
+ },
+ "opamp": {
+  "name": "Op-amp gain",
+  "desc": "Set the gain with two resistors.",
+  "formula": "Non-inverting: 1 + Rf ÷ Rg\nInverting: −Rf ÷ Rg",
+  "in": {
+   "type": "Connection",
+   "Rf": "Feedback resistor Rf",
+   "Rg": "Resistor Rg",
+   "Vin": "Input voltage",
+   "Vs": "Supply (±)"
+  },
+  "opt": {
+   "type": {
+    "non": "Non-inverting",
+    "inv": "Inverting",
+    "buf": "Buffer (gain of 1)"
+   }
+  },
+  "out": {
+   "A": "Gain",
+   "db": "In decibels",
+   "ideal": "Output it should have",
+   "Vout": "Output you really get"
+  }
+ },
+ "ne555": {
+  "name": "555 timer",
+  "desc": "Set a blinking speed or a delay.",
+  "formula": "f = 1.44 ÷ ((RA + 2 × RB) × C)\nt = 1.1 × RA × C",
+  "in": {
+   "mode": "Mode",
+   "Ra": "RA",
+   "Rb": "RB",
+   "C": "Capacitance"
+  },
+  "opt": {
+   "mode": {
+    "astable": "Keeps blinking",
+    "mono": "Single pulse (delay)"
+   }
+  },
+  "out": {
+   "f": "Frequency",
+   "T": "Length of one cycle",
+   "hi": "Time on",
+   "lo": "Time off",
+   "duty": "Duty cycle",
+   "t": "Pulse length"
+  }
+ },
+ "db": {
+  "name": "Decibels",
+  "desc": "Turn a ratio into decibels, or decibels into a ratio.",
+  "formula": "Voltage: 20 × log10(ratio)\nPower: 10 × log10(ratio)",
+  "in": {
+   "dir": "What do you want to do?",
+   "kind": "For what?",
+   "a": "Input",
+   "b": "Output",
+   "x": "Decibels"
+  },
+  "opt": {
+   "dir": {
+    "toDb": "Ratio to dB",
+    "toRatio": "dB to ratio"
+   },
+   "kind": {
+    "volt": "Voltage or current",
+    "power": "Power"
+   }
+  },
+  "out": {
+   "db": "Decibels",
+   "ratio": "Ratio",
+   "pct": "Change"
+  }
+ },
+ "taban": {
+  "name": "Number bases",
+  "desc": "Convert between decimal, binary, octal and hexadecimal.",
+  "formula": "1010 = 8 + 0 + 2 + 0 = 10",
+  "in": {
+   "from": "Your number is",
+   "x": "Number"
+  },
+  "opt": {
+   "from": {
+    "2": "Binary",
+    "8": "Octal",
+    "10": "Decimal",
+    "16": "Hexadecimal"
+   }
+  },
+  "out": {
+   "dec": "Decimal",
+   "bin": "Binary",
+   "oct": "Octal",
+   "hex": "Hexadecimal",
+   "bits": "Bits needed"
+  }
+ }
+}

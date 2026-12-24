@@ -1,0 +1,524 @@
+{
+ "group": {
+  "basic": "Temel",
+  "energy": "Enerji ve tesisat",
+  "electronics": "Elektronik",
+  "digital": "Dijital"
+ },
+ "unit": {
+  "hour": "{x} saat",
+  "day": {
+   "one": "{x} gün",
+   "other": "{x} gün"
+  },
+  "money": "{x} TL",
+  "hourShort": "saat",
+  "dayShort": "gün",
+  "moneyPerKwh": "TL / kWh"
+ },
+ "price": "3",
+ "error": {
+  "required": "Bu kutu boş. Bir sayı yaz.",
+  "number": "Bunu sayı olarak okuyamadım. Örnek: 4,7 ya da 4k7",
+  "positive": "Sıfırdan büyük bir sayı olmalı.",
+  "negative": "Eksi olamaz.",
+  "range": "Bu sayı hesaplanamayacak kadar uç bir değer.",
+  "integer": "Tam sayı olmalı. Örnek: 1, 2, 3",
+  "min": "En az {limit} olmalı.",
+  "max": "En fazla {limit} olabilir.",
+  "option": "Listeden bir seçenek seç.",
+  "two": "İki kutu doldur, kalan ikisini ben bulayım.",
+  "onlyTwo": "Yalnızca iki kutu dolu olmalı. Birini boşalt.",
+  "tooMany": "En fazla 50 parça ekleyebilirsin.",
+  "ledVoltage": "Kaynak gerilimi LED'lerin toplam geriliminden büyük olmalı. Yoksa LED yanmaz.",
+  "baseVoltage": "Süren gerilim beyz geriliminden büyük olmalı. Yoksa transistör açılmaz.",
+  "dropAll": "Bu kabloda gerilimin tamamı yolda kaybolur. Kesiti büyüt ya da mesafeyi kısalt.",
+  "digits": "Bu tabanda olmayan bir karakter var. İkilikte yalnızca 0 ve 1 kullanılır."
+ },
+ "warn": {
+  "dangerVoltage": "50 V'un üstü insanı öldürebilir. Bu gerilimde yalnızca yetkili elektrikçi çalışır.",
+  "quarterWatt": "¼ W'lık sıradan direnç bu gücü kaldırmaz. Daha yüksek güçlü bir direnç seç.",
+  "hugeCurrent": "Bu çok büyük bir akım. Kablo ve pil aşırı ısınır, yangın çıkabilir.",
+  "oneValue": "Karşılaştırma için en az iki değer ekle.",
+  "loadLow": "Bağladığın yük küçük dirençli, çıkışı aşağı çekiyor. Yük, R2'nin en az 10 katı olsun.",
+  "firstBlack": "İlk bant siyah olmaz. Direnci ters tutuyor olabilirsin.",
+  "rounded": "Bu değer bu kadar bantla tam yazılamıyor. En yakını gösterildi.",
+  "socketLimit": "Tek bir prizden 16 A, yani yaklaşık 3680 W'tan fazlası çekilmez.",
+  "highDrain": "Pilin kapasitesine göre çok fazla akım çekiyorsun. Pil ısınır ve hesaplanandan önce biter.",
+  "selfDischarge": "Bu kadar uzun sürede pil kendi kendine de boşalır. Gerçek süre daha kısa olur.",
+  "lowPf": "cos φ 0,90'ın altında. Kablolar boşuna yüklenir, işletmeler reaktif bedel öder.",
+  "drop5": "Isınmış kabloda düşüm %5'i geçiyor. Kesiti büyüt.",
+  "drop3": "Isınmış kabloda düşüm %3'ü geçiyor. Aydınlatma için fazla sayılır.",
+  "overheat": "Bu akım bu kesiti aşırı ısıtabilir. Yangın tehlikesi var, kesiti büyüt.",
+  "ledHigh": "Sıradan 5 mm LED için 20 mA üstü fazladır. Ömrü kısalır ya da bozulur.",
+  "ledMargin": "Dirence 1 V'tan az kalıyor. Gerilim azıcık oynasa akım çok değişir. LED sayısını azalt ya da kaynağı yükselt.",
+  "capEnergy": "Bu kondansatör tehlikeli olabilir. Devre kapalıyken bile yük tutar, dokunmadan önce dirençle boşaltılmalı.",
+  "overdamped": "Direnç büyük, devre salınmadan söner.",
+  "pinLimit": "20 mA, çoğu mikrodenetleyici bacağının sınırıdır. MOSFET ya da ikinci bir transistör düşün.",
+  "lowDrive": "Pay az. Transistör tam açılmayıp ısınabilir. 3 ile 10 arası iyidir.",
+  "clip": "Çıkış besleme gerilimini aşamaz, dalganın tepesi kesilir. Gerçek op-amp'ta sınır biraz daha da düşüktür.",
+  "raLow": "RA 1 kΩ'un altında olmasın. 555'in içindeki transistör zorlanır.",
+  "bigPower": "Bu güç sıradan bir direnç için çok büyük. Soğutuculu güç direnci gerekir, yine de çok ısınır."
+ },
+ "note": {
+  "notDesign": "Bu sonuç öğrenmek içindir, tesisat onayı değildir. Kablo, sigorta ve kaçak akım rölesi seçimini yetkili elektrikçi ya da mühendis yapar."
+ },
+ "prefix": {
+  "1": "öneksiz",
+  "p": "piko (p)",
+  "n": "nano (n)",
+  "u": "mikro (µ)",
+  "m": "mili (m)",
+  "k": "kilo (k)",
+  "M": "mega (M)",
+  "G": "giga (G)"
+ },
+ "color": {
+  "black": "siyah",
+  "brown": "kahverengi",
+  "red": "kırmızı",
+  "orange": "turuncu",
+  "yellow": "sarı",
+  "green": "yeşil",
+  "blue": "mavi",
+  "violet": "mor",
+  "grey": "gri",
+  "white": "beyaz",
+  "gold": "altın",
+  "silver": "gümüş"
+ },
+ "ohm": {
+  "name": "Ohm kanunu ve güç",
+  "desc": "Dört kutudan ikisini doldur, diğer ikisi hemen bulunsun.",
+  "formula": "V = I × R\nP = V × I",
+  "in": {
+   "V": "Gerilim",
+   "I": "Akım",
+   "R": "Direnç",
+   "P": "Güç"
+  },
+  "out": {
+   "V": "Gerilim",
+   "I": "Akım",
+   "R": "Direnç",
+   "P": "Güç"
+  }
+ },
+ "birim": {
+  "name": "Birim çevirici",
+  "desc": "Miliyi kiloya, mikroyu nanoya çevir.",
+  "formula": "1 k = 1000\n1 m = 1 ÷ 1000",
+  "in": {
+   "x": "Sayı",
+   "from": "Şundan",
+   "to": "Şuna",
+   "unit": "Birim"
+  },
+  "out": {
+   "y": "Sonuç",
+   "factor": "Çarpan"
+  }
+ },
+ "renkkod": {
+  "name": "Direnç renk kodu",
+  "desc": "Renkleri seç, değeri gör. Ya da değeri yaz, renkleri gör.",
+  "formula": "Rakamlar × çarpan ± tolerans",
+  "in": {
+   "mode": "Ne yapmak istiyorsun?",
+   "n": "Bant sayısı",
+   "b1": "1. bant",
+   "b2": "2. bant",
+   "b3": "3. bant",
+   "mult": "Çarpan",
+   "R": "Direnç",
+   "tol": "Tolerans",
+   "tcr": "Sıcaklık katsayısı"
+  },
+  "opt": {
+   "mode": {
+    "read": "Renkten değeri bul",
+    "find": "Değerden rengi bul"
+   },
+   "n": {
+    "4": "4 bant",
+    "5": "5 bant",
+    "6": "6 bant"
+   }
+  },
+  "out": {
+   "R": "Direnç",
+   "tol": "Tolerans",
+   "min": "En az",
+   "max": "En çok",
+   "tcr": "Sıcaklık katsayısı"
+  },
+  "bands": "Bantlar: {list}"
+ },
+ "ledr": {
+  "name": "LED direnci",
+  "desc": "LED'i bozmadan ışık verdiren direnci bul.",
+  "formula": "R = (Vkaynak − n × Vled) ÷ I",
+  "in": {
+   "Vs": "Kaynak gerilimi",
+   "Vf": "LED gerilimi",
+   "I": "İstediğin akım",
+   "n": "Seri LED sayısı"
+  },
+  "hint": {
+   "Vf": "Kırmızı 1,9 V, yeşil 2,2 V, mavi ve beyaz 3 V civarıdır."
+  },
+  "out": {
+   "R": "Hesaplanan direnç",
+   "E": "Takacağın standart direnç",
+   "Ireal": "O dirençle akım",
+   "P": "Dirençteki güç",
+   "rate": "Direncin gücü en az"
+  }
+ },
+ "sp": {
+  "name": "Seri ve paralel",
+  "desc": "Direnç, kondansatör ya da bobinleri birleştir.",
+  "formula": "Seri: R1 + R2 + ...\nParalel: 1 ÷ (1/R1 + 1/R2 + ...)",
+  "formulaC": "Paralel: C1 + C2 + ...\nSeri: 1 ÷ (1/C1 + 1/C2 + ...)",
+  "in": {
+   "kind": "Parça",
+   "list": "Değerler"
+  },
+  "opt": {
+   "kind": {
+    "R": "Direnç",
+    "C": "Kondansatör",
+    "L": "Bobin"
+   }
+  },
+  "out": {
+   "series": "Seri bağlı",
+   "parallel": "Paralel bağlı"
+  },
+  "add": "Değer ekle",
+  "remove": "{n}. değeri sil",
+  "nth": "{n}. değer"
+ },
+ "bolucu": {
+  "name": "Gerilim bölücü",
+  "desc": "İki dirençle gerilimi küçült.",
+  "formula": "Vçıkış = Vgiriş × R2 ÷ (R1 + R2)",
+  "in": {
+   "Vin": "Giriş gerilimi",
+   "R1": "R1 (üstteki)",
+   "R2": "R2 (alttaki)",
+   "RL": "Yük direnci"
+  },
+  "out": {
+   "Vout": "Çıkış gerilimi",
+   "Vopen": "Yük yokken çıkış",
+   "I": "Kaynaktan çekilen akım",
+   "P1": "R1'deki güç",
+   "P2": "R2'deki güç"
+  }
+ },
+ "fatura": {
+  "name": "Elektrik faturası",
+  "desc": "Bir cihaz ne kadar elektrik tüketir?",
+  "formula": "kWh = W × saat ÷ 1000",
+  "in": {
+   "W": "Cihazın gücü",
+   "n": "Kaç tane",
+   "h": "Günde kaç saat",
+   "d": "Kaç gün",
+   "price": "1 kWh fiyatı"
+  },
+  "hint": {
+   "price": "Faturandaki birim fiyatı yaz. Buradaki sayı yalnızca örnektir.",
+   "W": "Cihazın etiketinde yazar."
+  },
+  "out": {
+   "kwh": "Tüketim",
+   "cost": "Tutar",
+   "year": "Bir yıl böyle giderse"
+  }
+ },
+ "pil": {
+  "name": "Pil ömrü",
+  "desc": "Pil, cihazı kaç saat çalıştırır?",
+  "formula": "Süre = kapasite × verim ÷ akım",
+  "in": {
+   "C": "Pil kapasitesi",
+   "I": "Çekilen akım",
+   "eff": "Kullanılabilir kısım"
+  },
+  "hint": {
+   "eff": "Pilin tamamı kullanılamaz. %80 iyi bir tahmindir."
+  },
+  "out": {
+   "h": "Süre",
+   "d": "Gün olarak",
+   "c": "Boşalma hızı"
+  }
+ },
+ "kablo": {
+  "name": "Kabloda gerilim düşümü",
+  "desc": "Uzun kabloda gerilimin ne kadarı yolda kalır?",
+  "formula": "ΔV = 2 × L × I × cos φ × ρ ÷ A\nÜç fazda 2 yerine √3 kullanılır.",
+  "in": {
+   "mat": "İletken",
+   "ph": "Hat türü",
+   "V": "Gerilim",
+   "I": "Akım",
+   "L": "Tek yön uzunluk",
+   "A": "Kesit",
+   "pf": "cos φ"
+  },
+  "opt": {
+   "mat": {
+    "cu": "Bakır",
+    "al": "Alüminyum"
+   },
+   "ph": {
+    "1": "Tek faz",
+    "3": "Üç faz",
+    "dc": "Doğru akım (pil, LED şerit)"
+   }
+  },
+  "out": {
+   "dv": "Düşüm, soğuk kablo (20 °C)",
+   "pc": "Yüzde olarak",
+   "dvHot": "Düşüm, ısınmış kablo (standardın hesap değeri)",
+   "pcHot": "Yüzde olarak",
+   "Vend": "Isınmış kablonun ucundaki gerilim",
+   "loss": "Kabloda ısıya giden güç",
+   "need": "%3 düşüm için en az kesit"
+  },
+  "more": "{x} de yetmez"
+ },
+ "ucfaz": {
+  "name": "AC güç: tek ve üç faz",
+  "desc": "Aktif, reaktif ve görünür gücü bul.",
+  "formula": "P = √3 × V × I × cos φ\nTek fazda √3 yoktur.",
+  "in": {
+   "ph": "Hat türü",
+   "V": "Gerilim",
+   "I": "Akım",
+   "pf": "cos φ"
+  },
+  "opt": {
+   "ph": {
+    "1": "Tek faz",
+    "3": "Üç faz"
+   }
+  },
+  "hint": {
+   "V": "Üç fazda fazlar arası gerilimi yaz: 400 V. Tek fazda 230 V."
+  },
+  "out": {
+   "P": "Aktif güç (iş yapan)",
+   "Q": "Reaktif güç (gidip gelen)",
+   "S": "Görünür güç",
+   "phi": "Faz açısı φ",
+   "Vf": "Faz-nötr gerilimi"
+  }
+ },
+ "trafo": {
+  "name": "Trafo",
+  "desc": "Sarım sayısından gerilimi bul.",
+  "formula": "V2 = V1 × N2 ÷ N1\nI1 = I2 × N2 ÷ N1",
+  "in": {
+   "V1": "Giriş gerilimi",
+   "N1": "Giriş sarımı",
+   "N2": "Çıkış sarımı",
+   "I2": "Çıkış akımı"
+  },
+  "out": {
+   "V2": "Çıkış gerilimi",
+   "n": "Dönüştürme oranı (N1 ÷ N2)",
+   "I1": "Giriş akımı",
+   "S": "Taşınan güç"
+  }
+ },
+ "rc": {
+  "name": "RC süresi",
+  "desc": "Kondansatör ne kadar sürede dolar?",
+  "formula": "τ = R × C\nV(t) = V × (1 − e^(−t ÷ τ))",
+  "in": {
+   "R": "Direnç",
+   "C": "Kapasite",
+   "V": "Kaynak gerilimi",
+   "t": "Geçen süre"
+  },
+  "out": {
+   "tau": "Zaman sabiti τ (%63 dolar)",
+   "full": "Dolu sayılır (5τ)",
+   "up": "Dolarken o andaki gerilim",
+   "down": "Boşalırken o andaki gerilim",
+   "E": "Tam doluyken enerji"
+  }
+ },
+ "filtre": {
+  "name": "Filtre frekansı",
+  "desc": "Hangi frekans geçer, hangisi kesilir?",
+  "formula": "RC: fc = 1 ÷ (2π × R × C)\nRL: fc = R ÷ (2π × L)",
+  "in": {
+   "type": "Devre",
+   "pass": "Tür",
+   "R": "Direnç",
+   "C": "Kapasite",
+   "L": "Endüktans",
+   "f": "Denenecek frekans"
+  },
+  "opt": {
+   "type": {
+    "rc": "Direnç + kondansatör",
+    "rl": "Direnç + bobin"
+   },
+   "pass": {
+    "low": "Alçak geçiren",
+    "high": "Yüksek geçiren"
+   }
+  },
+  "out": {
+   "fc": "Kesim frekansı",
+   "g": "Çıkışa geçen",
+   "db": "Desibel olarak",
+   "ph": "Faz kayması"
+  }
+ },
+ "lc": {
+  "name": "LC rezonansı",
+  "desc": "Bobin ve kondansatör hangi frekansta salınır?",
+  "formula": "f = 1 ÷ (2π × √(L × C))",
+  "in": {
+   "L": "Endüktans",
+   "C": "Kapasite",
+   "R": "Seri direnç"
+  },
+  "out": {
+   "f": "Rezonans frekansı",
+   "X": "O frekansta bobinin reaktansı",
+   "Q": "Kalite faktörü Q",
+   "bw": "Bant genişliği"
+  }
+ },
+ "bjt": {
+  "name": "Transistör beyz direnci",
+  "desc": "NPN transistörü anahtar gibi kullanırken beyze ne takılır?",
+  "formula": "RB = (Vgiriş − VBE) ÷ (k × IC ÷ β)",
+  "in": {
+   "Vin": "Süren gerilim",
+   "Vbe": "Beyz gerilimi VBE",
+   "Ic": "Yükün akımı IC",
+   "b": "Kazanç β",
+   "k": "Güvenlik payı k"
+  },
+  "hint": {
+   "k": "Beyze gerekenden kaç kat fazla akım verilsin? 3 ile 10 arası iyidir."
+  },
+  "out": {
+   "Ibmin": "En az beyz akımı",
+   "Ib": "Paylı beyz akımı",
+   "R": "Hesaplanan direnç",
+   "E": "Takacağın standart direnç",
+   "P": "Transistörde ısı (yaklaşık)"
+  }
+ },
+ "opamp": {
+  "name": "Op-amp kazancı",
+  "desc": "İki dirençle büyütme oranını ayarla.",
+  "formula": "Evirmeyen: 1 + Rf ÷ Rg\nEviren: −Rf ÷ Rg",
+  "in": {
+   "type": "Bağlantı",
+   "Rf": "Geri besleme direnci Rf",
+   "Rg": "Direnç Rg",
+   "Vin": "Giriş gerilimi",
+   "Vs": "Besleme (±)"
+  },
+  "opt": {
+   "type": {
+    "non": "Evirmeyen",
+    "inv": "Eviren",
+    "buf": "Tampon (1 kat)"
+   }
+  },
+  "out": {
+   "A": "Kazanç",
+   "db": "Desibel olarak",
+   "ideal": "Olması gereken çıkış",
+   "Vout": "Gerçekte çıkan"
+  }
+ },
+ "ne555": {
+  "name": "555 zamanlayıcı",
+  "desc": "Yanıp sönme hızını ya da gecikmeyi ayarla.",
+  "formula": "f = 1,44 ÷ ((RA + 2 × RB) × C)\nt = 1,1 × RA × C",
+  "in": {
+   "mode": "Çalışma şekli",
+   "Ra": "RA",
+   "Rb": "RB",
+   "C": "Kapasite"
+  },
+  "opt": {
+   "mode": {
+    "astable": "Sürekli yanıp sönen",
+    "mono": "Tek darbe (gecikme)"
+   }
+  },
+  "out": {
+   "f": "Frekans",
+   "T": "Bir turun süresi",
+   "hi": "Açık kalma",
+   "lo": "Kapalı kalma",
+   "duty": "Görev oranı",
+   "t": "Darbe süresi"
+  }
+ },
+ "db": {
+  "name": "Desibel",
+  "desc": "Oranı desibele, desibeli orana çevir.",
+  "formula": "Gerilim: 20 × log10(oran)\nGüç: 10 × log10(oran)",
+  "in": {
+   "dir": "Ne yapmak istiyorsun?",
+   "kind": "Ne için?",
+   "a": "Giriş",
+   "b": "Çıkış",
+   "x": "Desibel"
+  },
+  "opt": {
+   "dir": {
+    "toDb": "Orandan dB'ye",
+    "toRatio": "dB'den orana"
+   },
+   "kind": {
+    "volt": "Gerilim ya da akım",
+    "power": "Güç"
+   }
+  },
+  "out": {
+   "db": "Desibel",
+   "ratio": "Oran",
+   "pct": "Değişim"
+  }
+ },
+ "taban": {
+  "name": "Sayı tabanı",
+  "desc": "Onluk, ikilik, sekizlik ve on altılık arasında çevir.",
+  "formula": "1010 = 8 + 0 + 2 + 0 = 10",
+  "in": {
+   "from": "Yazdığın sayı",
+   "x": "Sayı"
+  },
+  "opt": {
+   "from": {
+    "2": "İkilik",
+    "8": "Sekizlik",
+    "10": "Onluk",
+    "16": "On altılık"
+   }
+  },
+  "out": {
+   "dec": "Onluk",
+   "bin": "İkilik",
+   "oct": "Sekizlik",
+   "hex": "On altılık",
+   "bits": "Kaç bit gerekir"
+  }
+ }
+}

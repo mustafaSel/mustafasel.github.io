@@ -1,0 +1,1040 @@
+{
+ "terms": [
+  {
+   "id": "ac",
+   "term": "Alternatif akım (AC)",
+   "def": "Yönü sürekli değişen akım. Prizdeki elektrik böyledir, Türkiye'de saniyede 50 tur atar.",
+   "see": [
+    "acnedir",
+    "sinus"
+   ]
+  },
+  {
+   "id": "adc",
+   "term": "ADC",
+   "def": "Gerilimi sayıya çeviren devre. Çok bit, ince ölçüm demektir.",
+   "see": [
+    "adc",
+    "analogoku"
+   ]
+  },
+  {
+   "id": "amper",
+   "term": "Amper (A)",
+   "def": "Akımın birimi. 1 amper, saniyede 1 coulomb yük geçmesidir.",
+   "see": [
+    "akim"
+   ]
+  },
+  {
+   "id": "akim",
+   "term": "Akım",
+   "def": "Bir telden saniyede geçen elektrik miktarı. Birimi amperdir.",
+   "see": [
+    "akim",
+    "ohm"
+   ]
+  },
+  {
+   "id": "aktifguc",
+   "term": "Aktif güç",
+   "def": "Gerçekten iş yapan güç. Birimi watt'tır.",
+   "see": [
+    "pf"
+   ]
+  },
+  {
+   "id": "anahtar",
+   "term": "Anahtar",
+   "def": "Devrenin yolunu açıp kapatan parça. Kapalı anahtar akımı geçirir.",
+   "see": [
+    "anahtar",
+    "devre"
+   ]
+  },
+  {
+   "id": "analog",
+   "term": "Analog",
+   "def": "Ara değerlerin hepsini alabilen sinyal. Ses ve sıcaklık böyledir.",
+   "see": [
+    "adc",
+    "analogoku"
+   ]
+  },
+  {
+   "id": "anot",
+   "term": "Anot",
+   "def": "Diyodun artı tarafı. LED'de uzun bacaktır.",
+   "see": [
+    "diyot",
+    "led"
+   ]
+  },
+  {
+   "id": "arduino",
+   "term": "Arduino",
+   "def": "Yeni başlayanlar için hazırlanmış, kolay programlanan mikrodenetleyici kartı.",
+   "see": [
+    "mcu",
+    "ilkkod"
+   ]
+  },
+  {
+   "id": "bant",
+   "term": "Bant genişliği",
+   "def": "Bir devrenin veya aletin iyi çalıştığı frekans aralığı.",
+   "see": [
+    "osiloskop",
+    "filtre"
+   ]
+  },
+  {
+   "id": "baud",
+   "term": "Baud",
+   "def": "Seri haberleşmenin hızı. İki tarafta aynı olmalıdır, örneğin 9600.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "beyz",
+   "term": "Beyz",
+   "def": "Transistörün kontrol ucu. Buraya giren küçük akım, büyük akımı yönetir.",
+   "see": [
+    "bjt"
+   ]
+  },
+  {
+   "id": "bit",
+   "term": "Bit",
+   "def": "Bilginin en küçük parçası: 0 veya 1. Sekiz tanesi bir bayt eder.",
+   "see": [
+    "ikilik"
+   ]
+  },
+  {
+   "id": "bms",
+   "term": "BMS",
+   "def": "Lityum pili aşırı şarj, derin boşalma ve kısa devreden koruyan devre.",
+   "see": [
+    "gunes",
+    "pilbakim"
+   ]
+  },
+  {
+   "id": "bobin",
+   "term": "Bobin",
+   "def": "Sarılmış tel. Akımın ani değişimine karşı koyar, enerjiyi manyetik alanda tutar.",
+   "see": [
+    "bobin",
+    "rezonans"
+   ]
+  },
+  {
+   "id": "boost",
+   "term": "Boost dönüştürücü",
+   "def": "Doğru gerilimi yükselten anahtarlamalı devre. Powerbank içinde vardır.",
+   "see": [
+    "smps"
+   ]
+  },
+  {
+   "id": "breadboard",
+   "term": "Breadboard",
+   "def": "Lehim yapmadan devre kurmaya yarayan delikli tahta.",
+   "see": [
+    "breadboard"
+   ]
+  },
+  {
+   "id": "buck",
+   "term": "Buck dönüştürücü",
+   "def": "Doğru gerilimi az kayıpla düşüren anahtarlamalı devre.",
+   "see": [
+    "smps",
+    "regul"
+   ]
+  },
+  {
+   "id": "coulomb",
+   "term": "Coulomb (C)",
+   "def": "Elektrik yükünün birimi. Yaklaşık 6 milyar kere milyar elektronun yüküdür.",
+   "see": [
+    "akim",
+    "kond"
+   ]
+  },
+  {
+   "id": "dac",
+   "term": "DAC",
+   "def": "Sayıyı gerilime çeviren devre. Müzik çalarken kullanılır.",
+   "see": [
+    "adc"
+   ]
+  },
+  {
+   "id": "datasheet",
+   "term": "Datasheet (teknik belge)",
+   "def": "Üreticinin, parçanın bacaklarını, sınırlarını ve kullanımını anlattığı belge.",
+   "see": [
+    "datasheet"
+   ]
+  },
+  {
+   "id": "dc",
+   "term": "Doğru akım (DC)",
+   "def": "Hep aynı yöne akan akım. Pil ve USB böyle verir.",
+   "see": [
+    "acnedir"
+   ]
+  },
+  {
+   "id": "desibel",
+   "term": "Desibel (dB)",
+   "def": "Büyük oranları küçük sayıyla yazma yolu. Gerilimin yarıya inmesi yaklaşık −6 dB eder.",
+   "see": [
+    "filtre"
+   ]
+  },
+  {
+   "id": "devre",
+   "term": "Devre",
+   "def": "Akımın çıktığı yere geri dönebildiği kapalı yol.",
+   "see": [
+    "devre"
+   ]
+  },
+  {
+   "id": "dijital",
+   "term": "Dijital",
+   "def": "Yalnız belirli basamakları olan sinyal. Çoğunlukla 0 ve 1'dir.",
+   "see": [
+    "ikilik"
+   ]
+  },
+  {
+   "id": "direnc",
+   "term": "Direnç",
+   "def": "Akımın geçmesine gösterilen zorluk. Aynı zamanda bunu yapan parçanın adıdır. Birimi ohmdur.",
+   "see": [
+    "direnc",
+    "renk"
+   ]
+  },
+  {
+   "id": "diyot",
+   "term": "Diyot",
+   "def": "Akımı tek yönde geçiren parça.",
+   "see": [
+    "diyot",
+    "pn"
+   ]
+  },
+  {
+   "id": "dogrultucu",
+   "term": "Doğrultucu",
+   "def": "AC'yi tek yönlü hale getiren devre. Dört diyotla yapılanına köprü denir.",
+   "see": [
+    "dogrult"
+   ]
+  },
+  {
+   "id": "duty",
+   "term": "Görev oranı",
+   "def": "PWM'de sinyalin açık kaldığı sürenin yüzdesi.",
+   "see": [
+    "pwm",
+    "smps"
+   ]
+  },
+  {
+   "id": "elektron",
+   "term": "Elektron",
+   "def": "Atomun içindeki eksi yüklü minik parçacık. Metallerde akımı o taşır.",
+   "see": [
+    "nedir"
+   ]
+  },
+  {
+   "id": "empedans",
+   "term": "Empedans",
+   "def": "AC'de direnç ile reaktansın birlikte gösterdiği toplam zorluk. Birimi ohmdur.",
+   "see": [
+    "empedans",
+    "fazor"
+   ]
+  },
+  {
+   "id": "enerji",
+   "term": "Enerji",
+   "def": "Güç çarpı süre. Elektrik faturası bunu kWh ile sayar.",
+   "see": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "esd",
+   "term": "ESD (elektrostatik boşalma)",
+   "def": "Statik elektriğin birden boşalması. Hissetmesen bile çipi bozabilir.",
+   "see": [
+    "labguv"
+   ]
+  },
+  {
+   "id": "esp32",
+   "term": "ESP32",
+   "def": "WiFi ve Bluetooth'u olan, 3,3 V ile çalışan mikrodenetleyici.",
+   "see": [
+    "mcu",
+    "iot"
+   ]
+  },
+  {
+   "id": "farad",
+   "term": "Farad (F)",
+   "def": "Kapasitenin birimi. Çok büyüktür, gerçekte µF, nF ve pF kullanılır.",
+   "see": [
+    "kond"
+   ]
+  },
+  {
+   "id": "faz",
+   "term": "Faz",
+   "def": "Şebekede gerilim taşıyan tel. AC'de ayrıca dalganın zamanlaması anlamına gelir.",
+   "see": [
+    "ev",
+    "fazor"
+   ]
+  },
+  {
+   "id": "fazor",
+   "term": "Fazör",
+   "def": "Bir dalganın büyüklüğünü ve zamanlamasını gösteren ok.",
+   "see": [
+    "fazor"
+   ]
+  },
+  {
+   "id": "filtre",
+   "term": "Filtre",
+   "def": "Bazı frekansları geçirip bazılarını tutan devre.",
+   "see": [
+    "filtre"
+   ]
+  },
+  {
+   "id": "flipflop",
+   "term": "Flip-flop",
+   "def": "Saat kenarında girişini kopyalayıp tutan bir bitlik hafıza.",
+   "see": [
+    "hafiza",
+    "sayac"
+   ]
+  },
+  {
+   "id": "fourier",
+   "term": "Fourier dönüşümü",
+   "def": "Bir sinyalin hangi sinüslerden oluştuğunu bulan yöntem.",
+   "see": [
+    "fourier"
+   ]
+  },
+  {
+   "id": "fpga",
+   "term": "FPGA",
+   "def": "İçindeki bağlantıları kodla kurulan çip. Her iş aynı anda yürür.",
+   "see": [
+    "fpga"
+   ]
+  },
+  {
+   "id": "frekans",
+   "term": "Frekans",
+   "def": "Bir olayın saniyede kaç kez tekrarlandığı. Birimi hertzdir.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "gerilim",
+   "term": "Gerilim",
+   "def": "Elektronları iten elektriksel basınç. Hep iki nokta arasında ölçülür, birimi volttur.",
+   "see": [
+    "gerilim"
+   ]
+  },
+  {
+   "id": "gerilimbolucu",
+   "term": "Gerilim bölücü",
+   "def": "Seri iki dirençle büyük gerilimden küçük gerilim elde eden devre.",
+   "see": [
+    "bolucu"
+   ]
+  },
+  {
+   "id": "gerilimdusumu",
+   "term": "Gerilim düşümü",
+   "def": "Kablonun direnci yüzünden yolda kaybolan gerilim.",
+   "see": [
+    "kablo"
+   ]
+  },
+  {
+   "id": "geribesleme",
+   "term": "Geri besleme",
+   "def": "Çıkışın bir bölümünü girişe geri vermek. Op-amp'ta kazancı belirler.",
+   "see": [
+    "opamp",
+    "pid"
+   ]
+  },
+  {
+   "id": "gnd",
+   "term": "Toprak (GND)",
+   "def": "Devrede 0 V sayılan ortak nokta. Bütün gerilimler ona göre ölçülür.",
+   "see": [
+    "gerilim",
+    "sema"
+   ]
+  },
+  {
+   "id": "guc",
+   "term": "Güç",
+   "def": "İşin ne kadar hızlı yapıldığı. Gerilim ile akımın çarpımıdır, birimi watt'tır.",
+   "see": [
+    "guc"
+   ]
+  },
+  {
+   "id": "gucfaktoru",
+   "term": "Güç faktörü (cos φ)",
+   "def": "Çekilen gücün işe yarayan oranı. 1'e yakın olması iyidir.",
+   "see": [
+    "pf"
+   ]
+  },
+  {
+   "id": "gurultu",
+   "term": "Gürültü",
+   "def": "Sinyale karışan istenmeyen elektrik.",
+   "see": [
+    "gurultu"
+   ]
+  },
+  {
+   "id": "harmonik",
+   "term": "Harmonik",
+   "def": "Temel frekansın 2, 3, 5 gibi katlarındaki dalga.",
+   "see": [
+    "fourier"
+   ]
+  },
+  {
+   "id": "henry",
+   "term": "Henry (H)",
+   "def": "Bobinin endüktansının birimi. Çoğunlukla mH ve µH kullanılır.",
+   "see": [
+    "bobin"
+   ]
+  },
+  {
+   "id": "hertz",
+   "term": "Hertz (Hz)",
+   "def": "Frekansın birimi. 50 Hz, saniyede 50 tekrar demektir.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "histerezis",
+   "term": "Histerezis",
+   "def": "Açma ve kapama sınırlarının farklı olması. Sınırda titremeyi önler.",
+   "see": [
+    "karsi"
+   ]
+  },
+  {
+   "id": "hkopru",
+   "term": "H köprüsü",
+   "def": "Dört anahtarla motorun yönünü değiştiren devre.",
+   "see": [
+    "motor",
+    "shift"
+   ]
+  },
+  {
+   "id": "i2c",
+   "term": "I²C",
+   "def": "İki telle birçok çipi konuşturan, adresli haberleşme.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "inverter",
+   "term": "İnverter",
+   "def": "DC'yi AC'ye çeviren cihaz. Güneş sistemlerinde ve motor sürücülerde bulunur.",
+   "see": [
+    "gunes",
+    "motor"
+   ]
+  },
+  {
+   "id": "iletken",
+   "term": "İletken",
+   "def": "Akımı kolay geçiren malzeme, örneğin bakır.",
+   "see": [
+    "iletken"
+   ]
+  },
+  {
+   "id": "kacakakim",
+   "term": "Kaçak akım rölesi (RCD)",
+   "def": "Giden ve dönen akım farklıysa elektriği kesen koruma. İnsan için 30 mA'liktir.",
+   "see": [
+    "topraklama",
+    "sebeke"
+   ]
+  },
+  {
+   "id": "kapasite",
+   "term": "Kapasite",
+   "def": "Kondansatörün ne kadar yük alabildiği (farad) veya pilin ne kadar süre akım verebildiği (mAh).",
+   "see": [
+    "kond",
+    "enerji"
+   ]
+  },
+  {
+   "id": "katot",
+   "term": "Katot",
+   "def": "Diyodun eksi tarafı. Parçanın üstünde çizgiyle gösterilir.",
+   "see": [
+    "diyot"
+   ]
+  },
+  {
+   "id": "kazanc",
+   "term": "Kazanç",
+   "def": "Çıkışın girişe göre kaç kat büyük olduğu.",
+   "see": [
+    "yukselt",
+    "opamp"
+   ]
+  },
+  {
+   "id": "kesim",
+   "term": "Kesim frekansı",
+   "def": "Filtrenin çıkışı %71'e düşürdüğü frekans. −3 dB noktası da denir.",
+   "see": [
+    "filtre"
+   ]
+  },
+  {
+   "id": "kilitleetiketle",
+   "term": "Kilitle-etiketle",
+   "def": "Çalışmaya başlamadan önce enerjiyi kesip kilitleme ve etiketleme yöntemi.",
+   "see": [
+    "ilkyardim"
+   ]
+  },
+  {
+   "id": "kirchhoff",
+   "term": "Kirchhoff kuralları",
+   "def": "Bir noktaya giren akım çıkana eşittir. Bir halkada gerilimlerin toplamı sıfırdır.",
+   "see": [
+    "kirchhoff",
+    "dugum"
+   ]
+  },
+  {
+   "id": "kisadevre",
+   "term": "Kısa devre",
+   "def": "Akımın yükten geçmeden kestirme yoldan dönmesi. Büyük ısı ve yangın tehlikesi doğurur.",
+   "see": [
+    "kisa",
+    "devre"
+   ]
+  },
+  {
+   "id": "kolektor",
+   "term": "Kolektör",
+   "def": "Transistörde yük akımının girdiği uç. DC motorda ise fırçaların değdiği parça.",
+   "see": [
+    "bjt",
+    "jenerator"
+   ]
+  },
+  {
+   "id": "kompanzasyon",
+   "term": "Kompanzasyon",
+   "def": "Kondansatör ekleyerek güç faktörünü düzeltmek.",
+   "see": [
+    "pf"
+   ]
+  },
+  {
+   "id": "kondansator",
+   "term": "Kondansatör",
+   "def": "Yük depolayan parça. Hızlı dolar, hızlı boşalır.",
+   "see": [
+    "kond",
+    "rc"
+   ]
+  },
+  {
+   "id": "kontaktor",
+   "term": "Kontaktör",
+   "def": "Motor gibi büyük yükleri açan güçlü röle.",
+   "see": [
+    "kontaktor"
+   ]
+  },
+  {
+   "id": "kristal",
+   "term": "Kuvars kristali",
+   "def": "Çok düzenli titreşerek saat sinyali üreten parça.",
+   "see": [
+    "sayac"
+   ]
+  },
+  {
+   "id": "kwh",
+   "term": "Kilovatsaat (kWh)",
+   "def": "Enerji birimi. 1000 watt'lık aletin 1 saatte harcadığı enerjidir.",
+   "see": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "ldr",
+   "term": "LDR",
+   "def": "Işık arttıkça direnci azalan algılayıcı.",
+   "see": [
+    "sensor"
+   ]
+  },
+  {
+   "id": "led",
+   "term": "LED",
+   "def": "Üstünden akım geçince ışık veren diyot. Mutlaka dirençle kullanılır.",
+   "see": [
+    "led"
+   ]
+  },
+  {
+   "id": "lehim",
+   "term": "Lehim",
+   "def": "Parçaları birbirine bağlayan, kolay eriyen metal.",
+   "see": [
+    "lehim"
+   ]
+  },
+  {
+   "id": "logickapi",
+   "term": "Mantık kapısı",
+   "def": "0 ve 1 girişlerine bakıp tek bir 0 veya 1 veren devre.",
+   "see": [
+    "kapilar",
+    "boole"
+   ]
+  },
+  {
+   "id": "mah",
+   "term": "Miliamper-saat (mAh)",
+   "def": "Pil kapasitesinin birimi. 1000 mAh, 1000 mA'i yaklaşık 1 saat verir.",
+   "see": [
+    "enerji",
+    "pilbakim"
+   ]
+  },
+  {
+   "id": "mikrodenetleyici",
+   "term": "Mikrodenetleyici",
+   "def": "İşlemcisi, hafızası ve bacakları tek çipte olan küçük bilgisayar.",
+   "see": [
+    "mcu"
+   ]
+  },
+  {
+   "id": "modulasyon",
+   "term": "Modülasyon",
+   "def": "Bilgiyi taşıyıcı dalganın yüksekliğine, frekansına veya fazına yüklemek.",
+   "see": [
+    "modul"
+   ]
+  },
+  {
+   "id": "mosfet",
+   "term": "MOSFET",
+   "def": "Kapısındaki gerilimle açılıp kapanan transistör. Motor ve LED sürmekte iyidir.",
+   "see": [
+    "mosfet"
+   ]
+  },
+  {
+   "id": "mppt",
+   "term": "MPPT",
+   "def": "Güneş panelinin en çok güç verdiği noktayı sürekli arayan şarj yöntemi.",
+   "see": [
+    "gunes"
+   ]
+  },
+  {
+   "id": "multimetre",
+   "term": "Multimetre",
+   "def": "Gerilim, akım ve direnç ölçen alet.",
+   "see": [
+    "multimetre"
+   ]
+  },
+  {
+   "id": "notr",
+   "term": "Nötr",
+   "def": "Şebekede akımın geri döndüğü tel. IEC rengi mavidir, yine de gerilimli sayılmalıdır.",
+   "see": [
+    "ev"
+   ]
+  },
+  {
+   "id": "ntc",
+   "term": "NTC",
+   "def": "Isındıkça direnci azalan sıcaklık algılayıcısı.",
+   "see": [
+    "sensor"
+   ]
+  },
+  {
+   "id": "nyquist",
+   "term": "Nyquist kuralı",
+   "def": "Bir dalgayı doğru yakalamak için en yüksek frekansının iki katından hızlı ölçmek gerekir.",
+   "see": [
+    "adc"
+   ]
+  },
+  {
+   "id": "ohm",
+   "term": "Ohm (Ω)",
+   "def": "Direncin birimi. 1 volt altında 1 amper geçiren direnç 1 ohmdur.",
+   "see": [
+    "direnc",
+    "ohm"
+   ]
+  },
+  {
+   "id": "ohmkanunu",
+   "term": "Ohm kanunu",
+   "def": "Gerilim, akım ile direncin çarpımıdır: V = I × R.",
+   "see": [
+    "ohm"
+   ]
+  },
+  {
+   "id": "opamp",
+   "term": "Op-amp",
+   "def": "İki girişinin farkını çok büyüten çip. Kazancını dirençler belirler.",
+   "see": [
+    "opamp"
+   ]
+  },
+  {
+   "id": "optokuplor",
+   "term": "Optokuplör",
+   "def": "Sinyali ışıkla geçirerek iki devreyi elektriksel olarak ayıran parça.",
+   "see": [
+    "anahtarsec"
+   ]
+  },
+  {
+   "id": "osiloskop",
+   "term": "Osiloskop",
+   "def": "Gerilimin zamanla değişimini ekrana çizen alet.",
+   "see": [
+    "osiloskop"
+   ]
+  },
+  {
+   "id": "paralel",
+   "term": "Paralel bağlama",
+   "def": "Parçaların yan yana, aynı iki noktaya bağlanması. Gerilim aynı kalır, akım bölünür.",
+   "see": [
+    "paralel"
+   ]
+  },
+  {
+   "id": "pcb",
+   "term": "Baskılı devre kartı (PCB)",
+   "def": "Parçaların üstüne lehimlendiği, bakır yolları olan kart.",
+   "see": [
+    "pcb"
+   ]
+  },
+  {
+   "id": "periyot",
+   "term": "Periyot",
+   "def": "Dalganın bir turunun süresi. Frekansın tersidir.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "pid",
+   "term": "PID",
+   "def": "Şimdiki farka, biriken farka ve gidişata bakarak hedefi tutturan kontrol yöntemi.",
+   "see": [
+    "pid"
+   ]
+  },
+  {
+   "id": "plc",
+   "term": "PLC",
+   "def": "Fabrikalarda makineleri yöneten, dayanıklı ve programlanabilen cihaz.",
+   "see": [
+    "plc"
+   ]
+  },
+  {
+   "id": "potansiyometre",
+   "term": "Potansiyometre",
+   "def": "Düğmesi çevrilerek ayarlanan üç bacaklı direnç.",
+   "see": [
+    "anahtar",
+    "bolucu"
+   ]
+  },
+  {
+   "id": "pullup",
+   "term": "Pull-up direnci",
+   "def": "Boştaki girişi artıya çekip belirsiz kalmasını önleyen direnç.",
+   "see": [
+    "giris",
+    "karsi"
+   ]
+  },
+  {
+   "id": "pwm",
+   "term": "PWM",
+   "def": "Hızla açıp kapayarak ortalama gücü ayarlama yöntemi.",
+   "see": [
+    "pwm"
+   ]
+  },
+  {
+   "id": "reaktans",
+   "term": "Reaktans",
+   "def": "Bobin ve kondansatörün AC'ye gösterdiği, ısı üretmeyen zorluk.",
+   "see": [
+    "empedans"
+   ]
+  },
+  {
+   "id": "regulator",
+   "term": "Regülatör",
+   "def": "Giriş değişse de çıkış gerilimini sabit tutan devre.",
+   "see": [
+    "regul"
+   ]
+  },
+  {
+   "id": "rezonans",
+   "term": "Rezonans",
+   "def": "Bobin ile kondansatörün birbirini götürdüğü, sinyalin büyüdüğü frekans durumu.",
+   "see": [
+    "rezonans"
+   ]
+  },
+  {
+   "id": "rms",
+   "term": "RMS (etkin değer)",
+   "def": "AC'nin, aynı ısıyı veren DC karşılığı. Prizdeki 230 V bir RMS değeridir.",
+   "see": [
+    "sinus"
+   ]
+  },
+  {
+   "id": "role",
+   "term": "Röle",
+   "def": "Küçük akımla büyük ve ayrı bir devreyi açan mekanik anahtar.",
+   "see": [
+    "role",
+    "anahtarsec"
+   ]
+  },
+  {
+   "id": "seri",
+   "term": "Seri bağlama",
+   "def": "Parçaların tek yol üzerinde art arda dizilmesi. Akım aynı kalır, gerilim paylaşılır.",
+   "see": [
+    "seri"
+   ]
+  },
+  {
+   "id": "sigorta",
+   "term": "Sigorta",
+   "def": "Akım fazla olunca yolu kesen koruma. Önce kabloyu korur.",
+   "see": [
+    "kisa",
+    "ev"
+   ]
+  },
+  {
+   "id": "silisyum",
+   "term": "Silisyum",
+   "def": "Çiplerin yapıldığı yarı iletken element.",
+   "see": [
+    "iletken",
+    "pn"
+   ]
+  },
+  {
+   "id": "spi",
+   "term": "SPI",
+   "def": "Dört telle çalışan çok hızlı haberleşme.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "ssr",
+   "term": "SSR (katı hal rölesi)",
+   "def": "Hareketli parçası olmayan, sessiz röle. Açıkken ısınır.",
+   "see": [
+    "anahtarsec"
+   ]
+  },
+  {
+   "id": "statik",
+   "term": "Statik elektrik",
+   "def": "Bir yerde birikip duran elektrik yükü.",
+   "see": [
+    "nedir",
+    "labguv"
+   ]
+  },
+  {
+   "id": "tetikleme",
+   "term": "Tetikleme",
+   "def": "Osiloskobun çizime hangi noktada başlayacağını belirleyen ayar.",
+   "see": [
+    "osiloskop"
+   ]
+  },
+  {
+   "id": "thevenin",
+   "term": "Thevenin eşdeğeri",
+   "def": "Doğrusal bir devrenin iki uçtan bakınca tek kaynak ve tek direnç olarak yazılması.",
+   "see": [
+    "thevenin"
+   ]
+  },
+  {
+   "id": "tolerans",
+   "term": "Tolerans",
+   "def": "Bir parçanın üstünde yazan değerden ne kadar sapabileceği.",
+   "see": [
+    "renk"
+   ]
+  },
+  {
+   "id": "topraklama",
+   "term": "Topraklama",
+   "def": "Metal gövdeleri toprağa bağlayarak kaçak akıma güvenli yol açmak.",
+   "see": [
+    "topraklama",
+    "sebeke"
+   ]
+  },
+  {
+   "id": "trafo",
+   "term": "Trafo (transformatör)",
+   "def": "AC gerilimi iki bobinle yükselten veya alçaltan parça.",
+   "see": [
+    "trafo"
+   ]
+  },
+  {
+   "id": "transistor",
+   "term": "Transistör",
+   "def": "Küçük sinyalle büyük akımı yöneten yarı iletken parça.",
+   "see": [
+    "bjt",
+    "mosfet"
+   ]
+  },
+  {
+   "id": "uart",
+   "term": "UART",
+   "def": "İki cihazı TX ve RX telleriyle konuşturan basit haberleşme.",
+   "see": [
+    "haber"
+   ]
+  },
+  {
+   "id": "ucfaz",
+   "term": "Üç faz",
+   "def": "Aralarında 120 derece bulunan üç AC dalgası. Sanayide kullanılır.",
+   "see": [
+    "ucfaz"
+   ]
+  },
+  {
+   "id": "volt",
+   "term": "Volt (V)",
+   "def": "Gerilimin birimi. Kalem pil 1,5 V, priz 230 V'tur.",
+   "see": [
+    "gerilim"
+   ]
+  },
+  {
+   "id": "watt",
+   "term": "Watt (W)",
+   "def": "Gücün birimi. 1 volt ile 1 amperin çarpımıdır.",
+   "see": [
+    "guc"
+   ]
+  },
+  {
+   "id": "yalitkan",
+   "term": "Yalıtkan",
+   "def": "Akımı neredeyse hiç geçirmeyen malzeme, örneğin plastik.",
+   "see": [
+    "iletken"
+   ]
+  },
+  {
+   "id": "yariiletken",
+   "term": "Yarı iletken",
+   "def": "Bazen ileten, bazen iletmeyen ve bunu kontrol edebildiğimiz malzeme.",
+   "see": [
+    "iletken",
+    "pn"
+   ]
+  },
+  {
+   "id": "yuk",
+   "term": "Yük",
+   "def": "Elektriği işe çeviren parça, örneğin lamba. Ayrıca elektrik yükü (artı, eksi) anlamına gelir.",
+   "see": [
+    "devre",
+    "nedir"
+   ]
+  },
+  {
+   "id": "zamansabiti",
+   "term": "Zaman sabiti (τ)",
+   "def": "RC devresinin %63 dolduğu süre. R ile C'nin çarpımıdır.",
+   "see": [
+    "rc",
+    "bobin"
+   ]
+  },
+  {
+   "id": "zener",
+   "term": "Zener diyot",
+   "def": "Ters yönde belirli bir gerilimi sabit tutan diyot.",
+   "see": [
+    "regul"
+   ]
+  }
+ ]
+}

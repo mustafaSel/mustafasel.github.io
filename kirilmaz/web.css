@@ -1,0 +1,14 @@
+@media screen and (max-width:760px){
+  #app{flex-direction:column;height:100dvh}
+  #nav{width:auto;padding:8px 10px}
+  #nav .brand,.nav-foot{display:none}
+  #navItems{flex-direction:row;overflow-x:auto}
+  .nav-btn{white-space:nowrap;flex:none}
+  #view{padding:16px 14px 40px;min-width:0}
+  .hero{flex-wrap:wrap}
+  .cards,.metrics,.sett-grid{grid-template-columns:1fr 1fr}
+  .grid2,.day-layout,.goals,.texts,.habit-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{min-width:0;overflow-x:auto}
+  .hbar{grid-template-columns:110px 1fr 48px}
+  .week{grid-template-columns:repeat(7,130px);overflow-x:auto}
+}

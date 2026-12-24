@@ -1,0 +1,48 @@
+{
+  "units": {
+    "tanis": {
+      "title": "Meeting electricity",
+      "desc": "Start knowing nothing at all. No formulas, just ideas."
+    },
+    "kanun": {
+      "title": "Basic laws",
+      "desc": "The four operations of electronics. Know these and you can work out the rest."
+    },
+    "parca": {
+      "title": "Parts and tools",
+      "desc": "Pick them up, recognize them, connect them, measure them."
+    },
+    "depo": {
+      "title": "Capacitors, coils, magnets",
+      "desc": "Parts that store electricity and make things move."
+    },
+    "ac": {
+      "title": "Alternating current",
+      "desc": "The world of electricity in your wall socket."
+    },
+    "yari": {
+      "title": "Semiconductors",
+      "desc": "From diode to transistor: the real magic of electronics."
+    },
+    "analog": {
+      "title": "Analog chips",
+      "desc": "Op-amps, the 555 and sensors."
+    },
+    "dijital": {
+      "title": "Digital electronics",
+      "desc": "Thinking in zeros and ones."
+    },
+    "mcu": {
+      "title": "Microcontrollers",
+      "desc": "Give your circuit a brain: programming with Arduino."
+    },
+    "guc": {
+      "title": "Home, industry and energy",
+      "desc": "From the fuse box to the power station."
+    },
+    "zirve": {
+      "title": "The summit: engineering",
+      "desc": "The thinking tools that engineers use."
+    }
+  }
+}

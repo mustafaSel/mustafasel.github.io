@@ -1,0 +1,161 @@
+{
+  "units": [
+    {
+      "id": "tanis",
+      "level": "zero",
+      "lessons": [
+        "nedir",
+        "gerilim",
+        "akim",
+        "direnc",
+        "devre",
+        "iletken",
+        "guvenlik"
+      ]
+    },
+    {
+      "id": "kanun",
+      "level": "beginner",
+      "lessons": [
+        "birim",
+        "ohm",
+        "guc",
+        "enerji",
+        "seri",
+        "paralel",
+        "bolucu",
+        "kirchhoff",
+        "kisa"
+      ]
+    },
+    {
+      "id": "parca",
+      "level": "beginner",
+      "lessons": [
+        "sema",
+        "renk",
+        "breadboard",
+        "multimetre",
+        "led",
+        "anahtar",
+        "datasheet",
+        "lehim",
+        "labguv"
+      ]
+    },
+    {
+      "id": "depo",
+      "level": "intermediate",
+      "lessons": [
+        "kond",
+        "rc",
+        "bobin",
+        "kondbag",
+        "miknatis",
+        "role"
+      ]
+    },
+    {
+      "id": "ac",
+      "level": "intermediate",
+      "lessons": [
+        "acnedir",
+        "sinus",
+        "osiloskop",
+        "empedans",
+        "fazor",
+        "pf",
+        "trafo",
+        "ucfaz",
+        "filtre",
+        "rezonans"
+      ]
+    },
+    {
+      "id": "yari",
+      "level": "intermediate",
+      "lessons": [
+        "pn",
+        "diyot",
+        "dogrult",
+        "regul",
+        "bjt",
+        "mosfet",
+        "yukselt",
+        "pwm",
+        "anahtarsec"
+      ]
+    },
+    {
+      "id": "analog",
+      "level": "advanced",
+      "lessons": [
+        "opamp",
+        "karsi",
+        "ne555",
+        "sensor",
+        "gurultu"
+      ]
+    },
+    {
+      "id": "dijital",
+      "level": "advanced",
+      "lessons": [
+        "ikilik",
+        "kapilar",
+        "boole",
+        "hesap",
+        "hafiza",
+        "sayac",
+        "adc"
+      ]
+    },
+    {
+      "id": "mcu",
+      "level": "advanced",
+      "lessons": [
+        "mcu",
+        "ilkkod",
+        "giris",
+        "analogoku",
+        "haber",
+        "shift",
+        "iot"
+      ]
+    },
+    {
+      "id": "guc",
+      "level": "advanced",
+      "lessons": [
+        "ev",
+        "topraklama",
+        "sebeke",
+        "ilkyardim",
+        "kablo",
+        "motor",
+        "jenerator",
+        "kontaktor",
+        "plc",
+        "santral",
+        "gunes",
+        "pilbakim"
+      ]
+    },
+    {
+      "id": "zirve",
+      "level": "expert",
+      "lessons": [
+        "dugum",
+        "thevenin",
+        "smps",
+        "fourier",
+        "modul",
+        "pid",
+        "pcb",
+        "fpga",
+        "ariza",
+        "yol"
+      ]
+    }
+  ]
+}

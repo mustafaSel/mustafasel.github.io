@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'">
+<meta name="viewport" content="width=1040">
+<title>Tuşe</title>
+<link rel="icon" href="../simgeler/tuse.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip"></div>
+<div class="app">
+  <nav id="nav" aria-label="Ana menü"></nav>
+  <main id="main" tabindex="-1"></main>
+  <section id="dock" aria-label="Piyano"></section>
+</div>
+<div id="modal"></div>
+<div id="toast" role="status"></div>
+<script src="theory.js"></script>
+<script src="songs.js"></script>
+<script src="lessons.js"></script>
+<script src="audio.js"></script>
+<script src="core.js"></script>
+<script src="player.js"></script>
+<script src="views.js"></script>
+<script src="../ev.js" data-yer="#nav"></script>
+</body>
+</html>
