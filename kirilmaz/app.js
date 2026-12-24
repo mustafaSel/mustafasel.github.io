@@ -74,7 +74,8 @@ function save(quiet) {
   clearTimeout(saveT);
   saveT = setTimeout(() => { store.save(JSON.stringify(state.data)); if (!quiet) toast('Kaydedildi ✓'); }, 300);
 }
-window.addEventListener('beforeunload', () => { if (state.data) store.saveSync(JSON.stringify(state.data)); });
+let ilkHal = null; // hiçbir şey değişmediyse çıkarken yazma: hazır hedefler ana sayfaya dolmasın
+window.addEventListener('beforeunload', () => { if (!state.data) return; const j = JSON.stringify(state.data); if (j !== ilkHal) store.saveSync(j); });
 
 /* ---------- hesaplar ---------- */
 const activeIdx = () => settings().habits.map((h, i) => (h && h.trim() ? i : -1)).filter((i) => i >= 0);
@@ -536,14 +537,14 @@ function onChange(ev) {
 async function init() {
   let raw = await store.load(); let data = null;
   try { data = raw ? migrate(JSON.parse(raw)) : null; } catch (e) { data = null; }
-  state.data = data || defaults(); state.date = todayS(); state.planWeek = mondayOf(todayS());
+  state.data = data || defaults(); ilkHal = JSON.stringify(state.data); state.date = todayS(); state.planWeek = mondayOf(todayS());
   document.addEventListener('click', onClick);
   view().addEventListener('input', onInput);
   view().addEventListener('change', (ev) => { onChange(ev); if (ev.target.dataset.g === 'cat' || ev.target.dataset.g === 'end') onInput(ev); });
   window.__kd.setView = setView; window.__kd.loadDemo = loadDemo;
   setView('panel');
   // Ana sayfadaki "Bugünün hedefleri" aynı kaydı değiştirebilir: değişince yeniden oku, eskisini üstüne yazma
-  const tazele = async () => { try { const r = await store.load(); state.data = r ? migrate(JSON.parse(r)) : defaults(); clearTimeout(saveT); setView(state.view); } catch (e) { /* eldeki veri kalır */ } };
+  const tazele = async () => { try { const r = await store.load(); state.data = r ? migrate(JSON.parse(r)) : defaults(); ilkHal = JSON.stringify(state.data); clearTimeout(saveT); setView(state.view); } catch (e) { /* eldeki veri kalır */ } };
   window.addEventListener('storage', (e) => { if (e.key === 'kd-data') tazele(); });
   window.addEventListener('pageshow', (e) => { if (e.persisted) tazele(); });
 }
