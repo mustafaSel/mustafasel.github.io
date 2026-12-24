@@ -3,135 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.web3forms.com; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Türkçe öğrenme uygulamaları</title>
-<meta name="description" content="Matematik, elektronik, İngilizce, piyano ve mors alfabesi. Tarayıcıda çalışan ücretsiz Türkçe uygulamalar.">
-<meta property="og:title" content="Türkçe öğrenme uygulamaları">
-<meta property="og:description" content="İndirmeden, üye olmadan öğren. Koltukta seni bekleyen bir kedi de var.">
-<link rel="icon" href="simgeler/kedi.svg" type="image/svg+xml">
-<script src="tema.js"></script>
-<link rel="stylesheet" href="giris.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Patiders’e taşındık</title>
+<link rel="canonical" href="https://patiders.github.io/">
+<link rel="icon" href="/simgeler/kedi.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tasi.css">
 </head>
 <body>
-<div class="sayfa">
-  <section class="sol">
-    <div class="tema" role="group" aria-label="Tema">
-      <button type="button" data-tema-sec="beyaz">Beyaz</button><button type="button" data-tema-sec="siyah">Siyah</button>
-    </div>
-    <h1>Bugün ne yapmak istersin?</h1>
-    <p class="alt">Bir uygulama seç, hemen başla. İndirme ve üyelik yok, hepsi ücretsiz.</p>
-
-    <div class="kedi-alan">
-      <p class="balon" id="balon" aria-live="polite">Merhaba! Bugün ne öğreniyoruz?</p>
-      <svg id="kedi" viewBox="0 0 460 396" role="button" tabindex="0" aria-label="Pembe koltukta oturan beyaz yavru kedi. Oynamak için bas.">
-        <defs><filter id="boya" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="d"/><feDisplacementMap in="SourceGraphic" in2="d" scale="4" xChannelSelector="R" yChannelSelector="G" result="s"/><feTurbulence type="fractalNoise" baseFrequency=".55 .8" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.6 -.72"/><feComposite in2="s" operator="in" result="g"/><feMerge><feMergeNode in="s"/><feMergeNode in="g"/></feMerge></filter></defs>
-        <ellipse class="golge" cx="230" cy="378" rx="172" ry="9"/>
-        <g class="koltuk" filter="url(#boya)" stroke="#d27f98" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round">
-          <path d="M96 344 q-2 20 2 31 q9 5 17 0 q5 -14 5 -31Z M340 344 q0 18 5 31 q9 5 17 0 q4 -13 2 -31Z" fill="#dcae84" stroke="#b98a62"/>
-          <path d="M68 294 C32 264 32 206 62 190 C44 148 66 104 106 102 C112 58 160 34 196 54 C212 32 248 32 264 54 C300 34 348 58 354 102 C394 104 416 148 398 190 C428 206 428 264 392 294Z" fill="#f8b9ca"/>
-          <path d="M64 191 C104 202 142 240 160 290 M108 104 C144 134 182 206 194 290 M197 56 C206 120 214 200 217 290 M396 191 C356 202 318 240 300 290 M352 104 C316 134 278 206 266 290 M263 56 C254 120 246 200 243 290" fill="none" stroke="#e898ae" stroke-width="3"/>
-          <path d="M84 310 Q230 302 376 310 Q392 330 376 350 Q230 358 84 350 Q68 330 84 310Z" fill="#f3a3b9"/>
-          <path d="M100 274 Q230 264 360 274 Q382 298 360 322 Q230 330 100 322 Q78 298 100 274Z" fill="#fdd9e2"/>
-          <path d="M36 262 C34 236 50 224 68 225 C88 225 101 238 99 262 L98 326 C97 346 86 353 68 353 C50 353 39 346 38 326Z" fill="#f8b9ca"/>
-          <path d="M424 262 C426 236 410 224 392 225 C372 225 359 238 361 262 L362 326 C363 346 374 353 392 353 C410 353 421 346 422 326Z" fill="#f8b9ca"/>
-          <path d="M68 283 c-9 -10 -20 0 -12 9 l12 11 l12 -11 c8 -9 -3 -19 -12 -9Z M392 283 c-9 -10 -20 0 -12 9 l12 11 l12 -11 c8 -9 -3 -19 -12 -9Z" fill="#fdd9e2" stroke-width="2.500"/>
-        </g>
-        <path d="M136 292 Q230 280 326 292 Q300 304 230 304 T136 292Z" fill="#e898ae" opacity=".55"/>
-        <g class="kuyruk" data-yer="kuyruk" fill="none" stroke-linecap="round"><path d="M304 276 C340 284 358 258 342 234" stroke="#8d6570" stroke-width="31"/><path d="M304 276 C340 284 358 258 342 234" stroke="#fffaf6" stroke-width="24"/></g>
-        <g class="govde" stroke="#8d6570" stroke-width="3.800" stroke-linejoin="round" stroke-linecap="round">
-          <g data-yer="gobek">
-            <path d="M144 288 C126 262 132 218 164 200 C196 186 266 186 297 200 C329 218 335 262 317 288 C296 300 166 300 144 288Z" fill="#fffaf6"/>
-            <path d="M152 284 C146 274 143 264 144 254 C160 280 300 280 317 254 C318 266 314 277 309 284 C288 293 172 293 152 284Z" fill="#f6e8e6" stroke="none"/>
-          </g>
-          <g data-yer="pati">
-            <path d="M178 290 C172 268 184 259 199 259 C214 259 226 268 220 290 C216 300 182 300 178 290Z" fill="#fffaf6"/><path d="M193 294 v-7 M205 294 v-7" stroke-width="2.800"/>
-            <g class="pati-yat"><path d="M240 290 C234 268 246 259 261 259 C276 259 288 268 282 290 C278 300 244 300 240 290Z" fill="#fffaf6"/><path d="M255 294 v-7 M267 294 v-7" stroke-width="2.800"/></g>
-          </g>
-          <g class="bas" data-yer="bas">
-            <path d="M141 170 C139 146 146 127 158 114 C153 99 153 85 158 77 C162 70 170 70 176 75 C186 81 195 89 202 97 C221 92 241 92 259 96 C267 88 277 79 287 74 C293 71 299 72 302 78 C306 87 306 100 302 113 C314 127 321 146 319 169 C316 203 282 222 230 222 C178 222 144 204 141 170Z" fill="#fffaf6"/>
-            <path d="M168 105 C164 95 164 88 168 84 C177 88 183 94 189 101 C180 101 174 102 168 105Z M293 104 C297 94 297 87 293 83 C284 87 278 93 272 100 C281 100 287 101 293 104Z" fill="#fbc4d0" stroke="none"/>
-            <path d="M222 94 q-3 -9 -9 -11 M230 93 q0 -10 3 -14 M238 94 q3 -7 8 -9" fill="none" stroke-width="3"/>
-            <ellipse cx="169" cy="190" rx="14" ry="8" fill="#fdc9d3" stroke="none"/><ellipse cx="291" cy="190" rx="14" ry="8" fill="#fdc9d3" stroke="none"/>
-            <g class="acik"><g id="bebek" stroke="none"><ellipse cx="191" cy="168" rx="9.500" ry="11" fill="#43303a"/><ellipse cx="269" cy="168" rx="9.500" ry="11" fill="#43303a"/><g fill="#fff"><circle cx="194.500" cy="163.500" r="3.600"/><circle cx="272.500" cy="163.500" r="3.600"/><circle cx="188" cy="172.500" r="1.700"/><circle cx="266" cy="172.500" r="1.700"/></g></g></g>
-            <g fill="none" stroke="#43303a" stroke-width="4.500">
-              <path class="mutlu-goz" d="M179 171 Q191 156 203 171 M257 171 Q269 156 281 171"/>
-              <path class="uyku-goz" d="M179 167 Q191 178 203 167 M257 167 Q269 178 281 167"/>
-              <path class="kas" d="M182 160 L198 168 L182 176 M278 160 L262 168 L278 176"/>
-            </g>
-            <g data-yer="burun"><circle cx="230" cy="181" r="12" fill="#fffaf6" stroke="none"/><path d="M224 178 Q230 175 236 178 Q235 184 230 185 Q225 184 224 178Z" fill="#f393a8" stroke="none"/></g>
-            <path d="M230 185 C230 194 218 195 215 188 M230 185 C230 194 242 195 245 188" fill="none" stroke-width="3"/>
-            <path d="M147 178 q-9 -3 -18 -2 M148 190 q-9 1 -16 5 M313 177 q9 -3 18 -2 M312 189 q9 1 16 5" fill="none" stroke-width="2.600"/>
-          </g>
-          <g class="pati-kalkik" data-yer="pati"><path d="M276 288 C264 262 280 236 296 218 C302 198 334 196 340 216 C345 234 332 244 325 254 C318 272 312 286 300 292 C290 296 280 296 276 288Z" fill="#fffaf6"/><g fill="#f9a9ba" stroke="none"><ellipse cx="318" cy="226" rx="9" ry="7.500"/><circle cx="305" cy="214" r="3.600"/><circle cx="314" cy="208" r="3.600"/><circle cx="325" cy="209" r="3.600"/></g></g>
-        </g>
-        <g id="yumak" class="gizli" stroke="#8a78b8" stroke-width="2.500" stroke-linecap="round"><circle r="17" fill="#c9b8f0"/><path d="M-14 -6 Q0 4 14 -8 M-16 4 Q0 14 15 4 M-5 -16 Q6 0 -4 16 M6 -15 Q14 0 7 15" fill="none" stroke-width="2"/></g>
-        <g id="kalpler"></g>
-        <g class="zzz" aria-hidden="true"><text x="318" y="100">z</text><text x="335" y="80">z</text><text x="352" y="56">z</text></g>
-      </svg>
-      <div class="kedi-alt">
-        <span id="sayac"></span>
-        <button type="button" id="yumakAt">Yumak at</button>
-      </div>
-    </div>
+<main>
+  <img src="/simgeler/kedi.svg" alt="" width="112" height="112">
+  <h1>Patiders’e taşındık</h1>
+  <p>Uygulamaların hepsi artık yeni adreste.</p>
+  <a class="ana" href="https://patiders.github.io/">patiders.github.io adresine git</a>
+  <section id="ilerleme" hidden>
+    <h2>İlerlemeni yanında götür</h2>
+    <p>Bu tarayıcıda eski adresten kalan ilerlemen var. Dosyayı indir, yeni sitenin altındaki “Geri yükle” düğmesiyle aç.</p>
+    <button type="button" id="indir">İlerlememi indir</button>
+    <p id="mesaj" role="status"></p>
   </section>
-
-  <main>
-    <h2>Düzenli kal</h2>
-    <section class="kart" aria-labelledby="hedefBaslik">
-      <div class="k-ust"><div><h3 id="hedefBaslik">Bugünün hedefleri</h3><p id="duzenTarih"></p></div><button type="button" class="ince" id="duzenleBtn">Düzenle</button></div>
-      <p id="hedefBos">Her gün yapmak istediğin küçük şeyleri ekle, yaptıkça işaretle. Kendiliğinden kaydedilir.</p>
-      <ul id="hedefler"></ul>
-      <div id="oneriler"></div>
-      <form id="hedefEkle"><input type="text" id="yeniHedef" maxlength="60" placeholder="Yeni hedef yaz" aria-label="Yeni hedef" autocomplete="off"><button type="submit">Ekle</button></form>
-      <div class="k-alt"><p id="duzenOzet"></p><div id="hafta" aria-hidden="true"></div></div>
-      <p id="duzenMesaj" class="gor" role="status"></p>
-    </section>
-    <ul>
-      <li><a href="kirilmaz/index.html" data-soz="Benim günlük hedefim: üç uyku."><img src="simgeler/kirilmaz.png" alt=""><span><b>Kırılmaz Disiplin</b><small>Hedeflerinin grafikleri, haftalık plan ve notlar</small></span></a></li>
-      <li><a href="unutma/index.html" data-soz="Mama saatimi de yaz, unutma."><img src="simgeler/unutma.png" alt=""><span><b>Unutma</b><small id="unutmaOzet">Garanti, belge, abonelik ve son kullanma tarihleri</small></span></a></li>
-    </ul>
-    <h2>Öğren</h2>
-    <ul>
-      <li><a href="matematik/index.html" data-soz="Ben patilerimle ona kadar sayarım. Sen devam et."><img src="simgeler/matematik.png" alt=""><span><b>Sıfırdan Zirveye Matematik</b><small>Saymaktan üniversite matematiğine 282 kısa ders</small></span></a></li>
-      <li><a href="kivilcim/index.html" data-soz="Kabloları kemirmek yok, söz!"><img src="simgeler/kivilcim.png" alt=""><span><b>Kıvılcım</b><small>Canlı devrelerle elektrik ve elektronik, 91 ders</small></span></a></li>
-      <li><a href="ingilizce/index.html" data-soz="Miyav İngilizcede “meow” demek."><img src="simgeler/ingilizce.png" alt=""><span><b>İngilizce Yolu</b><small>A1’den B2’ye Türkçe anlatım, mikrofonla konuşma</small></span></a></li>
-      <li><a href="tuse/index.html" data-soz="Tuşların üstünde yürümeye bayılırım."><img src="simgeler/tuse.png" alt=""><span><b>Tuşe Piyano</b><small>Q klavyeyle 13 ders ve 20 parça. Bilgisayar için</small></span></a></li>
-      <li><a href="mors/index.html" data-soz="Pat pat paaat. Bu da patice."><img src="simgeler/mors.png" alt=""><span><b>Mors Ustası</b><small>Dinleyerek ve tuşa basarak mors alfabesi</small></span></a></li>
-    </ul>
-    <section class="yedek" aria-labelledby="yedekBaslik">
-      <h2 id="yedekBaslik">İlerlemeni taşı</h2>
-      <p>İlerlemen bu tarayıcıda saklanır. Tarayıcı verilerini silersen kaybolur. Telefonuna geçirmek ya da güvene almak için yedeğini indir.</p>
-      <div><button type="button" class="ince" id="yedekAl">Yedeği indir</button><button type="button" class="ince" id="yedekYukle">Geri yükle</button></div>
-      <p id="yedekMesaj" role="status"></p>
-    </section>
-  </main>
-</div>
-
-<button type="button" class="destek-ac" id="destekAc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500l2.900 6.100 6.600.9-4.800 4.600 1.200 6.600L12 17.500l-5.900 3.200 1.200-6.600L2.500 9.500l6.600-.9z"/></svg>Yardım ve puan</button>
-
-<dialog id="destek" aria-labelledby="destekBaslik">
-  <form id="destekForm" novalidate>
-    <div class="d-ust"><h2 id="destekBaslik">Siteyi nasıl buldun?</h2><button type="button" id="destekKapat" aria-label="Kapat">✕</button></div>
-    <fieldset class="yildiz"><legend class="gor">1 ile 5 arası yıldız ver</legend>
-      <input type="radio" name="puan" value="1" id="y1"><label for="y1"><span class="gor">1 yıldız</span></label>
-      <input type="radio" name="puan" value="2" id="y2"><label for="y2"><span class="gor">2 yıldız</span></label>
-      <input type="radio" name="puan" value="3" id="y3"><label for="y3"><span class="gor">3 yıldız</span></label>
-      <input type="radio" name="puan" value="4" id="y4"><label for="y4"><span class="gor">4 yıldız</span></label>
-      <input type="radio" name="puan" value="5" id="y5"><label for="y5"><span class="gor">5 yıldız</span></label>
-    </fieldset>
-    <label>Ne hakkında?<select name="konu"><option>Sitenin geneli</option><option>Sıfırdan Zirveye Matematik</option><option>Kıvılcım</option><option>İngilizce Yolu</option><option>Tuşe Piyano</option><option>Mors Ustası</option><option>Kırılmaz Disiplin</option><option>Unutma</option></select></label>
-    <label>Mesajın<textarea name="mesaj" rows="4" maxlength="1000" placeholder="Eksik, bozuk ya da takıldığın bir şey var mı?"></textarea></label>
-    <label>E-postan (yanıt istersen)<input type="email" name="eposta" maxlength="120" autocomplete="email"></label>
-    <input type="checkbox" name="botcheck" class="tuzak" tabindex="-1" aria-hidden="true" autocomplete="off">
-    <p id="destekDurum" role="status"></p>
-    <button type="submit" class="gonder">Gönder</button>
-    <p class="kucuk">Yazdıkların Web3Forms aracılığıyla site sahibine e-posta olarak gider. Şifre gibi özel bilgiler yazma.</p>
-  </form>
-</dialog>
-<script src="ayar.js"></script>
-<script src="ortak.js"></script>
-<script src="giris.js"></script>
-<script src="duzen.js"></script>
+</main>
+<script src="/ortak.js"></script>
+<script src="/tasi.js"></script>
 </body>
 </html>

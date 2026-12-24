@@ -3,36 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
-<title>Unutma</title>
-<link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="web.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Patiders’e taşındık</title>
+<link rel="canonical" href="https://patiders.github.io/">
+<link rel="icon" href="/simgeler/kedi.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tasi.css">
 </head>
 <body>
-<div class="shell">
-  <aside class="side">
-    <div class="brand"><img src="img/icon.png" alt=""><div><b>Unutma</b><small>Hayatının son tarihleri</small></div></div>
-    <nav id="nav"></nav>
-    <div class="side-foot" id="sideFoot"></div>
-  </aside>
-  <main>
-    <header class="top">
-      <div class="top-title" id="topTitle"></div>
-      <label class="search"><span>⌕</span><input id="q" type="search" placeholder="Her şeyde ara… (Ctrl+K)" autocomplete="off"></label>
-      <button class="btn primary" id="addBtn">＋ Yeni ekle</button>
-    </header>
-    <section id="view" class="view"></section>
-  </main>
-</div>
-<div id="modal" class="modal" hidden></div>
-<div id="lightbox" class="lightbox" hidden></div>
-<div id="toast" class="toast"></div>
-<script src="../ortak.js"></script>
-<script src="kopru.js"></script>
-<script src="vendor/chart.umd.js"></script>
-<script src="core.js"></script>
-<script src="app.js"></script>
-<script src="../ev.js" data-yer=".side"></script>
+<main>
+  <img src="/simgeler/kedi.svg" alt="" width="112" height="112">
+  <h1>Patiders’e taşındık</h1>
+  <p>Uygulamaların hepsi artık yeni adreste.</p>
+  <a class="ana" href="https://patiders.github.io/">patiders.github.io adresine git</a>
+  <section id="ilerleme" hidden>
+    <h2>İlerlemeni yanında götür</h2>
+    <p>Bu tarayıcıda eski adresten kalan ilerlemen var. Dosyayı indir, yeni sitenin altındaki “Geri yükle” düğmesiyle aç.</p>
+    <button type="button" id="indir">İlerlememi indir</button>
+    <p id="mesaj" role="status"></p>
+  </section>
+</main>
+<script src="/ortak.js"></script>
+<script src="/tasi.js"></script>
 </body>
 </html>
