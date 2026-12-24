@@ -125,19 +125,36 @@ UI.pages.lesson = async function (root, id) {
     h('h1', { tabindex: '-1' }, d.title), h('div', { class: 'meta' }, h('span', {}, UI.icon('clock'), mins(d.minutes)), st().done[id] && h('span', { class: 'good' }, UI.icon('check'), t('ui.lessons.done')), rd && rd.el));
   for (const b of d.blocks) { const e = UI.block(b, used); if (e) art.append(e); }
   const right = [], end = h('div', { class: 'fin' }), nx = nid && await UI.lesson(nid); let got = 0;
+  // Kaldığı yer: cevaplanan sorular (c) ve ekrandaki bölüm (b)
+  const yer = YARIM.al('kivilcim', id), sec = d.questions.map((q, k) => { const c = yer && Array.isArray(yer.c) ? yer.c[k] : null; return Number.isInteger(c) && c >= 0 && c < q.options.length ? c : null; });
+  let bolum = yer && Number.isInteger(yer.b) ? yer.b : 0, bitti = false;
+  const yerYaz = () => { if (bitti) return; if (bolum > 2 || sec.some(c => c !== null)) YARIM.koy('kivilcim', id, { b: bolum, c: sec }); else YARIM.sil('kivilcim', id); };
+  sec.forEach((c, k) => { if (c !== null) { right[k] = c === d.questions[k].correct; got++; } });
   const finish = () => {
-    const had = !!st().done[id]; UI.store.update(s => Progress.completeLesson(s, id)); UI.refreshNav(); const all = Progress.overall(st(), UI.cur), up = Progress.unitProgress(st(), u);
+    bitti = true; YARIM.sil('kivilcim', id); const had = !!st().done[id]; UI.store.update(s => Progress.completeLesson(s, id)); UI.refreshNav(); const all = Progress.overall(st(), UI.cur), up = Progress.unitProgress(st(), u);
     end.replaceChildren(h('div', { class: 'fin-b', role: 'status', tabindex: '-1' }, h('span', { class: 'led on big', 'aria-hidden': 'true' }), h('div', {}, h('h2', {}, t(up.done === up.total ? 'ui.lesson.unitDone' : had ? 'ui.lesson.again' : 'ui.lesson.finished')), d.questions.length ? h('p', {}, t('ui.lesson.score', { n: right.filter(Boolean).length, total: d.questions.length })) : null, h('p', { class: 'sub' }, t('ui.home.of', { n: all.done, total: all.total }) + ' ' + t('ui.lessons.lit')),
       h('div', { class: 'acts' }, nx ? h('a', { class: 'btn primary', href: '#/lesson/' + nid }, h('span', {}, t('ui.lesson.nextIs', { title: nx.title })), UI.icon('next', 'flip')) : null, h('a', { class: 'btn', href: '#/lessons' }, t('ui.nav.lessons')))))); end.firstChild.focus({ preventScroll: true }); end.scrollIntoView({ block: 'nearest', behavior: UI.reduced() ? 'auto' : 'smooth' });
   };
   const fb = UI.btn(t('ui.lesson.finish'), 'check', finish, 'primary big'), left = h('p', { class: 'sub' });
   const upd = () => { const n = d.questions.length - got; fb.disabled = n > 0; left.textContent = n > 0 ? t('ui.lesson.left', { n }) : ''; };
   if (d.questions.length) {
-    art.append(h('section', { class: 'quizs', 'aria-label': t('ui.lesson.quiz') }, h('h2', {}, t('ui.lesson.quiz')), h('p', { class: 'sub' }, t('ui.lesson.quizText')), d.questions.map((q, k) => UI.quizItem({ q, no: (k + 1) + '.', onAnswer: ok => { right[k] = ok; got++; UI.answer(id + '#' + k, ok); UI.refreshNav(); upd(); } }))));
+    art.append(h('section', { class: 'quizs', 'aria-label': t('ui.lesson.quiz') }, h('h2', {}, t('ui.lesson.quiz')), h('p', { class: 'sub' }, t('ui.lesson.quizText')), d.questions.map((q, k) => UI.quizItem({ q, no: (k + 1) + '.', chosen: sec[k], onAnswer: (ok, i) => { right[k] = ok; got++; sec[k] = i; yerYaz(); UI.answer(id + '#' + k, ok); UI.refreshNav(); upd(); } }))));
   }
   upd(); end.append(left, fb); const pv = pid && await UI.lesson(pid);
   art.append(end, h('nav', { class: 'pn', 'aria-label': t('ui.lesson.around') }, pv ? h('a', { href: '#/lesson/' + pid }, UI.icon('back', 'flip'), h('span', {}, h('small', {}, t('ui.lesson.prev')), pv.title)) : h('span'), nx ? h('a', { class: 'r', href: '#/lesson/' + nid }, h('span', {}, h('small', {}, t('ui.lesson.next')), nx.title), UI.icon('next', 'flip')) : h('span')));
-  root.append(art); return () => { if (rd) rd.end(); };
+  root.append(art);
+  const main = document.getElementById('main'), parca = [...art.children]; let z = 0;
+  const kaydir = () => { if (!z) z = setTimeout(() => { z = 0; if (!art.isConnected) return; const ust = main.getBoundingClientRect().top + 60; bolum = Math.max(0, parca.findIndex(e => e.getBoundingClientRect().bottom > ust)); yerYaz(); }, 300); };
+  const bas = setTimeout(() => { // sayfa yerleştikten sonra
+    if (!art.isConnected) return; const hedef = parca[Math.min(bolum, parca.length - 1)];
+    if (yer && hedef && (bolum > 2 || got)) {
+      const tr = UI.i18n.lang === 'tr', soru = art.querySelectorAll('.quizs .quiz')[sec.indexOf(null)], once = hedef.classList.contains('quizs') && got && soru ? soru : hedef;
+      const im = h('div', { class: 'bl', role: 'status', style: 'display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block:12px' }, h('strong', {}, tr ? 'Burada kalmıştın.' : 'You left off here.'), UI.btn(tr ? 'Baştan başla' : 'Start over', 'review', () => { bitti = true; YARIM.sil('kivilcim', id); UI.route().then(() => { main.scrollTop = 0; }); }));
+      once.before(im); im.scrollIntoView({ block: 'start' });
+    }
+    main.addEventListener('scroll', kaydir, { passive: true });
+  }, 80);
+  return () => { clearTimeout(bas); clearTimeout(z); main.removeEventListener('scroll', kaydir); if (rd) rd.end(); };
 };
 
 /* ---- Sınavlar ---- */

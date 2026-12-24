@@ -76,13 +76,14 @@ VIEWS.dersler = () => {
       h('button', { class: 'item', onclick: () => go('ders', { id: l.id }) }, h('b', {}, l.title), h('span', { class: 'small mute' }, `${l.steps.length} adım`), h('span', { class: 'done', style: { minWidth: '88px', textAlign: 'right' } }, db.lessons[l.id] ? 'Tamamlandı' : ''))))))))
   };
 };
-VIEWS.ders = ({ id, step = 0, played }) => {
+VIEWS.ders = ({ id, step, played }) => {
   const L = allLessons.find(l => l.id === id), dots = h('div', { class: 'dots' }, L.steps.map(() => h('i'))), stage = h('div', { class: 'stage' }), foot = h('div', { class: 'row' });
-  let sq = null, i = step;
+  const yer = step === undefined ? YARIM.al('tuse', id)?.i : 0, kaldi = Number.isInteger(yer) && yer > 0 && yer < L.steps.length ? yer : 0;
+  let sq = null, i = step || 0;
   const isLast = () => i === L.steps.length - 1;
   function next() {
     if (!isLast()) { i++; played = false; show(); return; }
-    db.lessons[L.id] = true; save();
+    db.lessons[L.id] = true; save(); YARIM.sil('tuse', id);
     const n = allLessons[allLessons.indexOf(L) + 1];
     sq = null; Piano.hint([]); [...dots.children].forEach(d => d.classList.add('on'));
     stage.replaceChildren(h('h1', {}, 'Ders tamamlandı'), h('p', { class: 'mute' }, n ? `Sıradaki ders: ${n.title}` : 'Son dersi de bitirdin. Artık istediğin şarkıya geçebilirsin.'));
@@ -91,6 +92,7 @@ VIEWS.ders = ({ id, step = 0, played }) => {
   }
   function show() {
     const s = L.steps[i]; sq = null; Piano.hint([]);
+    if (i) YARIM.koy('tuse', id, { i }); else YARIM.sil('tuse', id);
     [...dots.children].forEach((d, k) => d.classList.toggle('on', k <= i));
     const goOn = btn(isLast() ? 'Dersi bitir' : 'Devam', next, 'pri');
     const back = i > 0 && btn('Önceki', () => { i--; played = false; show(); });
@@ -110,9 +112,15 @@ VIEWS.ders = ({ id, step = 0, played }) => {
     stage.replaceChildren(...body); foot.replaceChildren(...[back, main].flat().filter(Boolean));
     if (sq) sq.start(); else if (s.show) Piano.hint(groupsOf(s.show).flat().map(m => ({ m, left: m < 60 })));
   }
+  function sorDevam() { // ders yarıda kalmışsa nereden başlayacağını seçtir
+    [...dots.children].forEach((d, k) => d.classList.toggle('on', k <= kaldi));
+    const devam = () => { i = kaldi; show(); };
+    stage.replaceChildren(h('h1', {}, 'Kaldığın yerden devam et'), h('p', {}, `Bu dersi ${L.steps.length} adımın ${kaldi + 1}. adımında bırakmıştın: ${L.steps[kaldi].h}`));
+    v.enter = devam; foot.replaceChildren(btn('Devam et', devam, 'pri'), btn('Baştan başla', () => { i = 0; show(); }));
+  }
   const v = {
     el: h('div', { class: 'lesson' }, h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('div', { class: 'row' }, btn('Dersler', () => go('dersler')), h('b', {}, L.title)), dots), stage, foot),
-    force: L.wide ? 'genis' : 'kolay', lock: true, ready: show, noteOn: m => sq?.noteOn(m), destroy: stopDemo
+    force: L.wide ? 'genis' : 'kolay', lock: true, ready: () => kaldi ? sorDevam() : show(), noteOn: m => sq?.noteOn(m), destroy: stopDemo
   };
   return v;
 };
@@ -310,7 +318,7 @@ VIEWS.ayarlar = () => {
       row('MIDI klavye', 'USB ile bağlanan piyanolar kendiliğinden tanınır.', h('span', { class: 'mute' }, midiCount ? `${midiCount} aygıt bağlı` : 'Bağlı aygıt yok')),
       h('hr'),
       row('Yedek', 'İlerlemen, şarkıların ve kayıtların yalnızca bu tarayıcıda durur.', h('div', { class: 'row' }, btn('Dosyaya kaydet', backup), btn('Geri yükle', () => file.click()), file)),
-      row('Her şeyi sıfırla', 'İlerleme, kendi şarkıların, kayıtların ve ayarlar silinir.', btn('Sıfırla', () => ask('Her şey silinsin mi?', 'Bu işlem geri alınamaz.', 'Hepsini sil', () => { db = mergeStore(); save(); applyAll(); go('ana'); }))))),
+      row('Her şeyi sıfırla', 'İlerleme, kendi şarkıların, kayıtların ve ayarlar silinir.', btn('Sıfırla', () => ask('Her şey silinsin mi?', 'Bu işlem geri alınamaz.', 'Hepsini sil', () => { db = mergeStore(); YARIM.sil('tuse'); save(); applyAll(); go('ana'); }))))),
     destroy: stopDemo
   };
 };

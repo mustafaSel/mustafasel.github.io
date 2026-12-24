@@ -142,6 +142,7 @@ textarea{width:100%;min-height:90px;font:16px/1.4 Rubik,sans-serif;padding:12px;
 </section>
 </main>
 
+<script src="../yarim.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -228,9 +229,20 @@ function vLessons(){
   <div class="lv">${LV.map((l,i)=>{const n=i+1,lk=n>S.open;return `<button class="lt ${n==S.open?'cur':''}" data-a="lvl" data-l="${n}" ${lk?'disabled':''}><small>Seviye ${n}</small><b>${l.join(' ')}</b><span class="s">${lk?'<span class=lock>Kilitli</span>':stars(S.stars[n]||0)}</span></button>`}).join('')}</div>
   <div class="row"><button class="btn" data-a="lvl" data-l="${Math.min(S.open,16)}">Seviye ${Math.min(S.open,16)} ile devam et</button></div>`;
 }
-function startLesson(L){reset();run={L,news:LV[L-1],ii:0,ok:0};intro()}
+function yerOku(L){ // bozuk kayıt yok sayılır
+  const y=YARIM.al('mors','s'+L),n=LV[L-1].length,tam=(v,u)=>Number.isInteger(v)&&v>=0&&v<=u;if(!y||L>S.open)return null;
+  if(y.qs)return Array.isArray(y.qs)&&y.qs.length==12&&y.qs.every(q=>q&&Object.hasOwn(C,q.ch)&&(q.t=='tap'||q.t=='listen'))&&tam(y.qi,11)&&tam(y.right,y.qi)&&tam(y.combo,y.qi)?{qs:y.qs,qi:y.qi,right:y.right,combo:y.combo}:null;
+  return tam(y.ii,n-1)&&tam(y.ok,1)&&y.ii+y.ok>0?{ii:y.ii,ok:y.ok}:null}
+function startLesson(L,bas){
+  reset();const y=bas?null:yerOku(L);if(bas)YARIM.sil('mors','s'+L);
+  if(!y){run={L,news:LV[L-1],ii:0,ok:0};return intro()}
+  scr('·–','','Kaldığın yer kayıtlı');
+  $('#view').innerHTML=`<div><h2>Seviye ${L} yarıda kalmıştı</h2><p class="sub">${y.qs?`Testin ${y.qi+1}. sorusundaydın, ${y.right} doğrun vardı.`:`Yeni harflerle tanışıyordun: ${LV[L-1][y.ii]} harfindeydin.`}</p></div>
+  <div class="row"><button class="btn" data-a="devam" data-l="${L}">Kaldığın yerden devam et</button><button class="ghost" data-a="bastan" data-l="${L}">Baştan başla</button></div>`;
+}
+function devamEt(L){reset();const y=yerOku(L);run={L,news:LV[L-1],ii:0,ok:0,...y};if(y&&y.qs){run.p=pool(L);testQ()}else intro()}
 function intro(){
-  const r=run,ch=r.news[r.ii];
+  const r=run;if(!r)return;const ch=r.news[r.ii];if(r.ii+r.ok)YARIM.koy('mors','s'+r.L,{ii:r.ii,ok:r.ok});
   scr(ch,C[ch],`${2-r.ok} kez doğru vur`);
   $('#view').innerHTML=`<div class="meta"><span>Seviye <b>${r.L}</b> · Tanışma</span><span>Harf ${r.ii+1}/${r.news.length}</span></div>
   <div class="bar"><i style="width:${(r.ii*2+r.ok)/(r.news.length*2)*100}%"></i></div>
@@ -241,19 +253,19 @@ function intro(){
     else{rec(ch,0);flash(0);scr(ch,C[ch],'Tekrar dene');setTimeout(()=>play(ch),600)}save()};
 }
 function startTest(){
-  const r=run,p=pool(r.L);r.qs=[];
+  const r=run;if(!r)return;const p=pool(r.L);r.qs=[];
   for(let i=0;i<12;i++){const ch=i%2==0?r.news[(Math.random()*r.news.length)|0]:pick(p);r.qs.push({ch,t:i<4?(i%2?'tap':'listen'):(Math.random()<.5?'tap':'listen')})}
   r.qi=0;r.right=0;r.combo=0;r.p=p;testQ();
 }
 function testQ(){
   const r=run;if(r.qi>=r.qs.length)return endTest();
-  const q=r.qs[r.qi];
+  const q=r.qs[r.qi];YARIM.koy('mors','s'+r.L,{qs:r.qs,qi:r.qi,right:r.right,combo:r.combo});
   $('#view').innerHTML=`<div class="meta"><span>Seviye <b>${r.L}</b> · Test</span><span>Soru <b>${r.qi+1}</b>/12 · Doğru <b>${r.right}</b> · Kombo <b>${r.combo}</b></span></div>
   <div class="bar"><i style="width:${r.qi/12*100}%"></i></div><div id="q"></div><div class="row"><button class="ghost" data-a="quit">Dersten çık</button></div>`;
   ask(q.t,q.ch,r.p,(ok,h)=>{if(ok){r.right++;r.combo++;S.xp+=h?4:10+Math.min(r.combo,5)*2}else r.combo=0;stats();save();r.qi++;testQ()});
 }
 function endTest(){
-  const r=run,pct=r.right/12,st=pct>=.9?3:pct>=.75?2:pct>=.6?1:0;
+  const r=run;YARIM.sil('mors','s'+r.L);const pct=r.right/12,st=pct>=.9?3:pct>=.75?2:pct>=.6?1:0;
   S.stars[r.L]=Math.max(S.stars[r.L]||0,st);if(st&&r.L==S.open&&S.open<17)S.open++;S.xp+=st*15;save();stats();
   cur=null;handler=null;
   scr(stars(st),'',`%${Math.round(pct*100)} doğru`);if(st)flash(1);
@@ -302,6 +314,8 @@ document.addEventListener('click',e=>{
   if(t.matches('[role=tab]'))return tab(t.dataset.m);
   const a=t.dataset.a;
   if(a=='lvl'){tab('lessons');startLesson(+t.dataset.l)}
+  else if(a=='devam')devamEt(+t.dataset.l);
+  else if(a=='bastan')startLesson(+t.dataset.l,true);
   else if(a=='tab')tab(t.dataset.m);
   else if(a=='quit')tab('lessons');
   else if(a=='introRep')play(run.news[run.ii]);

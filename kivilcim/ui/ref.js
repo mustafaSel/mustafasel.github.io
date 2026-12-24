@@ -126,7 +126,7 @@ UI.pages.settings = async function (root) {
     await UI.i18n.setLang(st().lang || UI.i18n.lang); UI.langChanged(); UI.applyTheme(); UI.shell(); await UI.route(); UI.toast(t('ui.set.imported'));
   } });
   const exp = () => { const a = h('a', { href: URL.createObjectURL(new Blob([UI.store.export()], { type: 'application/json' })), download: 'kivilcim-' + UI.today() + '.json' }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); };
-  const reset = async () => { if (!await UI.confirm(t('ui.set.resetT'), t('ui.set.resetC'), t('ui.set.reset'), true)) return; await UI.store.reset(); UI.dropExam(); UI.refreshNav(); UI.toast(t('ui.set.resetOk')); UI.go('#/home'); };
+  const reset = async () => { if (!await UI.confirm(t('ui.set.resetT'), t('ui.set.resetC'), t('ui.set.reset'), true)) return; await UI.store.reset(); YARIM.sil('kivilcim'); UI.dropExam(); UI.refreshNav(); UI.toast(t('ui.set.resetOk')); UI.go('#/home'); };
   root.append(UI.head(t('ui.nav.settings')), h('div', { class: 'sets' },
     row(t('ui.set.lang'), UI.seg(t('ui.set.lang'), UI.i18n.languages.map(l => [l.code, l.name, l.code]), UI.i18n.lang, async v => { await UI.i18n.setLang(v); set('lang', UI.i18n.lang); UI.langChanged(); UI.shell(); await UI.route(); const i = document.querySelector('.seg input:checked'); if (i) i.focus(); })),
     row(t('ui.set.theme'), UI.seg(t('ui.set.theme'), ['system', 'light', 'dark'].map(k => [k, t('ui.set.' + k)]), s.theme, v => { set('theme', v); UI.applyTheme(); })),

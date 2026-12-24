@@ -154,9 +154,15 @@ body:has(.full>.ff) #toast{bottom:6.2rem}.full>.fb{scrollbar-gutter:stable both-
   /* ---- soru akışı. Sözleşmeye ek seçenekler:
      olcum: seviye testi (puan/sayaç yok, "Bilmiyorum" var); rahat: rehberli deneme (yanlış sayılmaz);
      geri:{ad,fn}: üstte geri oku; bas/top: ilerlemeyi daha büyük bir bütünün parçası göster; cikisMetni ---- */
-  function oturum(kok, { baslik = '', sorular = [], sinav = false, cikis, bitti, olcum = false, rahat = false, geri, bas = 0, top, cikisMetni = 'Bu alıştırma yarıda kalır. Verdiğin cevaplar kaydedildi.' }) {
+  function oturum(kok, { baslik = '', sorular = [], sinav = false, cikis, bitti, olcum = false, rahat = false, geri, bas = 0, top, cikisMetni = 'Bu alıştırma yarıda kalır. Verdiğin cevaplar kaydedildi.', kayit, devam }) {
     const sira = sorular.filter(s => s && TUR[s.tur] && (S.konusma || s.tur !== 'konus')).map(s => ({ s })), sonda = sinav || olcum;
     let adet = sira.length, n = 0, dogru = 0, toplam = 0, cevaplanan = 0, enBar = 0, durum = 'cevap', soru = null, son = false, an = 0, zaman; const yanlislar = [], onceki = temizle;
+    // kayit(yer): her soruda çağrılır; devam: o yerden sürdür
+    const yerYaz = k => kayit?.({ sira, adet, n: k, dogru, toplam, cevaplanan, yanlislar });
+    if (devam) {
+      sira.splice(0, sira.length, ...devam.sira); yanlislar.push(...devam.yanlislar); ({ adet, n, dogru, toplam, cevaplanan } = devam);
+      if (!S.konusma) for (let i = sira.length - 1; i >= n; i--) if (sira[i].s.tur === 'konus') { if (!sira[i].yine) adet--; sira.splice(i, 1); }
+    }
     const sustur = () => { clearTimeout(zaman); sus(); }, birak = () => { sustur(); soru?.temizle?.(); soru = null; }, kapat = () => { if (son) return; son = true; birak(); tusKapat(); };
     const tusKapat = tuslar(e => { if (e.key === 'Escape') { e.preventDefault(); ayril(cikis); } else if (!enterAna(e, ana) && durum === 'cevap') soru?.tus?.(e); });
     temizle = () => { kapat(); onceki?.(); };
@@ -169,7 +175,7 @@ body:has(.full>.ff) #toast{bottom:6.2rem}.full>.fb{scrollbar-gutter:stable both-
       gec: () => { cevaplanan++; ileri(); }, konusmaKapat: () => { cevaplanan++; for (let i = sira.length - 1; i > n; i--) if (sira[i].s.tur === 'konus') { sira.splice(i, 1); adet--; } ileri(); }
     };
     function goster() {
-      const { s, yine } = sira[n]; durum = 'cevap'; oturum.ic.soru = s;
+      const { s, yine } = sira[n]; durum = 'cevap'; oturum.ic.soru = s; yerYaz(n);
       const p = Math.round((bas + n) / Math.max(top || 0, bas + sira.length) * 100); enBar = Math.max(enBar, p); bar.firstElementChild.style.width = enBar + '%'; bar.setAttribute('aria-valuenow', enBar);
       say.textContent = yine ? 'Tekrar' : `${bas + n + 1} / ${top || adet}`;
       $('[data-durum]', kok).textContent = ''; alan.className = 'w n'; void alan.offsetWidth; alan.classList.add('in'); govde.scrollTop = 0; ana.disabled = true; sol.innerHTML = '';
@@ -187,7 +193,7 @@ body:has(.full>.ff) #toast{bottom:6.2rem}.full>.fb{scrollbar-gutter:stable both-
         if (!ok && !sonda) sira.push({ s, yine: true });
       }
       if (sonda || r.gec) return ileri();
-      durum = 'sonuc'; an = performance.now(); sustur(); soru.kilit?.(); sol.innerHTML = '';
+      yerYaz(n + 1); durum = 'sonuc'; an = performance.now(); sustur(); soru.kilit?.(); sol.innerHTML = '';
       const secmeli = s.tur === 'sec' || s.tur === 'dinlesec', sesli = s.cevapSes || (s.tur === 'sec' || s.tur === 'yazili' ? '' : s.en), nd = neden(s), dil = secmeli ? `lang="${secDil(s)}"` : EN, anlam = /^Anlamı: /.test(nd);
       const satir = [!r.ok && ['Senin cevabın', r.html || esc(r.verilen || '(boş)'), dil], (!r.ok || s.tur === 'yazili' || s.tur === 'dikte') && [r.ok ? 'Yazılışı' : 'Doğrusu', r.dogru || esc(plain(dogrusu(s))), dil], s.tur === 'dikte' && !r.ok && ['Neden', 'Kırmızı kelimeler eksik, fazla ya da farklı yazılmış.', 'class="y"'], nd && [anlam ? 'Anlamı' : 'Neden', fmt(anlam ? nd.slice(8) : nd), 'class="y"']].filter(Boolean);
       alan.insertAdjacentHTML('beforeend', `<div class="fbk ${r.ok ? 'ok' : 'no'}"><h3>${ic(r.ok ? 'circle-check' : 'x')}${r.yardim ? 'İpucuyla tamamladın' : r.ok ? 'Doğru!' : 'Bu sefer olmadı'}</h3>${r.yardim && !yine ? '<p>Sonda bir kez de ipucusuz deneyeceksin.</p>' : ''}<dl class="o-sat">${satir.map(([a, b, k]) => `<dt>${a}</dt><dd ${k}>${b}</dd>`).join('')}</dl>${sesli ? `<div class="row" style="margin-top:.7rem">${dugSes(sesli, 'Doğrusunu dinle', 's sl')}</div>` : ''}</div>`);
@@ -201,7 +207,7 @@ body:has(.full>.ff) #toast{bottom:6.2rem}.full>.fb{scrollbar-gutter:stable both-
     }
     // Çift tıklama geri bildirimi atlamasın diye kısa bir bekleme var
     ana.onclick = () => { if (son || ana.disabled) return; if (durum === 'sonuc') { if (performance.now() - an > 300) ileri(); } else isle(soru.denetle()); };
-    if (adet) goster(); else setTimeout(() => { if (!son) ileri(); }, 0);
+    if (n < sira.length) goster(); else if (devam) setTimeout(() => { if (!son) { n--; ileri(); } }, 0); else setTimeout(() => { if (!son) ileri(); }, 0);
   }
 
   /* ---- ortak sonuç ekranı ---- dugme: [ad, simge, fn] ; ilki ana düğme */
@@ -235,14 +241,22 @@ ${r?.yanlislar.length ? `<h2>Şunlara bir daha bak</h2><div class="o-lis">${r.ya
   /* ---- ders ---- */
   const ADIM = ['Anlatım', 'Benzetme ve dikkat', 'Görsel', 'Örnekler', 'Sen dene', 'Özet', 'Ders sonu testi'];
   const uzunlar = l => { const h = l.o.map((_, i) => i), u = h.filter(i => l.o[i][0].split(/\s+/).length > 2); return u.length ? u : h; };
+  // Kayıtlı yer bozuksa ders baştan açılır
+  function yerOku(y) {
+    const tam = (v, ust) => Number.isInteger(v) && v >= 0 && v <= ust; if (!y || !tam(y.a, 6) || !y.a) return null;
+    const o = y.o, soru = s => nesne(s) && typeof s.tur === 'string' && Object.hasOwn(TUR, s.tur);
+    const iyi = (y.a === 4 || y.a === 6) && nesne(o) && Array.isArray(o.sira) && o.sira.length && o.sira.length < 100 && o.sira.every(x => nesne(x) && soru(x.s)) && Array.isArray(o.yanlislar) && o.yanlislar.every(soru) && tam(o.n, o.sira.length) && ['adet', 'dogru', 'toplam', 'cevaplanan'].every(a => tam(o[a], 200));
+    return { a: y.a, e: tam(y.e, 6) ? Math.max(y.e, y.a) : y.a, o: iyi ? o : undefined };
+  }
   EKRAN.ders = (k, id) => {
     const l = L[id]; if (!l) return git('ana'); let adim = 0, enIleri = 0, birak = null;
+    const YU = 'ingilizce-' + DIL.kod, yer = yerOku(YARIM.al(YU, id)), yerKoy = o => YARIM.koy(YU, id, { a: adim, e: enIleri, ...(o && { o }) });
     const kendi = temizle = () => { birak?.(); birak = null; }, cik = () => git('dersler', l.lv);
     const kolay = l.lv === LV[0].id && LES.filter(x => x.lv === l.lv).indexOf(l) < 8;
     // Rehberli deneme ile test olabildiğince ayrı cümleler kullansın
     const u = shuf(uzunlar(l)), h = [...u, ...shuf(l.o.map((_, i) => i).filter(i => !u.includes(i)))], uc = h[2] ?? h[0];
-    function adimaGit(n) {
-      temizle?.(); temizle = kendi; sus(); adim = n; enIleri = Math.max(enIleri, n); if (n === 4) return dene(); if (n === 6) return test();
+    function adimaGit(n, devam) {
+      temizle?.(); temizle = kendi; sus(); adim = n; enIleri = Math.max(enIleri, n); if (enIleri) yerKoy(devam); if (n === 4) return dene(devam); if (n === 6) return test(devam);
       const ust = `<p class="step">Adım ${n + 1} / 7 · ${ADIM[n]}</p>`, govde = [
         () => `${ust}<h1>${esc(l.ad)}</h1><div class="box t" style="margin:1rem 0 1.4rem">${ic('target')}<div><b class="t">Bu dersin hedefi</b><p>${fmt(l.hedef)}</p></div></div><div class="lead">${l.p.map(p => `<p>${fmt(p)}</p>`).join('')}</div>${l.p.some(p => p.includes('`')) ? `<p class="mut sm row" style="gap:.4rem">${ic('volume-2')}Altı noktalı ${esc(DIL.ad)} sözcüklere bas, sesini duy.</p>` : ''}`,
         () => `${ust}<h1>Aklında kalsın</h1><div class="box t lead">${ic('lightbulb')}<div><b class="t">Şöyle düşün</b><p>${fmt(l.b)}</p></div></div><div class="box a lead">${ic('triangle-alert')}<div><b class="t">Dikkat</b><p>${fmt(l.d)}</p></div></div>`,
@@ -268,15 +282,18 @@ ${r?.yanlislar.length ? `<h2>Şunlara bir daha bak</h2><div class="o-lis">${r.ya
         if (caliyor === no) { caliyor = 0; ciz(); }
       };
     }
-    const dene = () => oturum(k, { baslik: 'Sen dene', rahat: true, sorular: [dizim(l, h[0]), (kolay ? dinlesec : dikte)(l, uc), dizim(l, h[1] ?? h[0]), konusS(l, h[3] ?? uc)], geri: { ad: 'Örneklere dön', fn: () => adimaGit(3) }, cikis: cik, cikisMetni: 'Ders yarıda kalır ve bitmiş sayılmaz. İstediğin zaman yeniden başlayabilirsin.', bitti: () => adimaGit(5) });
-    const test = () => oturum(k, { baslik: 'Ders sonu testi', sorular: [...dersSorulari(l), dinlesec(l, h[1] ?? h[0]), { ...dizim(l, u[2] ?? u[0]), ekle: true }], geri: { ad: 'Özete dön', fn: () => adimaGit(5) }, cikis: cik, cikisMetni: 'Test yarıda kalırsa ders bitmiş sayılmaz. İstediğin zaman yeniden başlayabilirsin.', bitti: dersBitti });
-    function dersBitti(r) { // ilk başarılı (%50+) bitiriş 10 puan; tamamı yanlış bir ders seriyi tek başına doldurmasın
+    const dene = devam => oturum(k, { kayit: yerKoy, devam, baslik: 'Sen dene', rahat: true, sorular: [dizim(l, h[0]), (kolay ? dinlesec : dikte)(l, uc), dizim(l, h[1] ?? h[0]), konusS(l, h[3] ?? uc)], geri: { ad: 'Örneklere dön', fn: () => adimaGit(3) }, cikis: cik, cikisMetni: 'Yerin kaydedildi. Bu derse döndüğünde kaldığın sorudan devam edebilirsin.', bitti: () => adimaGit(5) });
+    const test = devam => oturum(k, { kayit: yerKoy, devam, baslik: 'Ders sonu testi', sorular: [...dersSorulari(l), dinlesec(l, h[1] ?? h[0]), { ...dizim(l, u[2] ?? u[0]), ekle: true }], geri: { ad: 'Özete dön', fn: () => adimaGit(5) }, cikis: cik, cikisMetni: 'Test bitmeden ders bitmiş sayılmaz. Yerin kaydedildi, döndüğünde kaldığın sorudan devam edebilirsin.', bitti: dersBitti });
+    function dersBitti(r) { YARIM.sil(YU, id); // ilk başarılı (%50+) bitiriş 10 puan; tamamı yanlış bir ders seriyi tek başına doldurmasın
       const eski = S.ders[l.id], kaz = r.yuzde >= 50 && !(eski?.p >= 50) ? 10 : 3; S.ders[l.id] = { p: Math.max(eski?.p || 0, r.yuzde), t: gunAd(), n: (eski?.n || 0) + 1 }; bugun().l++; puan(kaz);
       const s = LES[LES.indexOf(l) + 1], sv = LV.find(x => x.id === l.lv), sinavVar = bitti(l.lv) && !S.sinav[l.lv]?.g, sira = s && !S.ders[s.id] ? s : siradaki(), dusuk = r.yuzde < 60;
       const tekrar = ['Dersi tekrar et', 'rotate-ccw', () => git('ders', l.id)], ana = ['Ana sayfa', 'house', () => git('ana')], ilerle = sinavVar ? [`${sv.ad} sınavına gir`, 'trophy', () => git('sinav', l.lv)] : sira ? ['Sıradaki ders: ' + sira.ad, 'arrow-right', () => git('ders', sira.id)] : null;
       sonuc(k, { r, baslik: dusuk ? 'Dersi bitirdin' : r.yuzde === 100 ? 'Kusursuz!' : 'Aferin, ders bitti!', metin: dusuk ? 'Bu konu biraz daha zaman istiyor, bu çok normal. Dersi bir kez daha okursan yerine oturur. İstersen sonraki derse de geçebilirsin.' : sinavVar ? `${esc(sv.ad)} seviyesindeki bütün dersleri bitirdin!` : '', ek: `<p style="margin:0;font-weight:700;color:var(--en)">+${kaz + r.dogru} puan</p>`, dugme: (dusuk ? [tekrar, ilerle, ana] : [ilerle, ana]).filter(Boolean) });
     }
-    adimaGit(0);
+    if (!yer) return adimaGit(0);
+    const soruNo = yer.o ? Math.min(yer.o.n + 1, yer.o.sira.length) : 0;
+    tanit(k, { simge: 'book-open', baslik: l.ad, govde: `<p class="lead">Bu dersi yarıda bırakmıştın. Yerin: <b>${ADIM[yer.a]}</b>${soruNo ? `, ${soruNo}. soru` : ''}.</p>`, kapat: cik,
+      dugme: [['Kaldığın yerden devam et', 'arrow-right', () => { enIleri = yer.e; adimaGit(yer.a, yer.o); }], ['Baştan başla', 'rotate-ccw', () => { YARIM.sil(YU, id); adimaGit(0); }]] });
   };
   EKRAN.ders.tam = true;
 

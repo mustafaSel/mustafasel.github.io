@@ -81,7 +81,7 @@
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !duzenle) ciz(); });
 
   /* ---- Tüm ilerlemenin yedeği ---- */
-  const IZINLI = /^(kd-data|unutma-veri|unutma-bildirim|matematik-ilerleme|kivilcim|ingilizce-yolu-[a-z]{2,3}|iy-dil|tuse\.v1|morsUstasi\.v1|giris-tema|kedi-sevgi)$/, METIN = /^(iy-dil|giris-tema|kedi-sevgi)$/;
+  const IZINLI = /^(kd-data|unutma-veri|unutma-bildirim|matematik-ilerleme|kivilcim|ingilizce-yolu-[a-z]{2,3}|iy-dil|tuse\.v1|morsUstasi\.v1|yarim|giris-tema|kedi-sevgi)$/, METIN = /^(iy-dil|giris-tema|kedi-sevgi)$/;
   const fotoDb = () => new Promise((r, x) => { const q = indexedDB.open('unutma', 1); q.onupgradeneeded = () => q.result.createObjectStore('foto'); q.onsuccess = () => r(q.result); q.onerror = () => x(q.error); });
   const fotoIs = async (tur, f) => { const db = await fotoDb(); try { return await new Promise((r, x) => { const t = db.transaction('foto', tur), c = f(t.objectStore('foto')); t.oncomplete = () => r(c); t.onerror = t.onabort = () => x(t.error); }); } finally { db.close(); } };
   const yMesaj = m => { $('#yedekMesaj').textContent = m; };
@@ -97,7 +97,7 @@
     for (const [k, v] of Object.entries(y.veri)) {
       if (!IZINLI.test(k) || typeof v !== 'string') continue;
       if (METIN.test(k)) { if (/^[a-z0-9]{1,12}$/.test(v)) yeni.push([k, v]); continue; }
-      try { const o = JSON.parse(v); if (o && typeof o === 'object') yeni.push([k, /^(kd-data|unutma-veri|morsUstasi\.v1)$/.test(k) ? JSON.stringify(WEB.temizle(o)) : v]); } catch { }
+      try { const o = JSON.parse(v); if (o && typeof o === 'object') yeni.push([k, /^(kd-data|unutma-veri|morsUstasi\.v1|yarim)$/.test(k) ? JSON.stringify(WEB.temizle(o)) : v]); } catch { }
     }
     if (!yeni.length) return yMesaj('Yedekte yüklenecek bir şey yok.');
     if (!confirm(`${y.tarih ? new Date(y.tarih).toLocaleDateString('tr-TR') + ' tarihli yedek' : 'Yedek'} yüklensin mi? Bu cihazdaki ilerlemenin yerine geçer.`)) return;

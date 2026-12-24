@@ -530,7 +530,7 @@ EKRAN.ayarlar = kok => {
     async sifirla() {
       if (!await sor(tx('sifirla.1'), tx('sifirla.1.y'), tx('devam'))) return;
       if (!await sor(tx('sifirla.2'), tx('sifirla.2.y'), tx('sifirla.2.b'))) return;
-      const { ad, hedef, tema, yazi, hiz, oto, konusma, sesTuru } = S; S = { ...structuredClone(BOS), ad, hedef, tema, yazi, hiz, oto, konusma, sesTuru }; save(); git('karsilama');
+      const { ad, hedef, tema, yazi, hiz, oto, konusma, sesTuru } = S; S = { ...structuredClone(BOS), ad, hedef, tema, yazi, hiz, oto, konusma, sesTuru }; YARIM.sil('ingilizce-' + DIL.kod); save(); git('karsilama');
     }
   });
 };
